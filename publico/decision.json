@@ -1,29 +1,29 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 10) con la capitalización total cayendo un 3.73% en 24 h y BTC cerca de 59.5K USD tras una caída de alrededor del 27% desde finales de octubre, con salidas sostenidas de ETFs. No hay eventos macro de alto impacto en las próximas 24 h ni una caída de mercado de -7% o peor, por lo que no justifica pausar. Se elige cautela general por la incertidumbre elevada y el miedo extremo.",
+  "resumen": "El mercado está en miedo extremo (índice 10) con la capitalización total cayendo un 3.6% en 24 h y BTC cerca de 59.000 USD, tras una caída de alrededor del 27% desde finales de octubre y salidas sostenidas de ETF. No hay evento macro de alto impacto en las próximas 24 h ni una caída de mercado de -7% o peor, así que no se justifica pausa. Se recomienda cautela general por la incertidumbre elevada, sin medidas específicas para monedas concretas.",
   "motivos": [
-    "Miedo extremo sostenido (índice 10, con valores de 10 a 13 durante los últimos 7 días).",
-    "Capitalización total -3.73% en 24 h y BTC en torno a 59.5K tras una caída de ~27% desde el 28 de octubre.",
-    "Salidas de ETFs de BTC durante ocho sesiones consecutivas (BlackRock IBIT lidera), con sesgo bajista en analistas.",
-    "Noticias negativas relevantes pero no graves: venta de ETH por wallet de World Liberty Financial y caída de WLFI; no afectan directamente a las monedas operadas.",
-    "Sin eventos macro de alto impacto en 24 h y caída del mercado por debajo del umbral de pausa (-7%)."
+    "Índice Miedo/Codicia en 10 (Extreme Fear) y sostenido en niveles similares durante 7 días.",
+    "Capitalización total -3.6% en 24 h y BTC en torno a 59.000 USD tras una caída de ~27% desde el 28 de octubre.",
+    "Salidas netas continuadas de ETF de Bitcoin (BlackRock IBIT con ~2.8 mil millones de USD de salidas en ocho sesiones).",
+    "Noticias negativas relevantes pero no graves: venta de ETH por una wallet vinculada a WLFI y caída de WLFI; no afectan directamente a las monedas operadas.",
+    "Sin eventos macro de alto impacto en 24 h y sin hackeo ni anomalía en las 10 monedas operadas, por lo que no se decreta pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-28T16:48:27+00:00",
-  "valido_hasta": "2026-11-28T19:48:27+00:00",
+  "generado": "2026-11-28T17:45:00+00:00",
+  "valido_hasta": "2026-11-28T20:45:00+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 10,
-    "cambio_mercado_24h": -3.73,
-    "noticias_analizadas": 20,
+    "cambio_mercado_24h": -3.6,
+    "noticias_analizadas": 21,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 35,
+      "Decrypt": 36,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -51,25 +51,25 @@
       "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
     },
     {
+      "titulo": "Justin Sun Demands Regulators Probe Trump-Backed WLFI Project",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/crypto-news/justin-sun-demands-regulators-probe-trump-backed-wlfi-project/"
+    },
+    {
       "titulo": "Trump-Linked World Liberty Wallet Dumps 12,121 ETH, Locking in a $19M Loss",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/crypto-news/world-liberty-financial-sells-12121-eth-19-million-loss/"
-    },
-    {
-      "titulo": "2017 Whale Moves Nearly 760 BTC as Bitcoin Price Struggles Below $60K",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/2017-whale-moves-nearly-760-btc-as-bitcoin-price-struggles-below-60k/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7026,
+    "input_tokens": 7146,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 561,
+    "output_tokens": 592,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
