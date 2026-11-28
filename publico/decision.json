@@ -1,24 +1,23 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 10) con la capitalización total cayendo un 3.6% en 24 h y BTC cerca de 59.000 USD, tras una caída de alrededor del 27% desde finales de octubre y salidas sostenidas de ETF. No hay evento macro de alto impacto en las próximas 24 h ni una caída de mercado de -7% o peor, así que no se justifica pausa. Se recomienda cautela general por la incertidumbre elevada, sin medidas específicas para monedas concretas.",
+  "resumen": "El mercado está en miedo extremo (índice 10) tras una caída de capitalización total del -3.34% en 24 h, con BTC cerca de 59.4k USD y en mínimos de varios meses. No hay evento macro de alto impacto en las próximas 24 h ni hackeo o problema de seguridad confirmado en las redes o exchanges. Se mantiene cautela general por volatilidad y miedo extremo, sin pausa ni alerta sobre posiciones.",
   "motivos": [
-    "Índice Miedo/Codicia en 10 (Extreme Fear) y sostenido en niveles similares durante 7 días.",
-    "Capitalización total -3.6% en 24 h y BTC en torno a 59.000 USD tras una caída de ~27% desde el 28 de octubre.",
-    "Salidas netas continuadas de ETF de Bitcoin (BlackRock IBIT con ~2.8 mil millones de USD de salidas en ocho sesiones).",
-    "Noticias negativas relevantes pero no graves: venta de ETH por una wallet vinculada a WLFI y caída de WLFI; no afectan directamente a las monedas operadas.",
-    "Sin eventos macro de alto impacto en 24 h y sin hackeo ni anomalía en las 10 monedas operadas, por lo que no se decreta pausa."
+    "Miedo extremo sostenido (índice 10, con valores de 10-13 durante 7 días).",
+    "Capitalización total -3.34% en 24 h y BTC en mínimos de varios meses, con salidas de ETF de BTC (BlackRock IBIT, ~2.8 mil M$ en 8 sesiones).",
+    "Noticias negativas relevantes pero no graves: venta de 12,121 ETH por una wallet vinculada a WLFI y petición de deslistado del token WLFI; no afectan directamente a las monedas operadas.",
+    "Sin eventos macro USD de alto impacto en 24 h; la alerta de actualización urgente de Solana (Agave v4.4.2) indica que la red opera con normalidad, por lo que no justifica pausa para SOL."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-28T17:45:00+00:00",
-  "valido_hasta": "2026-11-28T20:45:00+00:00",
+  "generado": "2026-11-28T18:48:36+00:00",
+  "valido_hasta": "2026-11-28T21:48:36+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 10,
-    "cambio_mercado_24h": -3.6,
-    "noticias_analizadas": 21,
+    "cambio_mercado_24h": -3.34,
+    "noticias_analizadas": 23,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -41,6 +40,11 @@
       "link": "https://www.newsbtc.com/altcoin-news/solana-news-urgent-validator-upgrade/"
     },
     {
+      "titulo": "Bitcoin, Ethereum and Solana Face Grim Year-End Prediction Market Odds",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/price-predictions/bitcoin-ethereum-and-solana-face-grim-year-end-prediction-market-odds/"
+    },
+    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
@@ -51,25 +55,20 @@
       "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
     },
     {
-      "titulo": "Justin Sun Demands Regulators Probe Trump-Backed WLFI Project",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/crypto-news/justin-sun-demands-regulators-probe-trump-backed-wlfi-project/"
-    },
-    {
-      "titulo": "Trump-Linked World Liberty Wallet Dumps 12,121 ETH, Locking in a $19M Loss",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/crypto-news/world-liberty-financial-sells-12121-eth-19-million-loss/"
+      "titulo": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7146,
+    "input_tokens": 7338,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 592,
+    "output_tokens": 555,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
