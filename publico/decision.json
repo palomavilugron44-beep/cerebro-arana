@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 10, con una semana sostenida en 10-13) y la capitalización total cae un 3.59% en 24 h, con BTC cerca de 59.300 USD tras una caída de alrededor del 27% desde finales de octubre. No hay eventos macro de alto impacto en las próximas 24 h ni hackeos o problemas de exchange que obliguen a pausar, pero sí salidas de ETF y la venta de ETH ligada a WLFI. Por ello se aplica cautela de forma general por el miedo extremo y cautela adicional en ETH por la noticia de WLFI.",
+  "resumen": "El mercado está en miedo extremo (índice 10) con la capitalización total cayendo -3.67% en 24 h y BTC cerca de 59.000 USD tras caídas de unos 27% desde finales de octubre. No hay eventos macro de alto impacto en las próximas 24 h ni hackeos activos contra BTC, SOL u otras monedas del bot, aunque la salida de ETF y la venta de ETH por una wallet de WLFI justifican cautela. Se aplica cautela global por el miedo extremo y cautela específica en ETH por la venta vinculada a WLFI.",
   "motivos": [
-    "Índice Miedo/Codicia en 10 (Extreme Fear) y sostenido en niveles similares durante 7 días.",
-    "Capitalización total -3.59% en 24 h y BTC en mínimos de varios meses, con salidas de ETF de Bitcoin por unos 2.800 M USD en ocho sesiones.",
-    "Sin eventos macro de alto impacto en las próximas 24 h.",
-    "ETH: wallet vinculada a WLFI vendió 12.121 ETH (~20 M USD) con pérdida realizada; Justin Sun pide investigación y deslistado de WLFI. Riesgo reputacional sobre el ecosistema, sin evidencia de anomalía en la red ni en Binance.",
-    "No hay indicios de hackeo activo en exchange o red que justifique pausa; el hackeo de Liquid Network es de septiembre y los fondos restantes se movieron sin afectar a los precios de BTC de forma relevante."
+    "Índice Miedo/Codicia en 10 (Extreme Fear) y sostenido entre 10 y 13 durante 7 días.",
+    "Capitalización total -3.67% en 24 h con BTC cerca de 59.000 USD y caída de unos 27% desde el 28 de octubre.",
+    "Salidas netas de 2.8 mil millones USD en ETF de BTC de BlackRock en ocho sesiones, según NewsBTC.",
+    "Venta de 12.121 ETH (unos 20 M USD) por una wallet de WLFI y petición de Justin Sun para deslistar el token; riesgo reputacional y de presión vendedora en ETH.",
+    "No hay eventos macro de alto impacto USD en las próximas 24 h ni incidentes de seguridad o halts que afecten a las monedas operadas; la caída no se considera brusca de nivel grave (-3.67%)."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-28T19:52:42+00:00",
-  "valido_hasta": "2026-11-28T22:52:42+00:00",
+  "generado": "2026-11-28T20:47:27+00:00",
+  "valido_hasta": "2026-11-28T23:47:27+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 10,
-    "cambio_mercado_24h": -3.59,
-    "noticias_analizadas": 21,
+    "cambio_mercado_24h": -3.67,
+    "noticias_analizadas": 20,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -62,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7103,
+    "input_tokens": 6980,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 762,
+    "output_tokens": 730,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
