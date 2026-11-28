@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 10 durante toda la semana), con la capitalización total cayendo 3.62% en 24 h y BTC cerca de 59.000 USD tras una caída de alrededor del 27% desde finales de octubre. Hay salidas récord de ETF de bitcoin (5.780 M USD en noviembre) y noticias negativas relevantes, como la venta de ETH por la wallet de WLFI y el llamado de Justin Sun a deslistar WLFI, pero no hay un hackeo activo de red/exchange, ni una caída de mercado de -7% o peor, ni eventos macro de alto impacto en las próximas 24 h. Por eso subo a cautela global, con cautela adicional para ETH, sin llegar a pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 10, sostenido una semana) con la capitalización total cayendo un -3.33% en 24 h y salidas récord de ETFs de bitcoin (5.780 M$ en noviembre). No hay un evento macro de alto impacto en las próximas 24 h ni una caída de -7% o peor, ni un hackeo que afecte directamente a las monedas operadas. Por ello se elige cautela general (mitad de tamaño en compras nuevas) y no pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 10 (Extreme Fear) sostenido durante 7 días.",
-    "Capitalización total -3.62% en 24 h y BTC en mínimos de varios meses, con salidas récord de ETF de BTC (8 sesiones seguidas de salidas).",
-    "Venta de 12.121 ETH (~20 M USD) por una wallet de reserva de World Liberty Financial con pérdida de ~19 M USD, y llamado de Justin Sun a regulación y deslistado de WLFI: noticia negativa relevante para ETH, pero no grave a nivel de red.",
-    "Hackeo de Liquid Network de septiembre: los fondos restantes se movieron, pero es un hecho antiguo sin impacto nuevo en las monedas operadas.",
-    "No hay eventos macro de alto impacto en 24 h ni caída de mercado de -7% o peor; no se cumplen criterios de pausa."
+    "Índice Miedo/Codicia en 10 (Extreme Fear) y sostenido entre 10 y 13 durante 7 días.",
+    "Capitalización total -3.33% en 24 h y salidas récord de ETFs spot de bitcoin (8 sesiones seguidas de salidas, 5.780 M$ en noviembre).",
+    "BTC cerca de 59.000 USD tras caída de ~27% desde el 28 de oct; ETH y SOL también en mínimos multimensuales.",
+    "Noticias de hackeo (Liquid Network, movimiento de fondos robados) y venta de 12.121 ETH de una wallet vinculada a WLFI: negativas pero no afectan directamente a las monedas operadas.",
+    "Sin eventos económicos USD de alto impacto en 24 h; caídas diarias de las monedas operadas son moderadas (entre -0.11% y -2.55%), sin señales de anomalía (halt, depeg, delist) en las monedas del bot."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-28T21:45:12+00:00",
-  "valido_hasta": "2026-11-29T00:45:12+00:00",
+  "generado": "2026-11-28T22:43:06+00:00",
+  "valido_hasta": "2026-11-29T01:43:06+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 10,
-    "cambio_mercado_24h": -3.62,
-    "noticias_analizadas": 19,
+    "cambio_mercado_24h": -3.33,
+    "noticias_analizadas": 18,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -62,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6864,
+    "input_tokens": 6715,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 791,
+    "output_tokens": 637,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
