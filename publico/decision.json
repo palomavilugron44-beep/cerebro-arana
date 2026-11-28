@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 10, sostenido una semana) con la capitalización total cayendo un -3.33% en 24 h y salidas récord de ETFs de bitcoin (5.780 M$ en noviembre). No hay un evento macro de alto impacto en las próximas 24 h ni una caída de -7% o peor, ni un hackeo que afecte directamente a las monedas operadas. Por ello se elige cautela general (mitad de tamaño en compras nuevas) y no pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 10, sostenido una semana) con la capitalización total cayendo un -3.16% en 24 h y salidas récord de ETFs de bitcoin (5.780 M$ en noviembre). No hay un evento de caída brusca de -7% ni un dato macro de alto impacto en las próximas horas, así que la situación encaja en cautela y no en pausa. Las noticias de hackeo (Liquid Network) y la venta de WLFI son incidentes concretos pero no afectan directamente a las monedas operadas.",
   "motivos": [
-    "Índice Miedo/Codicia en 10 (Extreme Fear) y sostenido entre 10 y 13 durante 7 días.",
-    "Capitalización total -3.33% en 24 h y salidas récord de ETFs spot de bitcoin (8 sesiones seguidas de salidas, 5.780 M$ en noviembre).",
-    "BTC cerca de 59.000 USD tras caída de ~27% desde el 28 de oct; ETH y SOL también en mínimos multimensuales.",
-    "Noticias de hackeo (Liquid Network, movimiento de fondos robados) y venta de 12.121 ETH de una wallet vinculada a WLFI: negativas pero no afectan directamente a las monedas operadas.",
-    "Sin eventos económicos USD de alto impacto en 24 h; caídas diarias de las monedas operadas son moderadas (entre -0.11% y -2.55%), sin señales de anomalía (halt, depeg, delist) en las monedas del bot."
+    "Miedo extremo sostenido (índice 10, rango 10-13 en 7 días) y capitalización total -3.16% en 24 h.",
+    "Salidas récord de ETFs spot de bitcoin: 5.780 M$ en noviembre y ocho sesiones seguidas con salidas.",
+    "BTC cerca de 59.000 USD tras una caída de ~27% desde el 28 de octubre; tendencia bajista en mercado.",
+    "Sin eventos macro de alto impacto en las próximas 24 h, por lo que no se justifica pausa.",
+    "Incidentes de seguridad (hackeo de Liquid Network, venta de WLFI) no afectan directamente a las monedas operadas; sin señales de anomalía en ninguna moneda (sin halt, depeg ni delist)."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-28T22:43:06+00:00",
-  "valido_hasta": "2026-11-29T01:43:06+00:00",
+  "generado": "2026-11-28T23:41:13+00:00",
+  "valido_hasta": "2026-11-29T02:41:13+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 10,
-    "cambio_mercado_24h": -3.33,
-    "noticias_analizadas": 18,
+    "cambio_mercado_24h": -3.16,
+    "noticias_analizadas": 19,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -62,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6715,
+    "input_tokens": 6845,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 637,
+    "output_tokens": 588,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
