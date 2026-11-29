@@ -1,25 +1,26 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 11, sostenido una semana) con la capitalización total -3.3% en 24 h y salidas récord de ETFs de bitcoin en noviembre (5.39 B USD). No hay eventos macro de alto impacto en las próximas 24 h ni una caída de -7% o peor, ni hackeos activos contra las monedas operadas, así que no justifica pausa. Se aplica cautela general por la incertidumbre elevada y la presión bajista, sin medidas específicas por moneda.",
+  "resumen": "El índice Miedo/Codicia está en 11 (miedo extremo) de forma sostenida durante 7 días, y la capitalización total cae un 3.01% en 24 h con salidas récord de ETF de bitcoin (5.39 mil millones de dólares en noviembre). No hay eventos macro de alto impacto en las próximas 24 h ni una caída de mercado de -7% ni una anomalía en las monedas operadas. Por ello se elige cautela general (no pausa), que reduce a la mitad el tamaño de nuevas compras sin frenar al bot por completo.",
   "motivos": [
-    "Índice Miedo/Codicia en 11 (Extreme Fear) de forma sostenida durante los últimos 7 días.",
-    "Capitalización total cripto -3.3% en 24 h, sin llegar al umbral de -7% que justificaría pausa.",
-    "Salidas récord de ETFs spot de bitcoin en noviembre (5.39 B USD) y BTC con más de la mitad del suministro en pérdida, lo que indica presión bajista relevante pero no grave.",
-    "Los hackeos mencionados (Liquid Network, ocurrido en septiembre) no afectan directamente a las monedas operadas ni son un evento nuevo que requiera pausa.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h; los precios de las monedas operadas muestran variaciones 24 h moderadas (entre -1.1% y +1.2%)."
+    "Índice Miedo/Codicia en 11 (Extreme Fear) y en rango 10-13 durante los últimos 7 días.",
+    "Capitalización total -3.01% en 24 h y salidas récord de ETF spot de bitcoin en noviembre (5.39 mil millones de dólares).",
+    "Alrededor del 55% del suministro de BTC en pérdida, según analistas; mercado frágil pero sin caída brusca de -7% ni liquidaciones masivas confirmadas.",
+    "Hackeo de la red Liquid (Blockstream) de septiembre; los fondos robados se movieron, pero no es un problema activo de seguridad de una red operada por el bot.",
+    "Sin eventos económicos USD de alto impacto en 24 h; ninguna moneda muestra halt, depeg o delist.",
+    "Riesgo de exchange no grave: Binance avanza en aprobación para Bhutan y movió BTC de su fondo de emergencia a tesorería, sin indicar problema operativo."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-29T05:59:53+00:00",
-  "valido_hasta": "2026-11-29T08:59:53+00:00",
+  "generado": "2026-11-29T07:07:40+00:00",
+  "valido_hasta": "2026-11-29T10:07:40+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 11,
-    "cambio_mercado_24h": -3.3,
-    "noticias_analizadas": 12,
-    "articulos_leidos": 8,
+    "cambio_mercado_24h": -3.01,
+    "noticias_analizadas": 9,
+    "articulos_leidos": 7,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
@@ -46,30 +47,30 @@
       "link": "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/"
     },
     {
-      "titulo": "Bitcoin, Ethereum and Solana Face Grim Year-End Prediction Market Odds",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/price-predictions/bitcoin-ethereum-and-solana-face-grim-year-end-prediction-market-odds/"
-    },
-    {
-      "titulo": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter"
-    },
-    {
       "titulo": "Binance Moves Toward Bhutan Hub for Asia With Preliminary Approval",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/exchanges/binance-moves-toward-bhutan-hub-for-asia-with-preliminary-approval/"
+    },
+    {
+      "titulo": "Bitcoin Held at a Loss Tops 2022 Bear Market Levels, Analyst Says",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-held-at-a-loss-tops-2022-bear-market-levels-analyst-says/"
+    },
+    {
+      "titulo": "Peter Schiff Sees More Reasons to Sell as Bitcoin and Ether Slide",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/peter-schiff-sees-more-reasons-to-sell-as-bitcoin-and-ether-slide/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6071,
+    "input_tokens": 5477,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 608,
+    "output_tokens": 666,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
