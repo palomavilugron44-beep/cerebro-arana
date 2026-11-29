@@ -1,23 +1,30 @@
 {
   "modo": "cautela",
-  "monedas": {},
-  "resumen": "El miedo extremo (índice 11, 17 días consecutivos) domina el mercado, la capitalización total cae un 4% en 24 h y los ETF de bitcoin registran salidas récord en noviembre. Esto justifica cautela general, aunque no hay una caída brusca con liquidaciones masivas ni evento macro de alto impacto en las próximas 24 h. BNB recibe cautela adicional por el exploit en un protocolo de su red.",
+  "monedas": {
+    "BNBUSDT": {
+      "modo": "pausa",
+      "motivo": "Exploit de POTS Money en BNB Chain (~5.7 M USD drenados), riesgo de seguridad en la red/ecosistema; situación grave para el activo de esa red, aunque BNB no está directamente afectado",
+      "multiplicador_riesgo": 0.0
+    }
+  },
+  "resumen": "El mercado está en miedo extremo (índice 11, 17 días seguidos) con la capitalización total cayendo -3.49% en 24 h y salidas récord de ETFs de BTC en noviembre. No hay eventos macro de alto impacto en las próximas 24 h, y la caída de 24 h no alcanza el umbral de -7%. Por ello se elige cautela global, y pausa solo para BNBUSDT por el exploit en BNB Chain.",
   "motivos": [
-    "Índice Miedo/Codicia en 11 (Extreme Fear) durante 17 días seguidos, con alta volatilidad y salidas récord de ETF de bitcoin en noviembre (unos 5,5 mil millones USD).",
-    "Capitalización total cripto -4,03% en 24 h; no alcanza el umbral de -7% para pausa.",
-    "Exploit de 5,7 M USD en POTS Money en BNB Chain (IBS a casi cero); incidente en un protocolo DeFi, no un fallo de BNB ni de Binance, por lo que se aplica cautela solo a BNBUSDT.",
-    "No hay eventos macro de alto impacto USD en las próximas 24 h; BTC cerca de 60.000 USD, el resto de monedas con variaciones diarias moderadas (-2,4% a 0%).",
-    "Noticias de Binance (Bhutan, HK stocks en USDC) y de cryptographers no son riesgos graves para las monedas operadas."
+    "Índice Miedo/Codicia en 11 (Extreme Fear) de forma sostenida durante 7 días y 17 días seguidos en miedo extremo",
+    "Capitalización total -3.49% en 24 h y BTC cerca de 60.000 USD tras caer más de 20% en noviembre",
+    "Salidas récord de ETFs spot de BTC (~5.5-6 mil millones USD en noviembre)",
+    "Exploit de POTS Money en BNB Chain por ~5.7 M USD con token IBS a cero: riesgo de seguridad de la red BNB Chain, motivo para pausar BNBUSDT",
+    "No hay eventos económicos USD de alto impacto en las próximas 24 h, por lo que no se activa pausa global",
+    "Caída de capitalización inferior al umbral de -7% y sin liquidaciones en cascada confirmadas: no procede pausa global"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-29T22:47:16+00:00",
-  "valido_hasta": "2026-11-30T01:47:16+00:00",
+  "generado": "2026-11-29T23:45:34+00:00",
+  "valido_hasta": "2026-11-30T02:45:34+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 11,
-    "cambio_mercado_24h": -4.03,
+    "cambio_mercado_24h": -3.49,
     "noticias_analizadas": 19,
     "articulos_leidos": 8,
     "fuentes": {
@@ -34,6 +41,11 @@
       "titulo": "Hackers Drain $5.7 Million From POTS Money, Sending IBS Token to Near Zero",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/crypto-news/bnb-chain-exploit-pots-money-ibs-token/"
+    },
+    {
+      "titulo": "Bitcoin Price Faces 20% November Loss as Analysts Question Tax Selling",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/bitcoin-price-faces-20-november-loss-as-analysts-question-tax-selling/"
     },
     {
       "titulo": "Crypto Fear and Greed Index Hits 11 as ‘Extreme Fear’ Enters 17th Straight Day",
@@ -54,22 +66,17 @@
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/mining/kuwait-seizes-hundreds-of-bitcoin-miners-in-residential-mining-bust/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6824,
+    "input_tokens": 6861,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 709,
+    "output_tokens": 690,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
