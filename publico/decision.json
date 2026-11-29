@@ -1,23 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 11, durante toda la última semana) y la capitalización total cae un 3.69% en 24 h, con salidas récord de ETFs de bitcoin (5.78 mil millones en noviembre). Sin embargo, no hay una caída brusca que supere el umbral de -7%, ni un evento macro de alto impacto en las próximas 24 h, ni un hackeo o problema que afecte directamente a las monedas operadas. Por ello se elige cautela general, con el bot operando a la mitad del tamaño en lugar de pausar.",
+  "resumen": "El mercado está en miedo extremo (índice 11, sostenido una semana) y la capitalización total cae un 3.84% en 24 h, con salidas récord de ETFs de bitcoin (5.780 M USD en noviembre). No hay eventos macro de alto impacto en 24 h ni un hackeo que afecte directamente a las monedas operadas, así que no hay motivo para pausar. La incertidumbre elevada justifica reducir a la mitad el tamaño de las compras nuevas de forma global.",
   "motivos": [
-    "Miedo extremo sostenido (índice 11 en los últimos 7 días) y capitalización total -3.69% en 24 h.",
-    "Salidas récord de ETFs spot de bitcoin (5.78 mil millones de dólares en noviembre, ocho sesiones seguidas con salidas) y tendencia bajista en BTC y ETH.",
-    "Noticias de seguridad (exploit de Liquid Network, alerta de iOS, venta de ETH por una wallet de WLFI) son relevantes pero no afectan directamente a las monedas operadas ni son de riesgo grave e inmediato.",
-    "No hay eventos macro de alto impacto en las próximas 24 h, por lo que no se justifica pausa."
+    "Índice Miedo/Codicia en 11 (Extreme Fear) de forma sostenida durante los últimos 7 días.",
+    "Capitalización total -3.84% en 24 h con salidas récord de ETFs spot de bitcoin (8 sesiones seguidas de salidas).",
+    "Hackeos recientes (Liquid Network, movimiento de 598.5 BTC) y venta de 12.121 ETH ligada a WLFI: noticias negativas relevantes pero no afectan directamente a las monedas operadas ni son una caída de mercado grave.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no se activa pausa.",
+    "Ninguna moneda muestra situación anómala (halt, depeg, delist) en los datos entregados."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-29T01:03:52+00:00",
-  "valido_hasta": "2026-11-29T04:03:52+00:00",
+  "generado": "2026-11-29T02:14:07+00:00",
+  "valido_hasta": "2026-11-29T05:14:07+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 11,
-    "cambio_mercado_24h": -3.69,
-    "noticias_analizadas": 18,
+    "cambio_mercado_24h": -3.84,
+    "noticias_analizadas": 14,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -45,11 +46,6 @@
       "link": "https://news.bitcoin.com/price-predictions/bitcoin-ethereum-and-solana-face-grim-year-end-prediction-market-odds/"
     },
     {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
       "titulo": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
       "fuente": "Decrypt",
       "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter"
@@ -58,17 +54,22 @@
       "titulo": "Justin Sun Demands Regulators Probe Trump-Backed WLFI Project",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/crypto-news/justin-sun-demands-regulators-probe-trump-backed-wlfi-project/"
+    },
+    {
+      "titulo": "Peter Schiff Sees More Reasons to Sell as Bitcoin and Ether Slide",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/peter-schiff-sees-more-reasons-to-sell-as-bitcoin-and-ether-slide/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6718,
+    "input_tokens": 6323,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 568,
+    "output_tokens": 571,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
