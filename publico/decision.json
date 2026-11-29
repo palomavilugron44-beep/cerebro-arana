@@ -3,29 +3,28 @@
   "monedas": {
     "BNBUSDT": {
       "modo": "pausa",
-      "motivo": "Exploit de 5.7M USD en un pool de liquidez de BNB Chain (protocolo POTS/IBS); riesgo de seguridad en DeFi, no de BNB en sí, pero se pausan compras nuevas en BNB por precaución.",
+      "motivo": "Exploit de POTS Money (IBS) en BNB Chain: drenaje de ~5.7 M USDT y token a cero; riesgo de seguridad de DeFi en la red BNB, no de BNB en sí.",
       "multiplicador_riesgo": 0.0
     }
   },
-  "resumen": "El índice Miedo/Codicia está en 11 (miedo extremo, 17 días seguidos) con BTC cerca de 60.000 USD, salidas récord de ETF en noviembre (~5.5 mil millones USD) y la capitalización total cae -2.78% en 24 h, sin caída brusca de tipo liquidación masiva. No hay eventos macro de alto impacto en las próximas 24 h. Se elige cautela global por el miedo extremo y la volatilidad, y pausa solo en BNB por el exploit de un protocolo en BNB Chain, sin que haya afectado a BNB ni a Binance directamente.",
+  "resumen": "El índice Miedo/Codicia está en 11 (miedo extremo, 17 días consecutivos) con salidas récord de ETF de bitcoin en noviembre (-5.5 mil M USD) y BTC cerca de 60.000 USD, aunque la capitalización total cae solo -2.8% en 24 h y no hay eventos macro de alto impacto en las próximas 24 h. El exploit de POTS Money en BNB Chain es un incidente concreto, pero afecta a un protocolo y token concretos (IBS), no a BNB ni al conjunto del mercado. Por ello se mantiene el modo global en cautela por el miedo extremo, y se pone BNB en pausa como medida preventiva ante un riesgo de seguridad en su red.",
   "motivos": [
-    "[",
-    "\"",
-    "M",
-    "i",
-    "e",
-    "d"
+    "Miedo extremo sostenido (11/100, 17 días seguidos) y salidas récord de ETF de BTC en noviembre (~5.5 mil M USD).",
+    "Capitalización total -2.81% en 24 h, sin caída brusca de -7% ni liquidaciones masivas en curso.",
+    "Sin eventos macro de alto impacto USD en las próximas 24 h.",
+    "Exploit de POTS Money (~5.7 M USDT) en BNB Chain: incidente de seguridad de un protocolo DeFi concreto, con el token IBS a cero; pausa preventiva en BNB por riesgo de red/ecosistema.",
+    "Resto de noticias (ETF, opiniones, rumores de IA, noticias de Binance y regulación) no son riesgos graves ni inmediatos."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-29T19:54:03+00:00",
-  "valido_hasta": "2026-11-29T22:54:03+00:00",
+  "generado": "2026-11-29T20:49:25+00:00",
+  "valido_hasta": "2026-11-29T23:49:25+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 11,
-    "cambio_mercado_24h": -2.78,
-    "noticias_analizadas": 20,
+    "cambio_mercado_24h": -2.81,
+    "noticias_analizadas": 19,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -69,14 +68,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7015,
+    "input_tokens": 6930,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 736,
+    "output_tokens": 759,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
