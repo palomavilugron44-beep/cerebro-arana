@@ -1,25 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 11 (miedo extremo) de forma sostenida durante 7 días, la capitalización total cae -1,58% en 24 h y BTC ronda 59.900 USD tras perder el mínimo de julio, con salidas récord de ETF spot de BTC. No hay eventos macro de alto impacto en 24 h ni un desplome del mercado de -7% o peor, así que no justifica pausa global. Se aplica cautela general por miedo extremo y se añade cautela puntual a BNB por el exploit del protocolo POTS Money en BNB Chain, que no afecta directamente al activo BNB pero sí eleva el riesgo del ecosistema.",
+  "resumen": "El mercado está en miedo extremo (índice 11, sostenido durante 7 días) con la capitalización total cayendo un 3.16% en 24 h y salidas récord de ETF de bitcoin en noviembre. No hay eventos macro de alto impacto en las próximas 24 h, y el exploit de Pots Money (IBS, BNB Chain) afecta a un token que el bot no opera. Por ello se recomienda cautela general, no pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 11 (Extreme Fear) con valores entre 10 y 13 durante los últimos 7 días.",
-    "Capitalización total -1,58% en 24 h y salidas récord de 5,39 mil M USD de ETF spot de BTC en noviembre.",
-    "BTC cayó a 55.100 USD el sábado, por debajo del mínimo intradía de julio, con advertencias de bear market.",
-    "Exploit de 5,7 M USD en POTS Money (BNB Chain) con token IBS a casi cero: incidente de seguridad relevante en el ecosistema BNB, pero no grave a nivel de la red o del exchange.",
-    "Sin eventos macro de alto impacto USD en las próximas 24 h.",
-    "No hay señales de caída brusca de mercado de -7% o peor ni de halt, depeg o delist de las monedas operadas."
+    "Índice Miedo/Codicia en 11 (Extreme Fear) de forma sostenida durante los últimos 7 días",
+    "Capitalización total -3.16% en 24 h y salidas récord de ETF de bitcoin (5.39 mil millones USD en noviembre)",
+    "BTC cayó a 55.100 USD el sábado, por debajo del mínimo intradía de julio, con debate sobre un mercado bajista",
+    "Exploit de 5.7 M USD en Pots Money (IBS) en BNB Chain: riesgo DeFi concreto, pero el token IBS no está en la lista del bot y no afecta directamente a BNB ni a las monedas operadas",
+    "No hay eventos económicos USD de alto impacto en las próximas 24 h, por lo que no procede pausa macro"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-29T14:51:07+00:00",
-  "valido_hasta": "2026-11-29T17:51:07+00:00",
+  "generado": "2026-11-29T15:44:31+00:00",
+  "valido_hasta": "2026-11-29T18:44:31+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 11,
-    "cambio_mercado_24h": -1.58,
-    "noticias_analizadas": 15,
+    "cambio_mercado_24h": -3.16,
+    "noticias_analizadas": 16,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -47,30 +46,30 @@
       "link": "https://news.bitcoin.com/featured/bitcoin-etf-outflows-hit-5-39b-an-eth-whales-31k-to-87m-bet-and-more-weekly-recap/"
     },
     {
+      "titulo": "Bitcoin Price: $257 Million in Short Liquidations at Risk Above $59,900",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/news/bitcoin/bitcoin-price-short-liquidation-risk/"
+    },
+    {
+      "titulo": "IBS Token Crashes to Zero After $5.72M Pots Money Exploit",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/security/ibs-token-crashes-to-zero-after-5-72m-pots-money-exploit/"
+    },
+    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Bear Markets Back on the Menu — Week in Review",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/opinion-and-analysis/bear-markets-back-on-the-menu-week-in-review/"
-    },
-    {
-      "titulo": "Binance Unlocks Over 1,000 Hong Kong Stocks for Global USDC Trading",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/exchanges/binance-unlocks-over-1000-hong-kong-stocks-for-global-usdc-trading/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6307,
+    "input_tokens": 6513,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 765,
+    "output_tokens": 554,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
