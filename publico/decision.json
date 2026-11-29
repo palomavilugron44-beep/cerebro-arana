@@ -1,23 +1,29 @@
 {
   "modo": "cautela",
-  "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 11, sostenido una semana) con la capitalización total cayendo un 3,22% en 24 h y ETF de bitcoin con salidas récord en noviembre. No hay eventos macro de alto impacto en 24 h ni caída brusca de la magnitud que exige pausa. Se recomienda cautela general por la incertidumbre elevada y cautela adicional en BNB por el exploit en su ecosistema.",
+  "monedas": {
+    "BNBUSDT": {
+      "modo": "pausa",
+      "motivo": "Exploit de ~5.7M USDT en un pool de BNB Chain (protocolo POTS/IBS); riesgo de seguridad de DeFi en la red, aunque BNB en sí no aparece afectado.",
+      "multiplicador_riesgo": 0.0
+    }
+  },
+  "resumen": "El mercado está en miedo extremo (índice 11, sostenido una semana) con la capitalización total cayendo -3.45% en 24 h y salidas récord de ETFs de Bitcoin en noviembre. No hay eventos macro de alto impacto en 24 h, pero la volatilidad y la incertidumbre justifican cautela global. Para BNB pongo pausa por el exploit en su cadena, que es un riesgo concreto aunque el token BNB no figura como afectado directamente.",
   "motivos": [
-    "Índice Miedo/Codicia en 11 (Extreme Fear) de forma sostenida durante los últimos 7 días.",
-    "Capitalización total -3,22% en 24 h con salidas récord de ETF de bitcoin en noviembre (5,39 B USD).",
-    "Exploit de ~5,7 M USD en POTS Money (BNB Chain) que hundió su token IBS; riesgo de seguridad DeFi en el ecosistema BNB, no un problema de la moneda BNB.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no se justifica pausa.",
-    "No hay señales de riesgo grave e inmediato sobre el exchange Binance ni sobre el resto de monedas."
+    "Índice Miedo/Codicia en 11 (Extreme Fear) de forma sostenida durante 7 días.",
+    "Capitalización total -3.45% en 24 h y BTC cerca de 59.9k tras caer a 55.1k el sábado, por debajo del mínimo intradía de julio.",
+    "Salidas de ETFs spot de Bitcoin por unos 5.5 mil millones en noviembre, récord histórico mensual.",
+    "Exploit de 5.7M USDT en el pool IBS/USDT de POTS Money en BNB Chain; el token IBS cayó a casi cero. Afecta al ecosistema de BNB Chain, no al token BNB directamente.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-29T16:47:08+00:00",
-  "valido_hasta": "2026-11-29T19:47:08+00:00",
+  "generado": "2026-11-29T17:44:59+00:00",
+  "valido_hasta": "2026-11-29T20:44:59+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 11,
-    "cambio_mercado_24h": -3.22,
+    "cambio_mercado_24h": -3.45,
     "noticias_analizadas": 18,
     "articulos_leidos": 8,
     "fuentes": {
@@ -41,11 +47,6 @@
       "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin ETF Outflows Hit $5.39B, an ETH Whale’s $31K to $87M Bet, And More – Weekly Recap",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/bitcoin-etf-outflows-hit-5-39b-an-eth-whales-31k-to-87m-bet-and-more-weekly-recap/"
-    },
-    {
       "titulo": "Bitcoin Price: $257 Million in Short Liquidations at Risk Above $59,900",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/news/bitcoin/bitcoin-price-short-liquidation-risk/"
@@ -59,17 +60,22 @@
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6775,
+    "input_tokens": 6709,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 628,
+    "output_tokens": 656,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
