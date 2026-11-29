@@ -1,30 +1,24 @@
 {
   "modo": "cautela",
-  "monedas": {
-    "BNBUSDT": {
-      "modo": "pausa",
-      "motivo": "Exploit de ~5.7M USDT en un pool de BNB Chain (protocolo POTS/IBS); riesgo de seguridad de DeFi en la red, aunque BNB en sí no aparece afectado.",
-      "multiplicador_riesgo": 0.0
-    }
-  },
-  "resumen": "El mercado está en miedo extremo (índice 11, sostenido una semana) con la capitalización total cayendo -3.45% en 24 h y salidas récord de ETFs de Bitcoin en noviembre. No hay eventos macro de alto impacto en 24 h, pero la volatilidad y la incertidumbre justifican cautela global. Para BNB pongo pausa por el exploit en su cadena, que es un riesgo concreto aunque el token BNB no figura como afectado directamente.",
+  "monedas": {},
+  "resumen": "El mercado está en miedo extremo (índice 11, sostenido una semana) con la capitalización total cayendo un 2.29% en 24 h y salidas récord de ETFs de Bitcoin en noviembre (-5.5 mil millones de dólares). Además, BTC cayó recientemente a 55.100 dólares, por debajo del mínimo intradía de julio, lo que apunta a volatilidad elevada. No hay un evento macro de alto impacto en 24 h ni una caída brusca de más del 7%, así que no procede la pausa; se recomienda cautela general.",
   "motivos": [
-    "Índice Miedo/Codicia en 11 (Extreme Fear) de forma sostenida durante 7 días.",
-    "Capitalización total -3.45% en 24 h y BTC cerca de 59.9k tras caer a 55.1k el sábado, por debajo del mínimo intradía de julio.",
-    "Salidas de ETFs spot de Bitcoin por unos 5.5 mil millones en noviembre, récord histórico mensual.",
-    "Exploit de 5.7M USDT en el pool IBS/USDT de POTS Money en BNB Chain; el token IBS cayó a casi cero. Afecta al ecosistema de BNB Chain, no al token BNB directamente.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h."
+    "Índice Miedo/Codicia en Extreme Fear (11) durante los últimos 7 días.",
+    "Capitalización total -2.29% en 24 h y BTC con mínimo reciente de 55.100 dólares, por debajo del mínimo de julio.",
+    "Salidas récord de ETFs spot de Bitcoin (unos 5.500 millones de dólares en noviembre).",
+    "Sin eventos macro de alto impacto en 24 h; la caída no supera el umbral de -7% para pausa.",
+    "El exploit de Pots Money (IBS, BNB Chain) afecta a un token ajeno a las monedas operadas; no se considera riesgo directo para BNB, así que no se aplica restricción específica."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-29T17:44:59+00:00",
-  "valido_hasta": "2026-11-29T20:44:59+00:00",
+  "generado": "2026-11-29T18:50:19+00:00",
+  "valido_hasta": "2026-11-29T21:50:19+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 11,
-    "cambio_mercado_24h": -3.45,
-    "noticias_analizadas": 18,
+    "cambio_mercado_24h": -2.29,
+    "noticias_analizadas": 20,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -68,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6709,
+    "input_tokens": 6947,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 656,
+    "output_tokens": 568,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
