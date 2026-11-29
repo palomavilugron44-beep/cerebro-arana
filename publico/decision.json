@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 11, sostenido durante 7 días) con la capitalización total cayendo un 3.16% en 24 h y salidas récord de ETF de bitcoin en noviembre. No hay eventos macro de alto impacto en las próximas 24 h, y el exploit de Pots Money (IBS, BNB Chain) afecta a un token que el bot no opera. Por ello se recomienda cautela general, no pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 11, sostenido una semana) con la capitalización total cayendo un 3,22% en 24 h y ETF de bitcoin con salidas récord en noviembre. No hay eventos macro de alto impacto en 24 h ni caída brusca de la magnitud que exige pausa. Se recomienda cautela general por la incertidumbre elevada y cautela adicional en BNB por el exploit en su ecosistema.",
   "motivos": [
-    "Índice Miedo/Codicia en 11 (Extreme Fear) de forma sostenida durante los últimos 7 días",
-    "Capitalización total -3.16% en 24 h y salidas récord de ETF de bitcoin (5.39 mil millones USD en noviembre)",
-    "BTC cayó a 55.100 USD el sábado, por debajo del mínimo intradía de julio, con debate sobre un mercado bajista",
-    "Exploit de 5.7 M USD en Pots Money (IBS) en BNB Chain: riesgo DeFi concreto, pero el token IBS no está en la lista del bot y no afecta directamente a BNB ni a las monedas operadas",
-    "No hay eventos económicos USD de alto impacto en las próximas 24 h, por lo que no procede pausa macro"
+    "Índice Miedo/Codicia en 11 (Extreme Fear) de forma sostenida durante los últimos 7 días.",
+    "Capitalización total -3,22% en 24 h con salidas récord de ETF de bitcoin en noviembre (5,39 B USD).",
+    "Exploit de ~5,7 M USD en POTS Money (BNB Chain) que hundió su token IBS; riesgo de seguridad DeFi en el ecosistema BNB, no un problema de la moneda BNB.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no se justifica pausa.",
+    "No hay señales de riesgo grave e inmediato sobre el exchange Binance ni sobre el resto de monedas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-29T15:44:31+00:00",
-  "valido_hasta": "2026-11-29T18:44:31+00:00",
+  "generado": "2026-11-29T16:47:08+00:00",
+  "valido_hasta": "2026-11-29T19:47:08+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 11,
-    "cambio_mercado_24h": -3.16,
-    "noticias_analizadas": 16,
+    "cambio_mercado_24h": -3.22,
+    "noticias_analizadas": 18,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -62,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6513,
+    "input_tokens": 6775,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 554,
+    "output_tokens": 628,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
