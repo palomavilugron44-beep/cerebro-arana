@@ -1,26 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 11 (miedo extremo) de forma sostenida durante 7 días, y la capitalización total cae un 3.01% en 24 h con salidas récord de ETF de bitcoin (5.39 mil millones de dólares en noviembre). No hay eventos macro de alto impacto en las próximas 24 h ni una caída de mercado de -7% ni una anomalía en las monedas operadas. Por ello se elige cautela general (no pausa), que reduce a la mitad el tamaño de nuevas compras sin frenar al bot por completo.",
+  "resumen": "El mercado está en miedo extremo (índice 11, sostenido una semana) con la capitalización total cayendo un -5.4% en 24 h y salidas récord de ETF de bitcoin por 5.39 mil millones en noviembre. Las noticias son negativas pero no constituyen un riesgo grave e inmediato: no hay hackeo que afecte a las monedas del bot, ni acción regulatoria fuerte, ni evento macro de alto impacto en las próximas 24 h. Por incertidumbre elevada se recomienda cautela general, sin pausa ni restricciones por moneda.",
   "motivos": [
-    "Índice Miedo/Codicia en 11 (Extreme Fear) y en rango 10-13 durante los últimos 7 días.",
-    "Capitalización total -3.01% en 24 h y salidas récord de ETF spot de bitcoin en noviembre (5.39 mil millones de dólares).",
-    "Alrededor del 55% del suministro de BTC en pérdida, según analistas; mercado frágil pero sin caída brusca de -7% ni liquidaciones masivas confirmadas.",
-    "Hackeo de la red Liquid (Blockstream) de septiembre; los fondos robados se movieron, pero no es un problema activo de seguridad de una red operada por el bot.",
-    "Sin eventos económicos USD de alto impacto en 24 h; ninguna moneda muestra halt, depeg o delist.",
-    "Riesgo de exchange no grave: Binance avanza en aprobación para Bhutan y movió BTC de su fondo de emergencia a tesorería, sin indicar problema operativo."
+    "Miedo extremo (índice 11) sostenido durante los últimos 7 días",
+    "Capitalización total -5.4% en 24 h y salidas récord de ETF de bitcoin (5.39 mil millones en noviembre)",
+    "BTC con más de la mitad del suministro a pérdida, según analistas (riesgo de mercado bajista)",
+    "Noticias de hackeos (exploits de iOS) relevantes pero sin afectar directamente a las monedas operadas",
+    "Sin eventos macro de alto impacto USD en las próximas 24 h"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-29T07:07:40+00:00",
-  "valido_hasta": "2026-11-29T10:07:40+00:00",
+  "generado": "2026-11-29T08:51:04+00:00",
+  "valido_hasta": "2026-11-29T11:51:04+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 11,
-    "cambio_mercado_24h": -3.01,
+    "cambio_mercado_24h": -5.4,
     "noticias_analizadas": 9,
-    "articulos_leidos": 7,
+    "articulos_leidos": 5,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
@@ -37,16 +36,6 @@
       "link": "https://news.bitcoin.com/featured/bitcoin-etf-outflows-hit-5-39b-an-eth-whales-31k-to-87m-bet-and-more-weekly-recap/"
     },
     {
-      "titulo": "Blackrock Leads Record $5.78B Bitcoin ETF Exodus With $4.83B Exit",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/bitcoin-etf/blackrock-leads-record-5-78b-bitcoin-etf-exodus-with-4-83b-exit/"
-    },
-    {
-      "titulo": "Liquid Network Hackers Move 598.5 BTC After Months of Dormancy",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/"
-    },
-    {
       "titulo": "Binance Moves Toward Bhutan Hub for Asia With Preliminary Approval",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/exchanges/binance-moves-toward-bhutan-hub-for-asia-with-preliminary-approval/"
@@ -60,17 +49,27 @@
       "titulo": "Peter Schiff Sees More Reasons to Sell as Bitcoin and Ether Slide",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/featured/peter-schiff-sees-more-reasons-to-sell-as-bitcoin-and-ether-slide/"
+    },
+    {
+      "titulo": "Pavel Durov and CZ Warn iPhone Users of Massive iOS Hacks",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/security/pavel-durov-and-cz-warn-iphone-users-of-massive-ios-hacks/"
+    },
+    {
+      "titulo": "Brazil Stock Exchange B3 Unveils Open BRL Real Stablecoin",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/stablecoins/brazil-stock-exchange-b3-unveils-open-brl-real-stablecoin/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5477,
+    "input_tokens": 4844,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 666,
+    "output_tokens": 519,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
