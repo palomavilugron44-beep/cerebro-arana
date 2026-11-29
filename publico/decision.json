@@ -1,23 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 11, sostenido una semana) y la capitalización total cae un 3.84% en 24 h, con salidas récord de ETFs de bitcoin (5.780 M USD en noviembre). No hay eventos macro de alto impacto en 24 h ni un hackeo que afecte directamente a las monedas operadas, así que no hay motivo para pausar. La incertidumbre elevada justifica reducir a la mitad el tamaño de las compras nuevas de forma global.",
+  "resumen": "El mercado está en miedo extremo (índice 11 durante toda la última semana) con la capitalización total cayendo un 3,71% en 24 h y salidas récord de los ETF de bitcoin (5.780 M$ en noviembre). Hay noticias negativas relevantes, como el hackeo de Liquid Network y la venta de 12.121 ETH de una wallet vinculada a WLFI, pero no hay una caída brusca de nivel de pausa ni un evento macro de alto impacto en las próximas 24 h. Por ello se recomienda cautela general (mitad de tamaño en compras nuevas) en lugar de pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 11 (Extreme Fear) de forma sostenida durante los últimos 7 días.",
-    "Capitalización total -3.84% en 24 h con salidas récord de ETFs spot de bitcoin (8 sesiones seguidas de salidas).",
-    "Hackeos recientes (Liquid Network, movimiento de 598.5 BTC) y venta de 12.121 ETH ligada a WLFI: noticias negativas relevantes pero no afectan directamente a las monedas operadas ni son una caída de mercado grave.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no se activa pausa.",
-    "Ninguna moneda muestra situación anómala (halt, depeg, delist) en los datos entregados."
+    "Miedo extremo sostenido: índice Miedo/Codicia en 11 y entre 10 y 13 en los últimos 7 días.",
+    "Caída de la capitalización total del -3,71% en 24 h y todas las monedas de la lista en negativo en las últimas 24 h.",
+    "Salidas récord de ETF spot de bitcoin: 5.780 M$ en noviembre, con ocho sesiones consecutivas de salidas.",
+    "Noticias negativas relevantes pero no graves: hackeo de Liquid Network (movimiento de 598,5 BTC), venta de 12.121 ETH de una wallet vinculada a WLFI.",
+    "Sin eventos macro de alto impacto en USD en las próximas 24 h, por lo que no se justifica pausa.",
+    "No hay señales de anomalía en monedas concretas (halt, depeg o delist), por lo que no se aplican restricciones por moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-29T02:14:07+00:00",
-  "valido_hasta": "2026-11-29T05:14:07+00:00",
+  "generado": "2026-11-29T03:57:15+00:00",
+  "valido_hasta": "2026-11-29T06:57:15+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 11,
-    "cambio_mercado_24h": -3.84,
+    "cambio_mercado_24h": -3.71,
     "noticias_analizadas": 14,
     "articulos_leidos": 8,
     "fuentes": {
@@ -56,20 +57,20 @@
       "link": "https://news.bitcoin.com/crypto-news/justin-sun-demands-regulators-probe-trump-backed-wlfi-project/"
     },
     {
-      "titulo": "Peter Schiff Sees More Reasons to Sell as Bitcoin and Ether Slide",
+      "titulo": "Binance Moves Toward Bhutan Hub for Asia With Preliminary Approval",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/peter-schiff-sees-more-reasons-to-sell-as-bitcoin-and-ether-slide/"
+      "link": "https://news.bitcoin.com/exchanges/binance-moves-toward-bhutan-hub-for-asia-with-preliminary-approval/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6323,
+    "input_tokens": 6250,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 571,
+    "output_tokens": 657,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
