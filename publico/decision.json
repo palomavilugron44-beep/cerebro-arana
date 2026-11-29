@@ -3,29 +3,29 @@
   "monedas": {
     "BNBUSDT": {
       "modo": "pausa",
-      "motivo": "Exploit de 5,71M USD en el token IBS en BNB Chain; riesgo de seguridad de la red/ecosistema BNB, aunque el token IBS no es una moneda del bot.",
+      "motivo": "Exploit de 5,71M USD en el token IBS en BNB Chain; riesgo de seguridad de la red/ecosistema BNB sin recuperación anunciada.",
       "multiplicador_riesgo": 0.0
     }
   },
-  "resumen": "El mercado está en miedo extremo (índice 11, sostenido una semana) con la capitalización total cayendo -4,53% en 24 h y salidas récord de ETF de bitcoin en noviembre. No hay eventos macro de alto impacto en 24 h, pero la presión vendedora y la volatilidad justifican cautela general. Se pone BNB en pausa por el exploit en BNB Chain, aunque el token afectado (IBS) no es una de las monedas que opera el bot.",
+  "resumen": "El mercado está en miedo extremo (índice 11, sostenido una semana) y la capitalización total cae un 3,16% en 24 h, con salidas récord de ETF spot de bitcoin por 5.390 M USD en noviembre. No hay eventos macro de alto impacto en 24 h, pero la presión vendedora y la volatilidad justifican cautela general. Además, hubo un exploit en BNB Chain que afecta a un token concreto, por lo que se pausan nuevas compras solo en BNB.",
   "motivos": [
-    "Índice Miedo/Codicia en 11 (Extreme Fear) durante los últimos 7 días, con caída de capitalización total de -4,53% en 24 h.",
-    "Salidas récord de 5,39 mil millones USD de ETF spot de bitcoin en noviembre y 55% del suministro de BTC a pérdida, según los datos de noticias.",
-    "Exploit de 5,71 millones USD en el token IBS en BNB Chain; riesgo de seguridad en el ecosistema de BNB.",
-    "Sin eventos macro USD de alto impacto en las próximas 24 h, por lo que no se aplica pausa general.",
-    "Las caídas individuales de las monedas operadas son moderadas (entre -1,1% y -3,4% en 24 h), sin señales de halt, depeg o delist."
+    "Índice Miedo/Codicia en 11 (Extreme Fear) de forma sostenida durante los últimos 7 días.",
+    "Capitalización total cripto -3,16% en 24 h con más de la mitad del supply de BTC en pérdida según CryptoQuant.",
+    "Salidas netas récord de ETF spot de BTC (5.390 M USD en noviembre), con advertencias de posible ruptura de soportes.",
+    "Exploit de 5,71 M USD en el token IBS (Pots Money) en BNB Chain; el token cayó 100% y no hay plan de recuperación, lo que afecta a la seguridad del ecosistema BNB.",
+    "Sin eventos macro de alto impacto USD en las próximas 24 h, por lo que no se activa pausa global."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-29T10:52:53+00:00",
-  "valido_hasta": "2026-11-29T13:52:53+00:00",
+  "generado": "2026-11-29T11:49:22+00:00",
+  "valido_hasta": "2026-11-29T14:49:22+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 11,
-    "cambio_mercado_24h": -4.53,
-    "noticias_analizadas": 11,
-    "articulos_leidos": 6,
+    "cambio_mercado_24h": -3.16,
+    "noticias_analizadas": 12,
+    "articulos_leidos": 7,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
@@ -47,6 +47,11 @@
       "link": "https://news.bitcoin.com/featured/bitcoin-etf-outflows-hit-5-39b-an-eth-whales-31k-to-87m-bet-and-more-weekly-recap/"
     },
     {
+      "titulo": "Binance Unlocks Over 1,000 Hong Kong Stocks for Global USDC Trading",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/exchanges/binance-unlocks-over-1000-hong-kong-stocks-for-global-usdc-trading/"
+    },
+    {
       "titulo": "Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/ethereum-news/ethereum-whale-staking-loss/"
@@ -60,22 +65,17 @@
       "titulo": "Bitcoin Held at a Loss Tops 2022 Bear Market Levels, Analyst Says",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/market-updates/bitcoin-held-at-a-loss-tops-2022-bear-market-levels-analyst-says/"
-    },
-    {
-      "titulo": "Peter Schiff Sees More Reasons to Sell as Bitcoin and Ether Slide",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/peter-schiff-sees-more-reasons-to-sell-as-bitcoin-and-ether-slide/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5352,
+    "input_tokens": 5695,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 661,
+    "output_tokens": 651,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
