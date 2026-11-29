@@ -1,23 +1,23 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 11, sostenido durante 7 días) con la capitalización total cayendo un -3.71% en 24 h y salidas récord de ETF de bitcoin. No hay eventos macro de alto impacto en 24 h ni un hackeo o problema regulatorio grave contra una moneda de la lista, así que no justifica pausa. Se recomienda cautela general, sin restricciones adicionales por moneda.",
+  "resumen": "El mercado está en miedo extremo (índice 11, sostenido una semana) con la capitalización total -3.3% en 24 h y salidas récord de ETFs de bitcoin en noviembre (5.39 B USD). No hay eventos macro de alto impacto en las próximas 24 h ni una caída de -7% o peor, ni hackeos activos contra las monedas operadas, así que no justifica pausa. Se aplica cautela general por la incertidumbre elevada y la presión bajista, sin medidas específicas por moneda.",
   "motivos": [
-    "Índice Miedo/Codicia en 11 (Extreme Fear) y sostenido en torno a 10-13 durante los últimos 7 días.",
-    "Capitalización total -3.71% en 24 h; ocho sesiones consecutivas de salidas de ETF de bitcoin (récord de noviembre por 5.78 mil millones USD).",
-    "Más del 50% del suministro de BTC en pérdidas según CryptoQuant, lo que indica presión vendedora y volatilidad elevada.",
-    "Noticias negativas relevantes pero no graves: movimiento de 598.5 BTC de hackers de Liquid (exploit de septiembre), venta de ETH por WLFI y previsiones bajistas de mercado.",
-    "No hay eventos macro de alto impacto USD en las próximas 24 h, y no se detecta anomalía (halt, depeg, delist) en las monedas operadas."
+    "Índice Miedo/Codicia en 11 (Extreme Fear) de forma sostenida durante los últimos 7 días.",
+    "Capitalización total cripto -3.3% en 24 h, sin llegar al umbral de -7% que justificaría pausa.",
+    "Salidas récord de ETFs spot de bitcoin en noviembre (5.39 B USD) y BTC con más de la mitad del suministro en pérdida, lo que indica presión bajista relevante pero no grave.",
+    "Los hackeos mencionados (Liquid Network, ocurrido en septiembre) no afectan directamente a las monedas operadas ni son un evento nuevo que requiera pausa.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h; los precios de las monedas operadas muestran variaciones 24 h moderadas (entre -1.1% y +1.2%)."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-29T05:04:51+00:00",
-  "valido_hasta": "2026-11-29T08:04:51+00:00",
+  "generado": "2026-11-29T05:59:53+00:00",
+  "valido_hasta": "2026-11-29T08:59:53+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 11,
-    "cambio_mercado_24h": -3.71,
+    "cambio_mercado_24h": -3.3,
     "noticias_analizadas": 12,
     "articulos_leidos": 8,
     "fuentes": {
@@ -30,6 +30,11 @@
     "eventos_usd_24h": 0
   },
   "titulares": [
+    {
+      "titulo": "Bitcoin ETF Outflows Hit $5.39B, an ETH Whale’s $31K to $87M Bet, And More – Weekly Recap",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/bitcoin-etf-outflows-hit-5-39b-an-eth-whales-31k-to-87m-bet-and-more-weekly-recap/"
+    },
     {
       "titulo": "Blackrock Leads Record $5.78B Bitcoin ETF Exodus With $4.83B Exit",
       "fuente": "Bitcoin.com",
@@ -51,25 +56,20 @@
       "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter"
     },
     {
-      "titulo": "Justin Sun Demands Regulators Probe Trump-Backed WLFI Project",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/crypto-news/justin-sun-demands-regulators-probe-trump-backed-wlfi-project/"
-    },
-    {
       "titulo": "Binance Moves Toward Bhutan Hub for Asia With Preliminary Approval",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/exchanges/binance-moves-toward-bhutan-hub-for-asia-with-preliminary-approval/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6006,
+    "input_tokens": 6071,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 585,
+    "output_tokens": 608,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
