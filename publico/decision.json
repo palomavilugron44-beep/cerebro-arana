@@ -1,30 +1,25 @@
 {
   "modo": "cautela",
-  "monedas": {
-    "BNBUSDT": {
-      "modo": "pausa",
-      "motivo": "Exploit de POTS Money (IBS) en BNB Chain: drenaje de ~5.7 M USDT y token a cero; riesgo de seguridad de DeFi en la red BNB, no de BNB en sí.",
-      "multiplicador_riesgo": 0.0
-    }
-  },
-  "resumen": "El índice Miedo/Codicia está en 11 (miedo extremo, 17 días consecutivos) con salidas récord de ETF de bitcoin en noviembre (-5.5 mil M USD) y BTC cerca de 60.000 USD, aunque la capitalización total cae solo -2.8% en 24 h y no hay eventos macro de alto impacto en las próximas 24 h. El exploit de POTS Money en BNB Chain es un incidente concreto, pero afecta a un protocolo y token concretos (IBS), no a BNB ni al conjunto del mercado. Por ello se mantiene el modo global en cautela por el miedo extremo, y se pone BNB en pausa como medida preventiva ante un riesgo de seguridad en su red.",
+  "monedas": {},
+  "resumen": "El mercado está en miedo extremo (índice 11, 17 días consecutivos) con la capitalización total cayendo -3.89% en 24 h y salidas récord de ETF de Bitcoin en noviembre (unos 5.5 mil millones de dólares). Hay un exploit grave en el token IBS (Pots Money, BNB Chain) que ha caído a casi cero, pero afecta a un protocolo DeFi concreto y no a BNB ni a las monedas que opera el bot. Dado el entorno de incertidumbre elevada y sin caídas bruscas en curso ni eventos macro de alto impacto en 24 h, se recomienda cautela global y no pausa.",
   "motivos": [
-    "Miedo extremo sostenido (11/100, 17 días seguidos) y salidas récord de ETF de BTC en noviembre (~5.5 mil M USD).",
-    "Capitalización total -2.81% en 24 h, sin caída brusca de -7% ni liquidaciones masivas en curso.",
+    "Índice Miedo/Codicia en 11 (Extreme Fear) durante 17 días consecutivos: incertidumbre elevada.",
+    "Capitalización total -3.89% en 24 h, por debajo del umbral de -7% que justificaría pausa.",
+    "Récord de salidas de ETF de Bitcoin en noviembre (unos 5.5 mil millones de dólares) y BTC cerca de 60K.",
+    "Exploit de Pots Money (IBS, BNB Chain) por 5.7M USD: riesgo específico de un protocolo fuera de las monedas que opera el bot; no afecta directamente a BNB ni al resto de la lista.",
     "Sin eventos macro de alto impacto USD en las próximas 24 h.",
-    "Exploit de POTS Money (~5.7 M USDT) en BNB Chain: incidente de seguridad de un protocolo DeFi concreto, con el token IBS a cero; pausa preventiva en BNB por riesgo de red/ecosistema.",
-    "Resto de noticias (ETF, opiniones, rumores de IA, noticias de Binance y regulación) no son riesgos graves ni inmediatos."
+    "Las monedas de la lista muestran variaciones 24 h contenidas (entre -1.66% y +0.8%), sin anomalías de halt, depeg o delist."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-29T20:49:25+00:00",
-  "valido_hasta": "2026-11-29T23:49:25+00:00",
+  "generado": "2026-11-29T21:46:32+00:00",
+  "valido_hasta": "2026-11-30T00:46:32+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 11,
-    "cambio_mercado_24h": -2.81,
-    "noticias_analizadas": 19,
+    "cambio_mercado_24h": -3.89,
+    "noticias_analizadas": 18,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -68,14 +63,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6930,
+    "input_tokens": 6733,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 759,
+    "output_tokens": 670,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
