@@ -1,23 +1,30 @@
 {
   "modo": "cautela",
-  "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 11, sostenido una semana) con la capitalización total cayendo un 2.29% en 24 h y salidas récord de ETFs de Bitcoin en noviembre (-5.5 mil millones de dólares). Además, BTC cayó recientemente a 55.100 dólares, por debajo del mínimo intradía de julio, lo que apunta a volatilidad elevada. No hay un evento macro de alto impacto en 24 h ni una caída brusca de más del 7%, así que no procede la pausa; se recomienda cautela general.",
+  "monedas": {
+    "BNBUSDT": {
+      "modo": "pausa",
+      "motivo": "Exploit de 5.7M USD en un pool de liquidez de BNB Chain (protocolo POTS/IBS); riesgo de seguridad en DeFi, no de BNB en sí, pero se pausan compras nuevas en BNB por precaución.",
+      "multiplicador_riesgo": 0.0
+    }
+  },
+  "resumen": "El índice Miedo/Codicia está en 11 (miedo extremo, 17 días seguidos) con BTC cerca de 60.000 USD, salidas récord de ETF en noviembre (~5.5 mil millones USD) y la capitalización total cae -2.78% en 24 h, sin caída brusca de tipo liquidación masiva. No hay eventos macro de alto impacto en las próximas 24 h. Se elige cautela global por el miedo extremo y la volatilidad, y pausa solo en BNB por el exploit de un protocolo en BNB Chain, sin que haya afectado a BNB ni a Binance directamente.",
   "motivos": [
-    "Índice Miedo/Codicia en Extreme Fear (11) durante los últimos 7 días.",
-    "Capitalización total -2.29% en 24 h y BTC con mínimo reciente de 55.100 dólares, por debajo del mínimo de julio.",
-    "Salidas récord de ETFs spot de Bitcoin (unos 5.500 millones de dólares en noviembre).",
-    "Sin eventos macro de alto impacto en 24 h; la caída no supera el umbral de -7% para pausa.",
-    "El exploit de Pots Money (IBS, BNB Chain) afecta a un token ajeno a las monedas operadas; no se considera riesgo directo para BNB, así que no se aplica restricción específica."
+    "[",
+    "\"",
+    "M",
+    "i",
+    "e",
+    "d"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-29T18:50:19+00:00",
-  "valido_hasta": "2026-11-29T21:50:19+00:00",
+  "generado": "2026-11-29T19:54:03+00:00",
+  "valido_hasta": "2026-11-29T22:54:03+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 11,
-    "cambio_mercado_24h": -2.29,
+    "cambio_mercado_24h": -2.78,
     "noticias_analizadas": 20,
     "articulos_leidos": 8,
     "fuentes": {
@@ -41,6 +48,11 @@
       "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
+      "titulo": "Crypto Fear and Greed Index Hits 11 as ‘Extreme Fear’ Enters 17th Straight Day",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/crypto-fear-and-greed-index-hits-11-as-extreme-fear-enters-17th-straight-day/"
+    },
+    {
       "titulo": "Bitcoin Price: $257 Million in Short Liquidations at Risk Above $59,900",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/news/bitcoin/bitcoin-price-short-liquidation-risk/"
@@ -54,22 +66,17 @@
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6947,
+    "input_tokens": 7015,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 568,
+    "output_tokens": 736,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
