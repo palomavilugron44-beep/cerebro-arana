@@ -1,25 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El miedo extremo (índice 19, lleva más de 17 días en miedo extremo) y la caída de la capitalización total (-3.27% en 24 h) con salidas récord de ETFs de BTC elevan la incertidumbre, aunque no hay una caída brusca de -7% ni riesgos graves. El hackeo de Buda afecta a datos de clientes, no a fondos, y no involucra a las monedas que opera el bot. Se recomienda cautela general (compras a mitad de tamaño) sin pausa ni alerta sobre posiciones.",
+  "resumen": "El miedo extremo (índice 19, lleva una semana entre 10 y 19) y la caída de la capitalización total del -2.35% en 24 h, con BTC cerca de perder más del 20% en noviembre y salidas de ETF de unos 5.8 mil millones de dólares, justifican un tono prudente. No hay eventos macro de alto impacto en las próximas 24 h ni riesgos graves y directos sobre las monedas operadas, por lo que no se aplica pausa. La noticia del hackeo de Buda afecta a un exchange externo y a datos de clientes, sin tocar fondos ni a Binance.",
   "motivos": [
-    "Índice Miedo/Codicia en 19 (Extreme Fear), con más de 17 días consecutivos en miedo extremo.",
-    "Capitalización total cripto -3.27% en 24 h y salidas de ETFs de BTC cercanas a 6.000 millones de dólares en noviembre.",
-    "BTC cerca de 60.000 USD tras caer más de un 20% en noviembre, con volatilidad elevada.",
-    "El hackeo de Buda expone datos de 190.000 clientes pero según la fuente no afecta a fondos ni wallets; no afecta a las monedas operadas.",
-    "No hay eventos macro de alto impacto en las próximas 24 h y la caída no alcanza el umbral de pausa (-7%)."
+    "Índice Miedo/Codicia en 19 (Extreme Fear) y en niveles de 10-19 durante los últimos 7 días",
+    "Capitalización total -2.35% en 24 h y BTC con pérdidas mensuales cercanas al 20% con salidas netas de ETF de spot cercanas a 6.000 M USD",
+    "Sin eventos macro USD de alto impacto en las próximas 24 h, lo que descarta pausa por dato macro",
+    "Hackeo de Buda limitado a datos de clientes y no a fondos ni a Binance; no justifica pausa general",
+    "Ninguna moneda muestra situación anómala (halt, depeg o delist) en los datos recibidos"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-30T06:15:38+00:00",
-  "valido_hasta": "2026-11-30T09:15:38+00:00",
+  "generado": "2026-11-30T08:45:05+00:00",
+  "valido_hasta": "2026-11-30T11:45:05+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 19,
-    "cambio_mercado_24h": -3.27,
-    "noticias_analizadas": 16,
-    "articulos_leidos": 7,
+    "cambio_mercado_24h": -2.35,
+    "noticias_analizadas": 17,
+    "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
@@ -31,6 +31,11 @@
   },
   "titulares": [
     {
+      "titulo": "XRP Price at $0.94 Needs a Late Rally to Dodge Its Worst November",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/xrp-price-worst-november-record-etf-flows/"
+    },
+    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
@@ -39,11 +44,6 @@
       "titulo": "Bitcoin Price Faces 20% November Loss as Analysts Question Tax Selling",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/featured/bitcoin-price-faces-20-november-loss-as-analysts-question-tax-selling/"
-    },
-    {
-      "titulo": "Crypto Fear and Greed Index Hits 11 as ‘Extreme Fear’ Enters 17th Straight Day",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/crypto-fear-and-greed-index-hits-11-as-extreme-fear-enters-17th-straight-day/"
     },
     {
       "titulo": "Zcash Price Hits $769 After $8.9 Million in Short Liquidations",
@@ -56,20 +56,20 @@
       "link": "https://news.bitcoin.com/mining/kuwait-seizes-hundreds-of-bitcoin-miners-in-residential-mining-bust/"
     },
     {
-      "titulo": "Buda says hacker accessed 190K customers’ data by guessing a password",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Musk Fuels an RSA Encryption Scare as SpaceX and Tesla Near a 30K Bitcoin Merger",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/musk-rsa-2048-rumor-spacex-tesla-merger-bitcoin/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6234,
+    "input_tokens": 6585,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 569,
+    "output_tokens": 576,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
