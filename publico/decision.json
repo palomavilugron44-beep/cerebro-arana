@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 19, persistentemente bajo desde hace una semana) y la capitalización total cae un 4.16% en 24 h, con BTC cerca de 58-59K tras una caída de casi 24% en noviembre y flujos récord de salida de ETFs. No hay evento macro de alto impacto en las próximas 24 h ni una caída brusca con liquidaciones masivas que justifique pausar, pero la volatilidad y la debilidad de fondo aconsejan operar con la mitad del tamaño. Las noticias de WLFI y del fondo de Binance son ruido para las monedas del bot, así que no se aplican restricciones por moneda.",
+  "resumen": "El mercado está en miedo extremo (índice 19, lleva una semana en 10-19) con la capitalización total cayendo un 3.97% en 24 h y BTC en su peor mes desde 2022 (-25% en noviembre), con salidas récord de ETFs. No hay eventos macro de alto impacto en 24 h ni un exploit o acción regulatoria grave contra las monedas operadas, así que no justifica pausa. Por la volatilidad y el miedo extremo, el bot debe abrir compras nuevas solo con la mitad del tamaño.",
   "motivos": [
-    "Índice Miedo/Codicia en 19 (Extreme Fear) y en niveles de 10-13 durante la última semana.",
-    "Capitalización total -4.16% en 24 h y BTC por debajo de 59K con noviembre cerca de -24%.",
-    "Cinco semanas consecutivas de salidas de ETFs de bitcoin (5.78 mil millones en noviembre) y debilidad de ETH.",
-    "No hay eventos macro USD de alto impacto en las próximas 24 h, y no se detecta exploit, halt, depeg ni delist de las monedas operadas.",
-    "Las noticias sobre WLFI, Buda y el fondo de Binance no afectan directamente a las 10 monedas del bot."
+    "Miedo extremo sostenido (índice 19, y entre 10 y 19 durante los últimos 7 días).",
+    "Capitalización total -3.97% en 24 h y BTC con su peor mes desde junio de 2022 (-25% en noviembre), con salidas netas de ETFs de bitcoin de 5 semanas consecutivas.",
+    "Incidentes del ecosistema (WLFI, fondo de Hilbert con pérdida del 16.5%, fondo de emergencia de Binance vaciado de BTC) son noticias negativas relevantes pero no afectan directamente a las monedas operadas y no son graves.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no hay motivo para pausa macro.",
+    "Las monedas operadas no muestran halt, depeg ni delist; cambios 24 h entre -1.9% y +0.3%, sin caídas anómalas por moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-30T20:07:09+00:00",
-  "valido_hasta": "2026-11-30T23:07:09+00:00",
+  "generado": "2026-11-30T20:53:31+00:00",
+  "valido_hasta": "2026-11-30T23:53:31+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 19,
-    "cambio_mercado_24h": -4.16,
-    "noticias_analizadas": 51,
+    "cambio_mercado_24h": -3.97,
+    "noticias_analizadas": 53,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -30,6 +30,11 @@
     "eventos_usd_24h": 0
   },
   "titulares": [
+    {
+      "titulo": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes"
+    },
     {
       "titulo": "First Sharia-Compliant Spot Bitcoin ETF to Test Muslim Investors",
       "fuente": "Bitcoin.com",
@@ -54,22 +59,17 @@
       "titulo": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
       "fuente": "Decrypt",
       "link": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge"
-    },
-    {
-      "titulo": "Zcash Price Rises as Kucoin Delisting Deals Fresh Blow to Monero",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/altcoins/zcash-price-rises-kucoin-delisting-deals-fresh-blow-monero/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9711,
+    "input_tokens": 9679,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 606,
+    "output_tokens": 637,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
