@@ -1,23 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 19, lleva una semana en 10-19) y BTC ha caído alrededor de 23% en noviembre con ocho semanas rojas seguidas, con salidas récord de ETFs (unos 5.780 M$). La capitalización total bajó 3.1% en 24 h, pero no hay una caída brusca de -7% ni un exploit o problema de seguridad que obligue a pausar. No hay eventos macro de alto impacto en 24 h, así que se opta por cautela general, no pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 19, lleva una semana entre 10 y 19) y la capitalización total cae un 2.45% en 24 h, con BTC cerca de 59.000 USD tras un noviembre muy malo (-23%) y salidas récord de ETFs. No hay eventos macro de alto impacto en las próximas 24 h y ninguna caída brusca de -7% ni riesgo sistémico confirmado, así que no procede pausa. Se recomienda cautela general (mitad de tamaño en compras nuevas) por la volatilidad y el deterioro del sentimiento.",
   "motivos": [
-    "Índice Miedo/Codicia en 19 (Extreme Fear) y en niveles de 10-19 durante los últimos 7 días.",
-    "Salidas récord de ETFs spot de Bitcoin (~5.780 M$ en noviembre) y BTC en 8 semanas rojas seguidas, con riesgo de nuevas caídas.",
-    "Incidente WLFI (token ligado a Trump, -50% en un fin de semana, depeg breve de USD1) y fondo de protección de Binance retirado de BTC: noticias negativas relevantes pero no graves y sin afectar a las monedas del bot.",
-    "No hay evento macro de alto impacto en 24 h; el riesgo de caída brusca (-7% o más en cap total) no se ha materializado."
+    "Índice Miedo/Codicia en 19 (Extreme Fear) y sostenido en niveles bajos durante 7 días.",
+    "Capitalización total -2.45% en 24 h y BTC con -23% en noviembre; peor mes desde 2022/2018 según medios.",
+    "Salidas récord de ETFs spot de BTC (~5.78 mil millones USD en noviembre).",
+    "Incidente WLFI (caída de más del 50% tras cierre automático de futuros en Binance) y fondo BTC con pérdida de 16.5% por caída de Deribit; riesgo de contagio pero no grave ni directo sobre las monedas operadas.",
+    "Sin eventos macro USD de alto impacto en 24 h; no se detectan halts, depegs ni hackeos que afecten a las 10 monedas del bot."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-30T13:15:07+00:00",
-  "valido_hasta": "2026-11-30T16:15:07+00:00",
+  "generado": "2026-11-30T15:04:34+00:00",
+  "valido_hasta": "2026-11-30T18:04:34+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 19,
-    "cambio_mercado_24h": -3.1,
-    "noticias_analizadas": 36,
+    "cambio_mercado_24h": -2.45,
+    "noticias_analizadas": 40,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -29,6 +30,11 @@
     "eventos_usd_24h": 0
   },
   "titulares": [
+    {
+      "titulo": "Bitcoin Fund Faces 16.5% Loss, Hilbert Wants Deribit to Pay",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/hilbert-bitcoin-fund-loss-deribit-outage/"
+    },
     {
       "titulo": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
       "fuente": "Decrypt",
@@ -53,22 +59,17 @@
       "titulo": "Cathie Wood Says Bitcoin Could Resist AI Hacks Better Than Banks",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/security/cathie-wood-says-bitcoin-could-resist-ai-hacks-better-than-banks/"
-    },
-    {
-      "titulo": "Bitcoin on course to close worst month since June 2022",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8808,
+    "input_tokens": 9338,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 572,
+    "output_tokens": 614,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
