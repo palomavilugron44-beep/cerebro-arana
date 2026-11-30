@@ -1,24 +1,23 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 19, lleva una semana entre 10 y 19) y BTC acumula 8 semanas rojas con caídas de alrededor del 23-24% en noviembre, con salidas récord de ETFs de BTC (5.780 M$). La capitalización total cae solo -1.06% en 24 h, sin una caída brusca en curso, y no hay eventos macro de alto impacto en las próximas 24 h. Por ello se recomienda cautela general (compras a la mitad del tamaño) y no pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 19, lleva una semana en 10-19) y BTC ha caído alrededor de 23% en noviembre con ocho semanas rojas seguidas, con salidas récord de ETFs (unos 5.780 M$). La capitalización total bajó 3.1% en 24 h, pero no hay una caída brusca de -7% ni un exploit o problema de seguridad que obligue a pausar. No hay eventos macro de alto impacto en 24 h, así que se opta por cautela general, no pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 19 (Extreme Fear) y sostenido entre 10 y 19 durante la última semana.",
-    "BTC en racha de 8 semanas rojas y noviembre cerrando como peor mes desde 2018-2022 según distintas fuentes; salidas netas de ETFs de BTC de 5.780 M$ en noviembre.",
-    "Volatilidad y deterioro de tendencia generalizados: XRP -24.7% en noviembre, ETH con volumen de futuros elevado pero exposición en dólares un 40% menor.",
-    "No hay caída brusca de capitalización (-1.06% en 24 h), ni hackeo de red relevante ni acción regulatoria grave; el incidente de Buda afecta datos de usuarios, no fondos, y el caso WLFI es un token ajeno a la lista operada.",
-    "Sin eventos macro de alto impacto USD en 24 h, aunque hay datos de empleo EEUU esta semana, lo que justifica mantener cautela."
+    "Índice Miedo/Codicia en 19 (Extreme Fear) y en niveles de 10-19 durante los últimos 7 días.",
+    "Salidas récord de ETFs spot de Bitcoin (~5.780 M$ en noviembre) y BTC en 8 semanas rojas seguidas, con riesgo de nuevas caídas.",
+    "Incidente WLFI (token ligado a Trump, -50% en un fin de semana, depeg breve de USD1) y fondo de protección de Binance retirado de BTC: noticias negativas relevantes pero no graves y sin afectar a las monedas del bot.",
+    "No hay evento macro de alto impacto en 24 h; el riesgo de caída brusca (-7% o más en cap total) no se ha materializado."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-30T12:00:25+00:00",
-  "valido_hasta": "2026-11-30T15:00:25+00:00",
+  "generado": "2026-11-30T13:15:07+00:00",
+  "valido_hasta": "2026-11-30T16:15:07+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 19,
-    "cambio_mercado_24h": -1.06,
-    "noticias_analizadas": 28,
+    "cambio_mercado_24h": -3.1,
+    "noticias_analizadas": 36,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -46,30 +45,30 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin ETFs near $6B in outflows before November’s final session",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc"
     },
     {
-      "titulo": "Zcash Price Hits $769 After $8.9 Million in Short Liquidations",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/altcoin-news/zcash-price-rally-short-liquidations/"
+      "titulo": "Cathie Wood Says Bitcoin Could Resist AI Hacks Better Than Banks",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/security/cathie-wood-says-bitcoin-could-resist-ai-hacks-better-than-banks/"
     },
     {
-      "titulo": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi"
+      "titulo": "Bitcoin on course to close worst month since June 2022",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7815,
+    "input_tokens": 8808,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 661,
+    "output_tokens": 572,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
