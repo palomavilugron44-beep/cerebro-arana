@@ -1,24 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 19, lleva 17 días seguidos en esa zona) con la capitalización total cayendo un 2.9% en 24 h y salidas récord de ETFs de BTC (unos 5.5-5.8 mil millones de dólares en noviembre). Aun así no hay evento macro de alto impacto en las próximas 24 h ni una caída brusca de -7% ni un riesgo sistémico confirmado. Se recomienda cautela general, sin pausa, para que el bot opere con la mitad del tamaño en nuevas compras.",
+  "resumen": "El mercado está en miedo extremo (índice 19, lleva 17 días seguidos en miedo extremo) y la capitalización total cae un 2,4% en 24 h, con salidas récord de ETFs de BTC (unos 5,5-6 mil M$ en noviembre). El BTC se mantiene cerca de 60.000 USD sin un evento macro de alto impacto en las próximas 24 h. Se elige cautela global por la incertidumbre elevada, y cautela específica para BNB por el exploit en BNB Chain, que no afecta directamente a BNB.",
   "motivos": [
-    "Miedo extremo sostenido (índice 19; 7 días entre 10 y 19) y volatilidad elevada tras un noviembre muy negativo para BTC (cerca de -20%).",
-    "Salidas récord de ETFs spot de BTC (~5.5-5.8 mil millones USD en noviembre), señal de presión vendedora institucional.",
-    "El exploit de Pots Money (IBS, ~5.7 M USD en BNB Chain) afecta a un token concreto que no es de la lista operable; no implica un riesgo sistémico para las monedas del bot.",
-    "No hay eventos macro de alto impacto en 24 h y la caída de la capitalización (-2.9%) no alcanza el umbral de pausa (-7%)."
+    "Índice Miedo/Codicia en 19 (miedo extremo) y sostenido en niveles de 10-13 durante la última semana",
+    "Salidas récord de ETFs spot de BTC en noviembre (unos 5,5-6 mil M$) y caída de BTC cercana al 20% en el mes",
+    "Exploit de 5,72 M$ en el protocolo Pots Money (BNB Chain) que destruyó el token IBS; riesgo de seguridad en el ecosistema BNB",
+    "Sin eventos macro de alto impacto USD en las próximas 24 h, por lo que no se activa pausa",
+    "La caída de la capitalización total (-2,4% en 24 h) no alcanza el umbral de liquidaciones masivas de -7%"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-30T01:11:33+00:00",
-  "valido_hasta": "2026-11-30T04:11:33+00:00",
+  "generado": "2026-11-30T02:59:03+00:00",
+  "valido_hasta": "2026-11-30T05:59:03+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 19,
-    "cambio_mercado_24h": -2.9,
-    "noticias_analizadas": 16,
-    "articulos_leidos": 8,
+    "cambio_mercado_24h": -2.4,
+    "noticias_analizadas": 14,
+    "articulos_leidos": 7,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
@@ -50,25 +51,25 @@
       "link": "https://news.bitcoin.com/security/ibs-token-crashes-to-zero-after-5-72m-pots-money-exploit/"
     },
     {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
       "titulo": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/mining/kuwait-seizes-hundreds-of-bitcoin-miners-in-residential-mining-bust/"
+    },
+    {
+      "titulo": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6518,
+    "input_tokens": 6100,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 575,
+    "output_tokens": 666,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
