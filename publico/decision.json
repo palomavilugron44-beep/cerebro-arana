@@ -1,24 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado cripto está en miedo extremo (índice 19, y 17 días seguidos en miedo extremo según las noticias), con la capitalización total -2.41% en 24 h y salidas récord de ETFs de BTC en noviembre (~5.5-6 mil millones USD). No hay eventos macro de alto impacto en las próximas 24 h ni hackeos, regulaciones graves o anomalías de monedas concretas. Dado el contexto de volatilidad e incertidumbre elevada, se recomienda cautela global (mitad de tamaño en compras nuevas) en lugar de pausa.",
+  "resumen": "El miedo extremo (índice 19, lleva más de 17 días en miedo extremo) y la caída de la capitalización total (-3.27% en 24 h) con salidas récord de ETFs de BTC elevan la incertidumbre, aunque no hay una caída brusca de -7% ni riesgos graves. El hackeo de Buda afecta a datos de clientes, no a fondos, y no involucra a las monedas que opera el bot. Se recomienda cautela general (compras a mitad de tamaño) sin pausa ni alerta sobre posiciones.",
   "motivos": [
-    "Índice Miedo/Codicia en 19 (Extreme Fear), sostenido en niveles de 10-13 durante la última semana.",
-    "Salidas netas récord de ETFs spot de BTC en noviembre (~5.5-6 mil millones USD) y BTC cerca de caer más de 20% en el mes.",
-    "Capitalización total -2.41% en 24 h, sin llegar al umbral de -7% que justificaría pausa.",
-    "No hay eventos económicos USD de alto impacto en las próximas 24 h ni riesgos graves de seguridad, regulatorios o anomalías de monedas en los datos."
+    "Índice Miedo/Codicia en 19 (Extreme Fear), con más de 17 días consecutivos en miedo extremo.",
+    "Capitalización total cripto -3.27% en 24 h y salidas de ETFs de BTC cercanas a 6.000 millones de dólares en noviembre.",
+    "BTC cerca de 60.000 USD tras caer más de un 20% en noviembre, con volatilidad elevada.",
+    "El hackeo de Buda expone datos de 190.000 clientes pero según la fuente no afecta a fondos ni wallets; no afecta a las monedas operadas.",
+    "No hay eventos macro de alto impacto en las próximas 24 h y la caída no alcanza el umbral de pausa (-7%)."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-30T04:10:24+00:00",
-  "valido_hasta": "2026-11-30T07:10:24+00:00",
+  "generado": "2026-11-30T06:15:38+00:00",
+  "valido_hasta": "2026-11-30T09:15:38+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 19,
-    "cambio_mercado_24h": -2.41,
-    "noticias_analizadas": 13,
-    "articulos_leidos": 5,
+    "cambio_mercado_24h": -3.27,
+    "noticias_analizadas": 16,
+    "articulos_leidos": 7,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
@@ -30,6 +31,11 @@
   },
   "titulares": [
     {
+      "titulo": "Here’s what happened in crypto today",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
       "titulo": "Bitcoin Price Faces 20% November Loss as Analysts Question Tax Selling",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/featured/bitcoin-price-faces-20-november-loss-as-analysts-question-tax-selling/"
@@ -40,35 +46,30 @@
       "link": "https://news.bitcoin.com/market-updates/crypto-fear-and-greed-index-hits-11-as-extreme-fear-enters-17th-straight-day/"
     },
     {
+      "titulo": "Zcash Price Hits $769 After $8.9 Million in Short Liquidations",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/altcoin-news/zcash-price-rally-short-liquidations/"
+    },
+    {
       "titulo": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/mining/kuwait-seizes-hundreds-of-bitcoin-miners-in-residential-mining-bust/"
     },
     {
-      "titulo": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
-    },
-    {
-      "titulo": "$1.8 Trillion Asset Manager Franklin Templeton Adds HYPE to Crypto ETF",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/finance/1-8-trillion-asset-manager-franklin-templeton-adds-hype-to-crypto-etf/"
-    },
-    {
-      "titulo": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
+      "titulo": "Buda says hacker accessed 190K customers’ data by guessing a password",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5391,
+    "input_tokens": 6234,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 545,
+    "output_tokens": 569,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
