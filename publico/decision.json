@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El miedo extremo (índice 19, lleva una semana entre 10 y 19) y la caída de la capitalización total del -2.35% en 24 h, con BTC cerca de perder más del 20% en noviembre y salidas de ETF de unos 5.8 mil millones de dólares, justifican un tono prudente. No hay eventos macro de alto impacto en las próximas 24 h ni riesgos graves y directos sobre las monedas operadas, por lo que no se aplica pausa. La noticia del hackeo de Buda afecta a un exchange externo y a datos de clientes, sin tocar fondos ni a Binance.",
+  "resumen": "El mercado está en miedo extremo (índice 19, con lecturas de 10-19 durante la última semana) tras ocho semanas seguidas en rojo para BTC y salidas récord de ETFs de bitcoin cercanas a 6.000 M$ en noviembre. Hoy la capitalización cae un 1,4% en 24 h, sin caídas bruscas ni eventos de alto impacto en 24 h, y las monedas muestran rebotes moderados. Se opta por cautela global (compras a la mitad de tamaño) por volatilidad e incertidumbre elevadas, sin llegar a pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 19 (Extreme Fear) y en niveles de 10-19 durante los últimos 7 días",
-    "Capitalización total -2.35% en 24 h y BTC con pérdidas mensuales cercanas al 20% con salidas netas de ETF de spot cercanas a 6.000 M USD",
-    "Sin eventos macro USD de alto impacto en las próximas 24 h, lo que descarta pausa por dato macro",
-    "Hackeo de Buda limitado a datos de clientes y no a fondos ni a Binance; no justifica pausa general",
-    "Ninguna moneda muestra situación anómala (halt, depeg o delist) en los datos recibidos"
+    "Índice Miedo/Codicia en 19 (Extreme Fear) y en niveles de 10-19 durante los últimos 7 días.",
+    "BTC acumula 8 semanas consecutivas en rojo (-30,6%) y noviembre cierra cerca de -22%, con salidas de ETFs spot de unos 5,78 mil M$, récord mensual.",
+    "Incidente de seguridad de Buda (190K datos de clientes filtrados), que es un riesgo relevante pero no afecta a fondos según la noticia y no es un exploit de red ni de Binance.",
+    "La capitalización total cae un 1,4% en 24 h, sin caída brusca que active pausa; no hay eventos macro de alto impacto en 24 h.",
+    "Ninguna moneda muestra situación anómala (halt, depeg o delist); XRP y otras caídas no justifican modo más prudente por moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-11-30T08:45:05+00:00",
-  "valido_hasta": "2026-11-30T11:45:05+00:00",
+  "generado": "2026-11-30T10:21:57+00:00",
+  "valido_hasta": "2026-11-30T13:21:57+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 19,
-    "cambio_mercado_24h": -2.35,
-    "noticias_analizadas": 17,
+    "cambio_mercado_24h": -1.4,
+    "noticias_analizadas": 25,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -46,30 +46,30 @@
       "link": "https://news.bitcoin.com/featured/bitcoin-price-faces-20-november-loss-as-analysts-question-tax-selling/"
     },
     {
+      "titulo": "Bitcoin ETFs near $6B in outflows before November’s final session",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
       "titulo": "Zcash Price Hits $769 After $8.9 Million in Short Liquidations",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/altcoin-news/zcash-price-rally-short-liquidations/"
     },
     {
-      "titulo": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/mining/kuwait-seizes-hundreds-of-bitcoin-miners-in-residential-mining-bust/"
-    },
-    {
-      "titulo": "Musk Fuels an RSA Encryption Scare as SpaceX and Tesla Near a 30K Bitcoin Merger",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/musk-rsa-2048-rumor-spacex-tesla-merger-bitcoin/"
+      "titulo": "56% of Bitcoin Supply Is Underwater. What Happens Near $47,500?",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-supply-in-loss-47500/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6585,
+    "input_tokens": 7547,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 576,
+    "output_tokens": 641,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
