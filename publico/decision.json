@@ -1,29 +1,29 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El miedo extremo (índice 12, sostenido una semana) y la caída de BTC de ~23% en noviembre, con récord de salidas de ETF por 6.200 M$, justifican cautela global: el mercado ha rebotado algo (BTC recupera 60.000 USD) pero sigue frágil. No hay evento macro de alto impacto en 24 h ni un riesgo grave e inmediato que obligue a pausar. La capitalización total solo cae -0,39% en 24 h, así que no hay caída brusca en curso.",
+  "resumen": "El mercado está en miedo extremo (índice 12, sostenido una semana) tras la peor caída mensual de BTC desde 2022 (-23%) y salidas récord de ETF. Hoy la capitalización total está plana (-0.07% en 24 h) y BTC rebota a ~61.000 USD, sin datos macro de alto impacto en las próximas 24 h. Se aplica cautela general por volatilidad e incertidumbre, sin riesgo grave que justifique pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 'Extreme Fear' (12) durante 7 días consecutivos.",
-    "BTC cayó ~23% en noviembre, peor mes desde junio de 2022, con récord de salidas de ETF spot (6.200 M$).",
-    "Noticias negativas relevantes (incidentes de hackeo en Mercado Bitcoin, parada de Cosmos Hub, WLFI en caída) pero sin afectar directamente a las 10 monedas operadas.",
-    "Sin eventos económicos USD de alto impacto en 24 h; la capitalización total apenas cae -0,39% en 24 h, sin caída brusca.",
-    "Rumores sobre computación cuántica (Anthropic/ML-KEM) calificados por expertos como teóricos; no se justifica pausa."
+    "Índice Miedo/Codicia en 12 (Extreme Fear) y en niveles similares durante los últimos 7 días.",
+    "BTC cayó ~23-24% en noviembre con 9 días seguidos de salidas de ETF (récord mensual de 6.200 M USD), con alta volatilidad reciente (mínimo intradía cercano a 57.800).",
+    "Noticias negativas relevantes (hack de 133 M USD a Crédit Mutuel Arkéa, caída de XRP y WLFI) pero no un evento grave que afecte directamente a las 10 monedas operadas.",
+    "No hay pausa: la capitalización total no cae con fuerza hoy, no hay halt, depeg ni deslistado, y no hay eventos macro de alto impacto en las próximas 2-3 horas.",
+    "Sin alerta de posiciones: no hay riesgo grave e inmediato."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-01T09:37:58+00:00",
-  "valido_hasta": "2026-12-01T12:37:58+00:00",
+  "generado": "2026-12-01T12:11:04+00:00",
+  "valido_hasta": "2026-12-01T15:11:04+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -0.39,
-    "noticias_analizadas": 34,
+    "cambio_mercado_24h": -0.07,
+    "noticias_analizadas": 33,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 37,
+      "Decrypt": 38,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -36,40 +36,40 @@
       "link": "https://www.newsbtc.com/bitcoin-news/why-is-bitcoin-dropping-november-etf-outflows/"
     },
     {
+      "titulo": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider"
+    },
+    {
+      "titulo": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
     },
     {
       "titulo": "‘Sathoshi’s Coins Will Be Stolen’: Hoskinson’s Quantum Scare Backfires",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/featured/hoskinson-hash-anthropic-paper-title-leak-satoshi-coins/"
-    },
-    {
-      "titulo": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Trump Linked WLFI Price Crash: $1.46B Bet Faces $1.36B Paper Loss",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/altcoin-news/wlfi-price-crash-treasury-losses/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8713,
+    "input_tokens": 8610,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 585,
+    "output_tokens": 598,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
