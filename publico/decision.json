@@ -1,23 +1,23 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El miedo extremo (índice 12, racha de 7 días en miedo extremo) y un noviembre muy malo para BTC (-23%, récord de salidas de ETFs por 6.200 M$) justifican cautela global, aunque la capitalización total sube un 0.51% en 24 h y el rebote de BTC a ~61.000 USD no muestra caídas bruscas en curso. No hay eventos macro de alto impacto en 24 h ni hackeos de exchange que afecten directamente a las monedas operadas; el hack de 133 M$ a un banco francés y la presión sobre Binance son noticias relevantes pero no graves para estas monedas. Se recomienda operar con la mitad del tamaño mientras el sentimiento siga en miedo extremo.",
+  "resumen": "El mercado está en miedo extremo (índice 12, sostenido una semana) tras un noviembre muy negativo para BTC (-22/-24%) con salidas récord de ETF, y el riesgo macro es elevado por la posible subida de tipos de la Fed y la tensión Israel-Irán con el petróleo al alza. No hay una caída brusca en curso (capitalización +0.08% en 24 h) ni un evento macro de alto impacto en las próximas 24 h, ni hackeo o noticia regulatoria grave contra las monedas operadas, por lo que no procede pausa. Se recomienda cautela general (mitad de tamaño en compras nuevas).",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear) y en miedo extremo los últimos 7 días",
-    "Noviembre récord de salidas de ETFs de BTC (6.200 M$) y BTC con caída de ~23% en el mes",
-    "Advertencias de Bitfinex sobre posible debilidad de BTC en diciembre y tensión geopolítica (Israel-Irán) que sube el petróleo",
-    "Sin evento macro de alto impacto en 24 h ni caída brusca de la capitalización total (+0.51% en 24 h)",
-    "No hay anomalías de moneda (halt, depeg, delist) ni exploit que afecte directamente a las 10 monedas operadas"
+    "Índice Miedo/Codicia en 'Extreme Fear' (12) y con valores entre 10 y 19 durante los últimos 7 días.",
+    "Noviembre fue el peor mes de BTC desde 2022 con salidas récord de ETF spot (6.200 M$) y noveno día consecutivo de salidas.",
+    "Incertidumbre macro: expectativas de subida de tipos de la Fed y tensión geopolítica (posible ataque de Israel a Irán) con petróleo en máximos de dos semanas.",
+    "No hay caída brusca de capitalización (+0.08% en 24 h) ni evento macro de alto impacto en las próximas 24 h, por lo que no se justifica pausa.",
+    "Las noticias sobre el hackeo de Binance y las brechas de wallets son antiguas o no afectan directamente a las monedas operadas; no hay halt, depeg ni delist detectado."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-01T19:57:34+00:00",
-  "valido_hasta": "2026-12-01T22:57:34+00:00",
+  "generado": "2026-12-01T21:56:24+00:00",
+  "valido_hasta": "2026-12-02T00:56:24+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": 0.51,
+    "cambio_mercado_24h": 0.08,
     "noticias_analizadas": 49,
     "articulos_leidos": 8,
     "fuentes": {
@@ -34,6 +34,11 @@
       "titulo": "Bitcoin Price Reclaims $61K Following AI Encryption Scare, November Plunge",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/market-updates/bitcoin-reclaims-61000-ai-encryption-scare-november-plunge/"
+    },
+    {
+      "titulo": "November’s Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/bitcoin-etf/novembers-biggest-etf-panic-bitcoin-ether-solana-xrp-ranked/"
     },
     {
       "titulo": "Blackrock Drives $5.24B of Record $6.2B Bitcoin ETF Outflows",
@@ -54,22 +59,17 @@
       "titulo": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
       "fuente": "CoinDesk",
       "link": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider"
-    },
-    {
-      "titulo": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9370,
+    "input_tokens": 9423,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 629,
+    "output_tokens": 664,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
