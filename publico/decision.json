@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 12, sostenido una semana) tras un noviembre muy negativo para BTC (-22/-24%) con salidas récord de ETF, y el riesgo macro es elevado por la posible subida de tipos de la Fed y la tensión Israel-Irán con el petróleo al alza. No hay una caída brusca en curso (capitalización +0.08% en 24 h) ni un evento macro de alto impacto en las próximas 24 h, ni hackeo o noticia regulatoria grave contra las monedas operadas, por lo que no procede pausa. Se recomienda cautela general (mitad de tamaño en compras nuevas).",
+  "resumen": "El miedo extremo (índice 12, racha de varios días bajo 20) y la caída de la capitalización total (-2.25% en 24 h) justifican cautela general, sin llegar a pausa. BTC sufrió un noviembre de unas -22% a -24% con salidas récord de ETFs, aunque ya rebota por encima de 61.000 USD. No hay eventos macro de alto impacto en 24 h ni una moneda en situación anómala.",
   "motivos": [
-    "Índice Miedo/Codicia en 'Extreme Fear' (12) y con valores entre 10 y 19 durante los últimos 7 días.",
-    "Noviembre fue el peor mes de BTC desde 2022 con salidas récord de ETF spot (6.200 M$) y noveno día consecutivo de salidas.",
-    "Incertidumbre macro: expectativas de subida de tipos de la Fed y tensión geopolítica (posible ataque de Israel a Irán) con petróleo en máximos de dos semanas.",
-    "No hay caída brusca de capitalización (+0.08% en 24 h) ni evento macro de alto impacto en las próximas 24 h, por lo que no se justifica pausa.",
-    "Las noticias sobre el hackeo de Binance y las brechas de wallets son antiguas o no afectan directamente a las monedas operadas; no hay halt, depeg ni delist detectado."
+    "Índice Miedo/Codicia en 12 (Extreme Fear), con valores por debajo de 20 durante toda la última semana.",
+    "Capitalización total -2.25% en 24 h; BTC cerró noviembre con caída cercana al 22-24% y salidas récord de ETFs de bitcoin.",
+    "Riesgo geopolítico (tensiones Israel-Irán con subida del petróleo) y Fed con tono hawkish, aunque sin evento macro de alto impacto en 24 h.",
+    "Sin hackeo, halt, depeg ni acción regulatoria grave contra una moneda concreta; la noticia del ejecutivo de Binance es relevante pero no grave para el riesgo de precio inmediato.",
+    "Las monedas muestran cambios diarios moderados (entre -3.7% y +1.8%), sin caídas anómalas que requieran tratamiento individual."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-01T21:56:24+00:00",
-  "valido_hasta": "2026-12-02T00:56:24+00:00",
+  "generado": "2026-12-01T23:43:40+00:00",
+  "valido_hasta": "2026-12-02T02:43:40+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": 0.08,
-    "noticias_analizadas": 49,
+    "cambio_mercado_24h": -2.25,
+    "noticias_analizadas": 50,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -41,11 +41,6 @@
       "link": "https://news.bitcoin.com/bitcoin-etf/novembers-biggest-etf-panic-bitcoin-ether-solana-xrp-ranked/"
     },
     {
-      "titulo": "Blackrock Drives $5.24B of Record $6.2B Bitcoin ETF Outflows",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/bitcoin-etf/blackrock-drives-5-24b-of-record-6-2b-bitcoin-etf-outflows/"
-    },
-    {
       "titulo": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
@@ -56,20 +51,25 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider"
+      "titulo": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Bitcoin’s Brutal November Sets Stage for a Painful December, Bitfinex Warns",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/bitcoins-brutal-november-sets-stage-painful-december-bitfinex-warns/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9423,
+    "input_tokens": 9292,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 664,
+    "output_tokens": 584,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
