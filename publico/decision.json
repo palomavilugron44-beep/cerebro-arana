@@ -1,25 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 12 (miedo extremo) tras un noviembre muy negativo para BTC (-23%) y salidas récord de ETFs (-6.200 M USD). La capitalización total apenas cambia (-0.26% en 24 h) y BTC rebota hacia 61.000 USD, pero hay presión macro (expectativas de subida de tipos de la Fed y tensión geopolítica con Irán) y no hay eventos USD de alto impacto en las próximas 24 h. Se elige cautela general, sin pausa, porque no hay un riesgo grave e inmediato en las monedas operadas.",
+  "resumen": "El miedo extremo (índice 12, racha de 7 días en miedo extremo) y un noviembre muy malo para BTC (-23%, récord de salidas de ETFs por 6.200 M$) justifican cautela global, aunque la capitalización total sube un 0.51% en 24 h y el rebote de BTC a ~61.000 USD no muestra caídas bruscas en curso. No hay eventos macro de alto impacto en 24 h ni hackeos de exchange que afecten directamente a las monedas operadas; el hack de 133 M$ a un banco francés y la presión sobre Binance son noticias relevantes pero no graves para estas monedas. Se recomienda operar con la mitad del tamaño mientras el sentimiento siga en miedo extremo.",
   "motivos": [
-    "Miedo extremo (índice 12, sostenido en la última semana) y ETFs de BTC con salidas récord de 6.200 M USD en noviembre.",
-    "Presión macro: expectativas de subida de tipos de la Fed y tensión por un posible ataque de Israel a Irán que empuja el petróleo al alza.",
-    "La capitalización total cae solo -0.26% en 24 h y no hay caída brusca del mercado ni liquidaciones masivas de la magnitud requerida para pausa.",
-    "El 'susto' de cifrado por IA de Anthropic se describe como teórico, sin amenaza práctica para las redes operadas.",
-    "Hackeos de noviembre (Crédit Mutuel Arkéa, 133 M USD) afectan a un banco, no a las monedas del bot ni a Binance directamente.",
-    "Sin eventos económicos USD de alto impacto en 24 h; no procede pausa."
+    "Índice Miedo/Codicia en 12 (Extreme Fear) y en miedo extremo los últimos 7 días",
+    "Noviembre récord de salidas de ETFs de BTC (6.200 M$) y BTC con caída de ~23% en el mes",
+    "Advertencias de Bitfinex sobre posible debilidad de BTC en diciembre y tensión geopolítica (Israel-Irán) que sube el petróleo",
+    "Sin evento macro de alto impacto en 24 h ni caída brusca de la capitalización total (+0.51% en 24 h)",
+    "No hay anomalías de moneda (halt, depeg, delist) ni exploit que afecte directamente a las 10 monedas operadas"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-01T17:56:24+00:00",
-  "valido_hasta": "2026-12-01T20:56:24+00:00",
+  "generado": "2026-12-01T19:57:34+00:00",
+  "valido_hasta": "2026-12-01T22:57:34+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -0.26,
-    "noticias_analizadas": 48,
+    "cambio_mercado_24h": 0.51,
+    "noticias_analizadas": 49,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -63,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9410,
+    "input_tokens": 9370,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 656,
+    "output_tokens": 629,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
