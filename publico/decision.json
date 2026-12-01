@@ -1,23 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 12, racha de 7 días por debajo de 20) tras un noviembre muy malo para BTC (-25%, peor mes desde junio de 2022) con salidas récord de ETFs. Sin embargo, la capitalización total cae solo -0.66% en 24 h, no hay eventos macro de alto impacto en las próximas 24 h y no aparece ningún hackeo, depeg ni acción regulatoria grave contra las monedas operadas, así que se mantiene cautela global en lugar de pausa.",
+  "resumen": "El miedo extremo (índice 12, sostenido una semana) y la caída de BTC de ~23% en noviembre, con récord de salidas de ETF por 6.200 M$, justifican cautela global: el mercado ha rebotado algo (BTC recupera 60.000 USD) pero sigue frágil. No hay evento macro de alto impacto en 24 h ni un riesgo grave e inmediato que obligue a pausar. La capitalización total solo cae -0,39% en 24 h, así que no hay caída brusca en curso.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear) y sostenido por una semana, lo que indica incertidumbre elevada.",
-    "BTC cayó ~25% en noviembre con salidas netas de ETFs por ~5.78 mil millones USD, presión en derivados y precio cerca de mínimos de 2024.",
-    "Incidentes de seguridad (hackeo de Mercado Bitcoin por 49M USD, parada de Cosmos Hub) y caída de WLFI, sin afectar directamente a las monedas operadas.",
-    "La caída de la capitalización total en 24 h es moderada (-0.66%) y no hay evento macro de alto impacto en 24 h, por lo que no se justifica pausa."
+    "Índice Miedo/Codicia en 'Extreme Fear' (12) durante 7 días consecutivos.",
+    "BTC cayó ~23% en noviembre, peor mes desde junio de 2022, con récord de salidas de ETF spot (6.200 M$).",
+    "Noticias negativas relevantes (incidentes de hackeo en Mercado Bitcoin, parada de Cosmos Hub, WLFI en caída) pero sin afectar directamente a las 10 monedas operadas.",
+    "Sin eventos económicos USD de alto impacto en 24 h; la capitalización total apenas cae -0,39% en 24 h, sin caída brusca.",
+    "Rumores sobre computación cuántica (Anthropic/ML-KEM) calificados por expertos como teóricos; no se justifica pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-01T06:14:25+00:00",
-  "valido_hasta": "2026-12-01T09:14:25+00:00",
+  "generado": "2026-12-01T09:37:58+00:00",
+  "valido_hasta": "2026-12-01T12:37:58+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -0.66,
-    "noticias_analizadas": 38,
+    "cambio_mercado_24h": -0.39,
+    "noticias_analizadas": 34,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -29,11 +30,6 @@
     "eventos_usd_24h": 0
   },
   "titulares": [
-    {
-      "titulo": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes"
-    },
     {
       "titulo": "Why Is Bitcoin Dropping? A Nearly 24% Rout and $5.78B in ETF Outflows",
       "fuente": "NewsBTC",
@@ -50,25 +46,30 @@
       "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Trump-Linked WLFI Price Crash: $1.46B Bet Faces $1.36B Paper Loss",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/altcoin-news/wlfi-price-crash-treasury-losses/"
+      "titulo": "‘Sathoshi’s Coins Will Be Stolen’: Hoskinson’s Quantum Scare Backfires",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/hoskinson-hash-anthropic-paper-title-leak-satoshi-coins/"
     },
     {
-      "titulo": "House Democrats Seek to Ban President, Congress From Trading on Prediction Markets",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/house-democrats-seek-ban-president-congress-prediction-markets/"
+      "titulo": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Trump Linked WLFI Price Crash: $1.46B Bet Faces $1.36B Paper Loss",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/altcoin-news/wlfi-price-crash-treasury-losses/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9163,
+    "input_tokens": 8713,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 566,
+    "output_tokens": 585,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
