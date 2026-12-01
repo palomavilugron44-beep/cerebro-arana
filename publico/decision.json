@@ -1,25 +1,23 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 12, de forma sostenida durante la última semana) tras una caída de BTC de aproximadamente 25% en noviembre, con salidas récord de ETFs spot y presión en derivados. La capitalización total cae 2.14% en 24 h, sin eventos macro de alto impacto en las próximas 24 h. No hay una caída brusca superior al -7% ni una moneda en situación anómala, así que se recomienda cautela global (compras a mitad de tamaño) en lugar de pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 12, con lecturas bajas durante toda la semana) y Bitcoin cerró noviembre con su peor mes desde junio de 2022, tras caer unos 25% y con salidas récord de ETFs. La capitalización total solo baja -0.85% en 24 h, así que no hay una caída brusca en curso, y no hay eventos macro de alto impacto en las próximas 24 h. Por ello se recomienda cautela general (compras a la mitad de tamaño) y no pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear) y en niveles similares durante 7 días: incertidumbre elevada.",
-    "BTC cae cerca de 25% en noviembre, peor mes desde junio de 2022, con récord de salidas de ETFs spot.",
-    "Capitalización total -2.14% en 24 h: deterioro, pero lejos del umbral de -7% que justificaría pausa.",
-    "Hackeos recientes (Binance por 6.3 mil millones en octubre según la noticia, Mercado Bitcoin por 49M) y paradas de Cosmos Hub: riesgo de seguridad relevante pero no concreto para las monedas operadas.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h; no hay motivo para pausa macro.",
-    "Ninguna de las 10 monedas muestra anomalía (halt, depeg, delist) en los datos entregados."
+    "Índice Miedo/Codicia en 12 (Extreme Fear) y sostenido entre 10 y 19 durante 7 días.",
+    "BTC acumula una caída de ~25% en noviembre con salidas netas de ETFs (5.78 mil millones USD hasta el 27 de noviembre).",
+    "Incidentes de seguridad relevantes (hackeo de Binance de 6.300 millones USD en octubre según las noticias, parada de Cosmos Hub por una vulnerabilidad sin explotar) pero sin afectar directamente a las monedas operadas.",
+    "Sin eventos macro USD de alto impacto en 24 h y la capitalización total solo cae -0.85% en 24 h, lo que no justifica pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-01T01:37:27+00:00",
-  "valido_hasta": "2026-12-01T04:37:27+00:00",
+  "generado": "2026-12-01T03:57:26+00:00",
+  "valido_hasta": "2026-12-01T06:57:26+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -2.14,
-    "noticias_analizadas": 45,
+    "cambio_mercado_24h": -0.85,
+    "noticias_analizadas": 42,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -37,6 +35,11 @@
       "link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes"
     },
     {
+      "titulo": "Why Is Bitcoin Dropping? A Nearly 24% Rout and $5.78B in ETF Outflows",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/why-is-bitcoin-dropping-november-etf-outflows/"
+    },
+    {
       "titulo": "Cosmos Hub validators halt blockchain to patch security flaw",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
@@ -52,25 +55,20 @@
       "link": "https://news.bitcoin.com/bitcoin-etf/first-sharia-compliant-spot-bitcoin-etf-test-muslim-investors/"
     },
     {
-      "titulo": "Bitcoin Price Slips Below $59K as Strategy’s MSCI Exit Deepens Demand Concerns",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-slips-below-59k-strategy-msci-exit-deepens-demand-concerns/"
-    },
-    {
-      "titulo": "Bitcoin Fund Faces 16.5% Loss, Hilbert Wants Deribit to Pay",
+      "titulo": "Strategy’s Bitcoin Holdings Hit 852,500. Buyback Could Save $28M a Year",
       "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/hilbert-bitcoin-fund-loss-deribit-outage/"
+      "link": "https://www.newsbtc.com/bitcoin-news/strategy-bitcoin-holdings-strc-buyback-dividend-savings/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9600,
+    "input_tokens": 9556,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 629,
+    "output_tokens": 559,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
