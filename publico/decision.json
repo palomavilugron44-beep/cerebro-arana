@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 12, sostenido una semana) tras la peor caída mensual de BTC desde 2022 (-23%) y salidas récord de ETF. Hoy la capitalización total está plana (-0.07% en 24 h) y BTC rebota a ~61.000 USD, sin datos macro de alto impacto en las próximas 24 h. Se aplica cautela general por volatilidad e incertidumbre, sin riesgo grave que justifique pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 12, persistente durante 7 días) tras el peor noviembre de Bitcoin desde 2022 (-23%) y salidas récord de ETFs (6.200 M$). La capitalización total apenas varía en 24 h (-0.26%) y no hay eventos macro de alto impacto en 24 h, así que no hay caída brusca en curso que justifique pausa. Se recomienda cautela general por volatilidad e incertidumbre elevadas, sin frenar monedas concretas.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear) y en niveles similares durante los últimos 7 días.",
-    "BTC cayó ~23-24% en noviembre con 9 días seguidos de salidas de ETF (récord mensual de 6.200 M USD), con alta volatilidad reciente (mínimo intradía cercano a 57.800).",
-    "Noticias negativas relevantes (hack de 133 M USD a Crédit Mutuel Arkéa, caída de XRP y WLFI) pero no un evento grave que afecte directamente a las 10 monedas operadas.",
-    "No hay pausa: la capitalización total no cae con fuerza hoy, no hay halt, depeg ni deslistado, y no hay eventos macro de alto impacto en las próximas 2-3 horas.",
-    "Sin alerta de posiciones: no hay riesgo grave e inmediato."
+    "Miedo extremo sostenido: índice Miedo/Codicia 12 y valores entre 10 y 19 en los últimos 7 días.",
+    "Peor mes de BTC desde 2022 (-23.1% en noviembre) y récord de salidas de ETFs spot de BTC (6.200 M$), con presión vendedora persistente.",
+    "Hackeos de noviembre por 268 M$ (incluido el de 133 M$ a Crédit Mutuel Arkéa), riesgo de seguridad relevante pero no directamente ligado a las monedas operadas.",
+    "Sin caída brusca de capitalización total (-0.26% en 24 h) ni evento macro de alto impacto en las próximas 24 h, por lo que no procede pausa.",
+    "Ningún problema específico de halt, depeg o delist en las 10 monedas operadas; XRP con mala racha pero sin situación anómala."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-01T12:11:04+00:00",
-  "valido_hasta": "2026-12-01T15:11:04+00:00",
+  "generado": "2026-12-01T15:09:00+00:00",
+  "valido_hasta": "2026-12-01T18:09:00+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -0.07,
-    "noticias_analizadas": 33,
+    "cambio_mercado_24h": -0.26,
+    "noticias_analizadas": 46,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -31,9 +31,19 @@
   },
   "titulares": [
     {
-      "titulo": "Why Is Bitcoin Dropping? A Nearly 24% Rout and $5.78B in ETF Outflows",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/why-is-bitcoin-dropping-november-etf-outflows/"
+      "titulo": "Blackrock Drives $5.24B of Record $6.2B Bitcoin ETF Outflows",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/bitcoin-etf/blackrock-drives-5-24b-of-record-6-2b-bitcoin-etf-outflows/"
+    },
+    {
+      "titulo": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Here’s what happened in crypto today",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "titulo": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
@@ -46,30 +56,20 @@
       "link": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
+      "titulo": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
       "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
-    },
-    {
-      "titulo": "‘Sathoshi’s Coins Will Be Stolen’: Hoskinson’s Quantum Scare Backfires",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/hoskinson-hash-anthropic-paper-title-leak-satoshi-coins/"
+      "link": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8610,
+    "input_tokens": 9421,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 598,
+    "output_tokens": 613,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
