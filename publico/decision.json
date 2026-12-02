@@ -1,25 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 12, racha de una semana en miedo) con la capitalización total -3.87% en 24 h y BTC cerca de 59.7K USD, tras caer unos 53% desde su máximo. Hay salidas de ETF de BTC durante 10 sesiones seguidas y presión macro por rendimientos del Tesoro a 10 años por encima del 5% y posible subida de tipos de la Fed el 9 de diciembre, que cae dentro de la ventana de 24 h. No hay señal de hackeo o problema de seguridad que afecte directamente a las monedas operadas, así que se recomienda cautela general (mitad de tamaño) y no pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 12, valores bajos sostenidos toda la semana) y la capitalización total cae un 4.44% en 24 h, con BTC cerca de 59.000 USD tras salidas récord de ETF. No hay evento macro de alto impacto en 24 h, pero la decisión de la Fed y los datos de empleo quedan próximos, así que conviene prudencia. No hay hackeo ni anomalía de moneda que justifique pausa, por lo que se recomienda cautela general.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear) y sostenido en miedo durante 7 días.",
-    "Capitalización total -3.87% en 24 h y BTC por debajo de 60K tras perder casi un cuarto de su valor en noviembre.",
-    "Salidas de ETF spot de BTC durante 10 sesiones consecutivas (unos 4.18 mil millones USD) y rendimientos del Tesoro a 10 años por encima del 5%.",
-    "Riesgo macro: la Fed decide el 9 de diciembre con posibilidad de subida de tipos, y el informe de empleo del viernes es relevante.",
-    "Noticias sobre el hackeo de Binance y el depeg de USD1 son graves para su entorno, pero no afectan directamente a las monedas operadas ni generan una situación anómala para ellas; no se justifica pausa.",
-    "Las monedas operadas muestran caídas moderadas en 24 h (-0.7% a -2.7%) sin anomalías individuales, por lo que no se aplica un tratamiento específico por moneda."
+    "Índice Miedo/Codicia en 12 (Extreme Fear) y sostenido en niveles bajos durante 7 días.",
+    "Capitalización total -4.44% en 24 h y BTC por debajo de 60.000 USD con 10 sesiones seguidas de salidas de ETF.",
+    "Incertidumbre macro: Fed y datos de empleo próximos, rendimientos del Tesoro a 10 años por encima del 5%.",
+    "Hackeo de Binance de octubre y problemas del stablecoin USD1 (depeg a 0.94) generan ruido, pero sin riesgo grave e inmediato para las monedas operadas.",
+    "Ninguna moneda muestra anomalía (halt, depeg propio, delist) ni caídas que justifiquen un tratamiento específico."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-02T19:55:44+00:00",
-  "valido_hasta": "2026-12-02T22:55:44+00:00",
+  "generado": "2026-12-02T21:57:35+00:00",
+  "valido_hasta": "2026-12-03T00:57:35+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -3.87,
-    "noticias_analizadas": 50,
+    "cambio_mercado_24h": -4.44,
+    "noticias_analizadas": 52,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -31,6 +30,11 @@
     "eventos_usd_24h": 0
   },
   "titulares": [
+    {
+      "titulo": "Bitcoin Price Steadies After $8.1B Losses as Jobs Data, Fed Decision Loom: Bitfinex",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-steadies-8-1b-losses-jobs-data-fed-decision-loom-bitfinex/"
+    },
     {
       "titulo": "Bitcoin’s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market?",
       "fuente": "NewsBTC",
@@ -52,25 +56,20 @@
       "link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
+      "titulo": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
       "fuente": "Decrypt",
-      "link": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence"
-    },
-    {
-      "titulo": "Frozen USD1 from Binance hack returned to exchange",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9158,
+    "input_tokens": 9205,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 734,
+    "output_tokens": 576,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
