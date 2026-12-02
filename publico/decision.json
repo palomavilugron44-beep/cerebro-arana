@@ -1,40 +1,35 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 12 (miedo extremo) de forma sostenida durante la última semana y la capitalización total cae un 2.51% en 24 h, con BTC cerca de 60.000 USD tras un rango estrecho. No hay eventos macro de alto impacto en las próximas 24 h ni hackeos o medidas regulatorias graves contra las monedas que opera el bot. Dado el miedo extremo y la volatilidad moderada, se recomienda cautela general, sin pausa ni cambios por moneda.",
+  "resumen": "El mercado está en miedo extremo (índice 12, persistente durante la última semana) y la capitalización total cae un 3.04% en 24 h, con salidas récord de ETFs de Bitcoin por 4.180 M$ en 10 sesiones. No hay eventos macro de alto impacto en las próximas 24 h ni riesgos de hackeo o regulatorios que afecten de forma grave a una moneda concreta. Por ello se recomienda cautela general (compras a la mitad de tamaño) y no una pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear) con lecturas bajas durante los últimos 7 días",
-    "Capitalización total -2.51% en 24 h, sin caída brusca que llegue al umbral de pausa (-7%)",
-    "Sin eventos macro USD de alto impacto en las próximas 24 h",
-    "Noticias negativas relevantes pero no graves: salidas de ETF y problemas de Binance con un exejecutivo, sin afectar la operativa de las monedas",
-    "Ningún problema de seguridad, depeg, halt o delist detectado en las 10 monedas operadas"
+    "Índice Miedo/Codicia en 12 (Extreme Fear) y en miedo extremo casi toda la última semana.",
+    "Capitalización total -3.04% en 24 h y salidas netas récord de ETFs spot de Bitcoin (4.180 M$ en 10 días), con inversores institucionales en pérdidas.",
+    "Incertidumbre elevada: BTC oscila entre 59.500 y 61.400 USD y Wintermute advierte de posible caída brusca si no recupera el nivel de 60K.",
+    "Noticias sobre Binance (directivo ligado a presunto tráfico de drogas, admitido retraso en su despido) son negativas pero no graves según los datos disponibles; no hay caída de -7% ni halt/depeg.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no se justifica pausa macro."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-02T07:15:10+00:00",
-  "valido_hasta": "2026-12-02T10:15:10+00:00",
+  "generado": "2026-12-02T10:32:12+00:00",
+  "valido_hasta": "2026-12-02T13:32:12+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -2.51,
-    "noticias_analizadas": 34,
+    "cambio_mercado_24h": -3.04,
+    "noticias_analizadas": 28,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 38,
+      "Decrypt": 37,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
     "eventos_usd_24h": 0
   },
   "titulares": [
-    {
-      "titulo": "November’s Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/bitcoin-etf/novembers-biggest-etf-panic-bitcoin-ether-solana-xrp-ranked/"
-    },
     {
       "titulo": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
       "fuente": "CoinDesk",
@@ -51,9 +46,14 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+      "titulo": "XRP Below $1 for 18 Days but Fans Say New Fed Rule Favors Ripple",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/finance/fed-fednow-intermediaries-cross-border-ripple-xrp/"
+    },
+    {
+      "titulo": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "titulo": "James Wynn: From a $1.27B Bitcoin Bet to a $1,600 PEPE Liquidation",
@@ -62,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8543,
+    "input_tokens": 7878,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 523,
+    "output_tokens": 608,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
