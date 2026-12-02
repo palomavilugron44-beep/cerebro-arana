@@ -1,24 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 12, varios días por debajo de 20) y la capitalización total cae -4.35% en 24 h, con salidas récord de ETF de Bitcoin (10 días seguidos, 4.180 M$) y el rendimiento a 10 años de EE. UU. por encima del 5%. No hay un evento grave concreto ni una caída de -7%, así que no procede pausa, pero sí mayor prudencia. El caso USD1 (depeg a 0.94) afecta a un stablecoin concreto y no a las monedas del bot, por lo que no se aplica a ningún par.",
+  "resumen": "El mercado está en miedo extremo (índice 12, racha de la última semana en 10-19) y la capitalización total cae un 4.76% en 24 h, con salidas récord de ETF de bitcoin y los tipos de interés al alza (rendimiento del bono a 10 años por encima del 5%). No hay eventos macro de alto impacto en 24 h ni un riesgo grave e inmediato en las monedas del bot, así que sube la prudencia a cautela general sin pausar. Los hechos de seguridad (hackeo de Bybit, depeg de USD1) son antiguos o no afectan directamente a las monedas operadas, por lo que no justifican una pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear) y sostenido en miedo extremo durante los últimos 7 días.",
-    "Capitalización total -4.35% en 24 h con salidas récord de ETF spot de Bitcoin (10 sesiones seguidas, 4.180 M$) y BTC cerca de 60.000 USD sin demanda clara.",
-    "Rendimiento del bono americano a 10 años por encima del 5%, presión macro adicional sobre activos de riesgo.",
-    "Depeg temporal de USD1 a 0.94 bajo revisión de la OCC: problema de un stablecoin concreto, no de las monedas operadas; no justifica pausa.",
-    "Sin eventos macro de alto impacto USD en las próximas 24 h; la caída no alcanza el umbral de -7% para pausar."
+    "Índice Miedo/Codicia en 12 (miedo extremo) y sostenido en 10-19 durante 7 días.",
+    "Capitalización total -4.76% en 24 h, con la mayoría de las monedas del bot cayendo entre -0.5% y -2.5%.",
+    "Salidas de ETF de bitcoin de 10 días seguidos (4.18 mil millones USD) y 6.2 mil millones en noviembre; demanda institucional débil.",
+    "Rendimiento del bono a 10 años por encima del 5% y bancos centrales con sesgo de endurecimiento monetario.",
+    "Sin eventos macro de alto impacto en 24 h; el depeg de USD1 y el hackeo de Bybit no afectan directamente a las monedas operadas.",
+    "No hay halt, delist ni depeg en las 10 monedas del bot; se elige cautela, no pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-02T13:06:25+00:00",
-  "valido_hasta": "2026-12-02T16:06:25+00:00",
+  "generado": "2026-12-02T15:21:14+00:00",
+  "valido_hasta": "2026-12-02T18:21:14+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -4.35,
-    "noticias_analizadas": 36,
+    "cambio_mercado_24h": -4.76,
+    "noticias_analizadas": 43,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -36,19 +37,19 @@
       "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish"
     },
     {
+      "titulo": "Bitcoin’s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market?",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-four-year-cycle-bear-market-2027/"
+    },
+    {
+      "titulo": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
       "titulo": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
       "fuente": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
-    },
-    {
-      "titulo": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
-    },
-    {
-      "titulo": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress"
     },
     {
       "titulo": "Here’s what happened in crypto today",
@@ -56,20 +57,20 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "XRP Below $1 for 18 Days but Fans Say New Fed Rule Favors Ripple",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/finance/fed-fednow-intermediaries-cross-border-ripple-xrp/"
+      "titulo": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8748,
+    "input_tokens": 9228,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 624,
+    "output_tokens": 657,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
