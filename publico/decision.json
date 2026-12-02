@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El miedo extremo (índice 12, racha de varios días bajo 20) y la caída de la capitalización total (-2.25% en 24 h) justifican cautela general, sin llegar a pausa. BTC sufrió un noviembre de unas -22% a -24% con salidas récord de ETFs, aunque ya rebota por encima de 61.000 USD. No hay eventos macro de alto impacto en 24 h ni una moneda en situación anómala.",
+  "resumen": "El índice Miedo/Codicia está en 12 (miedo extremo) desde hace una semana y la capitalización total cae un 2.43% en 24 h, con fuerte salida de fondos de ETF de BTC en noviembre (BTC cayó cerca de un 22-24% ese mes). No hay eventos macro de alto impacto en las próximas 24 h ni una caída brusca de mercado de -7% o peor, ni hackeos o acciones regulatorias graves confirmadas. Por ello se recomienda cautela general (mitad de tamaño) y no pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear), con valores por debajo de 20 durante toda la última semana.",
-    "Capitalización total -2.25% en 24 h; BTC cerró noviembre con caída cercana al 22-24% y salidas récord de ETFs de bitcoin.",
-    "Riesgo geopolítico (tensiones Israel-Irán con subida del petróleo) y Fed con tono hawkish, aunque sin evento macro de alto impacto en 24 h.",
-    "Sin hackeo, halt, depeg ni acción regulatoria grave contra una moneda concreta; la noticia del ejecutivo de Binance es relevante pero no grave para el riesgo de precio inmediato.",
-    "Las monedas muestran cambios diarios moderados (entre -3.7% y +1.8%), sin caídas anómalas que requieran tratamiento individual."
+    "Miedo extremo sostenido (índice 12, con 7 días entre 10 y 19), lo que justifica cautela según los criterios.",
+    "Caída de la capitalización total de -2.43% en 24 h y récord de salidas de ETF de BTC en noviembre, con volatilidad elevada (más de 386 M$ en liquidaciones).",
+    "Riesgo de tensión geopolítica (rumores de ataque de Israel a Irán) que sube el petróleo, pero sin confirmación ni impacto grave en cripto.",
+    "No hay caída de mercado de -7% o peor ni evento macro de alto impacto en 24 h, ni hackeo o medida regulatoria grave contra una moneda o Binance; las noticias sobre Binance son negativas pero no graves.",
+    "Las monedas muestran variaciones moderadas en 24 h (entre -2.94% y +1.94%), sin anomalías de halt, depeg o delist."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-01T23:43:40+00:00",
-  "valido_hasta": "2026-12-02T02:43:40+00:00",
+  "generado": "2026-12-02T01:58:40+00:00",
+  "valido_hasta": "2026-12-02T04:58:40+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -2.25,
-    "noticias_analizadas": 50,
+    "cambio_mercado_24h": -2.43,
+    "noticias_analizadas": 35,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -41,11 +41,6 @@
       "link": "https://news.bitcoin.com/bitcoin-etf/novembers-biggest-etf-panic-bitcoin-ether-solana-xrp-ranked/"
     },
     {
-      "titulo": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
@@ -59,17 +54,22 @@
       "titulo": "Bitcoin’s Brutal November Sets Stage for a Painful December, Bitfinex Warns",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/featured/bitcoins-brutal-november-sets-stage-painful-december-bitfinex-warns/"
+    },
+    {
+      "titulo": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9292,
+    "input_tokens": 8700,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 584,
+    "output_tokens": 642,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
