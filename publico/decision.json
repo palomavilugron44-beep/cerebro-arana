@@ -1,24 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 12, sostenido una semana) con la capitalización total cayendo un 4.07% en 24 h y BTC perdiendo el nivel de 60.000 USD tras salidas de ETF durante 10 sesiones seguidas. Además, el rendimiento del Tesoro a 10 años supera el 5% y hay presión de subida de tipos de la Fed antes de la decisión del 9 de diciembre, aunque no hay eventos de alto impacto en las próximas 24 h. No hay señales de hackeo activo, halt, ni caída de más del 7%, así que no procede pausa; se recomienda cautela general.",
+  "resumen": "El mercado está en miedo extremo (índice 12, racha de una semana en miedo) con la capitalización total -3.87% en 24 h y BTC cerca de 59.7K USD, tras caer unos 53% desde su máximo. Hay salidas de ETF de BTC durante 10 sesiones seguidas y presión macro por rendimientos del Tesoro a 10 años por encima del 5% y posible subida de tipos de la Fed el 9 de diciembre, que cae dentro de la ventana de 24 h. No hay señal de hackeo o problema de seguridad que afecte directamente a las monedas operadas, así que se recomienda cautela general (mitad de tamaño) y no pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear) y prácticamente en esa zona toda la última semana.",
-    "Capitalización total -4.07% en 24 h y BTC por debajo de 60.000 USD tras 10 sesiones seguidas de salidas netas de ETF spot.",
-    "Rendimiento del bono US10Y por encima del 5% y debate sobre nueva subida de tipos de la Fed (decisión el 9 de diciembre), que añade incertidumbre macro.",
-    "Noticias negativas relevantes pero no graves: el depeg temporal de USD1 (a 0.94) bajo revisión de la OCC y el ajuste de Binance tras el hackeo de octubre, sin impacto directo sobre las monedas operadas.",
-    "No se cumplen los criterios de pausa: no hay caída de mercado de -7% o peor, ni exploit activo en las redes de las monedas operadas, ni dato macro de alto impacto en 2-3 horas."
+    "Índice Miedo/Codicia en 12 (Extreme Fear) y sostenido en miedo durante 7 días.",
+    "Capitalización total -3.87% en 24 h y BTC por debajo de 60K tras perder casi un cuarto de su valor en noviembre.",
+    "Salidas de ETF spot de BTC durante 10 sesiones consecutivas (unos 4.18 mil millones USD) y rendimientos del Tesoro a 10 años por encima del 5%.",
+    "Riesgo macro: la Fed decide el 9 de diciembre con posibilidad de subida de tipos, y el informe de empleo del viernes es relevante.",
+    "Noticias sobre el hackeo de Binance y el depeg de USD1 son graves para su entorno, pero no afectan directamente a las monedas operadas ni generan una situación anómala para ellas; no se justifica pausa.",
+    "Las monedas operadas muestran caídas moderadas en 24 h (-0.7% a -2.7%) sin anomalías individuales, por lo que no se aplica un tratamiento específico por moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-02T17:54:10+00:00",
-  "valido_hasta": "2026-12-02T20:54:10+00:00",
+  "generado": "2026-12-02T19:55:44+00:00",
+  "valido_hasta": "2026-12-02T22:55:44+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -4.07,
-    "noticias_analizadas": 45,
+    "cambio_mercado_24h": -3.87,
+    "noticias_analizadas": 50,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -51,25 +52,25 @@
       "link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
+      "titulo": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence"
     },
     {
-      "titulo": "Bitcoin Price Slips Below $60K as Nvidia CEO Grilling Fuels Market Jitters",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-60k-nvidia-ceo-grilling-fuels-market-jitters/"
+      "titulo": "Frozen USD1 from Binance hack returned to exchange",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9194,
+    "input_tokens": 9158,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 690,
+    "output_tokens": 734,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
