@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 12, sostenido una semana) y la capitalización total cae un 3.7% en 24 h, con BTC cerca de 60.000 USD tras un noviembre muy malo y salidas récord de ETF. Las noticias sobre Binance (ejecutivo vinculado a tráfico de drogas, retraso en su despido) son negativas relevantes pero no constituyen un exploit, una acción regulatoria firme ni un evento de riesgo inmediato. No hay eventos macro de alto impacto en 24 h, así que se opta por cautela global en lugar de pausa.",
+  "resumen": "El índice Miedo/Codicia está en 12 (miedo extremo) de forma sostenida durante la última semana y la capitalización total cae un 2.51% en 24 h, con BTC cerca de 60.000 USD tras un rango estrecho. No hay eventos macro de alto impacto en las próximas 24 h ni hackeos o medidas regulatorias graves contra las monedas que opera el bot. Dado el miedo extremo y la volatilidad moderada, se recomienda cautela general, sin pausa ni cambios por moneda.",
   "motivos": [
-    "Índice Miedo/Codicia en 'Extreme Fear' (12) de forma sostenida durante los últimos 7 días.",
-    "Capitalización total -3.7% en 24 h y BTC en torno a 60.000 USD tras una caída mensual de ~24% y salidas récord de ETF (riesgo de nuevas caídas según Bitfinex y Wintermute).",
-    "Noticias negativas relevantes sobre Binance (ejecutivo vinculado a flujos de narcotráfico, retraso en su despido), pero sin evidencia de hackeo, sanción firme ni riesgo grave inmediato.",
-    "Tensión geopolítica (posible ataque de Israel a Irán) que eleva el precio del petróleo y la volatilidad.",
-    "No hay eventos macro de alto impacto USD en las próximas 24 h; no se justifica pausa."
+    "Índice Miedo/Codicia en 12 (Extreme Fear) con lecturas bajas durante los últimos 7 días",
+    "Capitalización total -2.51% en 24 h, sin caída brusca que llegue al umbral de pausa (-7%)",
+    "Sin eventos macro USD de alto impacto en las próximas 24 h",
+    "Noticias negativas relevantes pero no graves: salidas de ETF y problemas de Binance con un exejecutivo, sin afectar la operativa de las monedas",
+    "Ningún problema de seguridad, depeg, halt o delist detectado en las 10 monedas operadas"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-02T04:17:08+00:00",
-  "valido_hasta": "2026-12-02T07:17:08+00:00",
+  "generado": "2026-12-02T07:15:10+00:00",
+  "valido_hasta": "2026-12-02T10:15:10+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -3.7,
-    "noticias_analizadas": 33,
+    "cambio_mercado_24h": -2.51,
+    "noticias_analizadas": 34,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -36,6 +36,16 @@
       "link": "https://news.bitcoin.com/bitcoin-etf/novembers-biggest-etf-panic-bitcoin-ether-solana-xrp-ranked/"
     },
     {
+      "titulo": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish"
+    },
+    {
+      "titulo": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
+    },
+    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
@@ -46,30 +56,20 @@
       "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances",
+      "titulo": "James Wynn: From a $1.27B Bitcoin Bet to a $1,600 PEPE Liquidation",
       "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-demand-whale-balances/"
-    },
-    {
-      "titulo": "Bitcoin’s Brutal November Sets Stage for a Painful December, Bitfinex Warns",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/bitcoins-brutal-november-sets-stage-painful-december-bitfinex-warns/"
-    },
-    {
-      "titulo": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://www.newsbtc.com/bitcoin-news/james-wynn-bitcoin-liquidation-pepe/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8453,
+    "input_tokens": 8543,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 632,
+    "output_tokens": 523,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
