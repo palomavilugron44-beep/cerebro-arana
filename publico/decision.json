@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 12 (miedo extremo) desde hace una semana y la capitalización total cae un 2.43% en 24 h, con fuerte salida de fondos de ETF de BTC en noviembre (BTC cayó cerca de un 22-24% ese mes). No hay eventos macro de alto impacto en las próximas 24 h ni una caída brusca de mercado de -7% o peor, ni hackeos o acciones regulatorias graves confirmadas. Por ello se recomienda cautela general (mitad de tamaño) y no pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 12, sostenido una semana) y la capitalización total cae un 3.7% en 24 h, con BTC cerca de 60.000 USD tras un noviembre muy malo y salidas récord de ETF. Las noticias sobre Binance (ejecutivo vinculado a tráfico de drogas, retraso en su despido) son negativas relevantes pero no constituyen un exploit, una acción regulatoria firme ni un evento de riesgo inmediato. No hay eventos macro de alto impacto en 24 h, así que se opta por cautela global en lugar de pausa.",
   "motivos": [
-    "Miedo extremo sostenido (índice 12, con 7 días entre 10 y 19), lo que justifica cautela según los criterios.",
-    "Caída de la capitalización total de -2.43% en 24 h y récord de salidas de ETF de BTC en noviembre, con volatilidad elevada (más de 386 M$ en liquidaciones).",
-    "Riesgo de tensión geopolítica (rumores de ataque de Israel a Irán) que sube el petróleo, pero sin confirmación ni impacto grave en cripto.",
-    "No hay caída de mercado de -7% o peor ni evento macro de alto impacto en 24 h, ni hackeo o medida regulatoria grave contra una moneda o Binance; las noticias sobre Binance son negativas pero no graves.",
-    "Las monedas muestran variaciones moderadas en 24 h (entre -2.94% y +1.94%), sin anomalías de halt, depeg o delist."
+    "Índice Miedo/Codicia en 'Extreme Fear' (12) de forma sostenida durante los últimos 7 días.",
+    "Capitalización total -3.7% en 24 h y BTC en torno a 60.000 USD tras una caída mensual de ~24% y salidas récord de ETF (riesgo de nuevas caídas según Bitfinex y Wintermute).",
+    "Noticias negativas relevantes sobre Binance (ejecutivo vinculado a flujos de narcotráfico, retraso en su despido), pero sin evidencia de hackeo, sanción firme ni riesgo grave inmediato.",
+    "Tensión geopolítica (posible ataque de Israel a Irán) que eleva el precio del petróleo y la volatilidad.",
+    "No hay eventos macro de alto impacto USD en las próximas 24 h; no se justifica pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-02T01:58:40+00:00",
-  "valido_hasta": "2026-12-02T04:58:40+00:00",
+  "generado": "2026-12-02T04:17:08+00:00",
+  "valido_hasta": "2026-12-02T07:17:08+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -2.43,
-    "noticias_analizadas": 35,
+    "cambio_mercado_24h": -3.7,
+    "noticias_analizadas": 33,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -30,11 +30,6 @@
     "eventos_usd_24h": 0
   },
   "titulares": [
-    {
-      "titulo": "Bitcoin Price Reclaims $61K Following AI Encryption Scare, November Plunge",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-reclaims-61000-ai-encryption-scare-november-plunge/"
-    },
     {
       "titulo": "November’s Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked",
       "fuente": "Bitcoin.com",
@@ -51,6 +46,11 @@
       "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
+      "titulo": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-demand-whale-balances/"
+    },
+    {
       "titulo": "Bitcoin’s Brutal November Sets Stage for a Painful December, Bitfinex Warns",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/featured/bitcoins-brutal-november-sets-stage-painful-december-bitfinex-warns/"
@@ -62,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8700,
+    "input_tokens": 8453,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 642,
+    "output_tokens": 632,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
