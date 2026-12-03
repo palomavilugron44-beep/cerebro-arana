@@ -3,6 +3,6 @@
   "huella": {
     "modo": "pausa",
     "monedas": {},
-    "alerta": ""
+    "alerta": "Sin alerta: no hay riesgo grave e inmediato de exploit, halt o depeg que justifique cierre manual; se recomienda seguir el stop de 3 ATR de la estrategia."
   }
 }

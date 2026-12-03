@@ -1,24 +1,24 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "La capitalización total cripto cae un 8.86% en 24 h, con BTC en torno a 54.000 USD tras tocar 50.700 y liquidaciones de más de 1.700 M USD, y el índice Miedo/Codicia está en 13 (miedo extremo). El detonante es una alerta del NSA y grandes empresas tecnológicas sobre la vulnerabilidad de la criptografía ante la IA y la computación cuántica, que genera pánico generalizado. Además, mañana a las 13:30 UTC se publican datos de empleo de EE. UU. (NFP, salarios, paro) con la posibilidad de un endurecimiento de la Fed en discusión, lo que encaja en el criterio de evento macro de alto impacto en las próximas horas.",
+  "resumen": "La capitalización total cae un 11.5% en 24 h y el índice Miedo/Codicia está en 13 (miedo extremo), con liquidaciones cercanas a 1.8 mil millones USD tras alertas de la NSA y del gobierno de EE. UU. sobre criptografía amenazada por IA. BTC toca mínimos desde 2024 y, aunque ha rebotado desde 50.7K, el mercado sigue muy volátil. Como la caída es brusca y en curso, con noticias de liquidaciones, se decide pausa general y pausa adicional para BTC y ETH.",
   "motivos": [
-    "Caída brusca del mercado en curso: capitalización total -8.86% en 24 h, con BTC -9.4% y liquidaciones superiores a 1.700 M USD.",
-    "Riesgo de seguridad criptográfica: alerta del NSA y de grandes empresas tecnológicas sobre debilidades ante la IA y la computación cuántica, que afecta a la confianza en la red de BTC y otras.",
-    "Miedo extremo (índice 13), con valores bajos sostenidos durante los últimos 7 días.",
-    "Dato macro de alto impacto (empleo de EE. UU., NFP, salarios y paro) programado para el 4 de diciembre a las 13:30 UTC, con debate sobre una posible subida de tipos de 50 pb de la Fed.",
-    "Todas las monedas de la lista caen entre -3% y -7% en 24 h, por lo que el riesgo es general y no se limita a una moneda."
+    "Caída de la capitalización total de -11.52% en 24 h, con liquidaciones de más de 1.7 mil millones USD (criterio de caída brusca con noticias de liquidaciones).",
+    "Miedo extremo (índice 13) con lecturas bajas sostenidas durante 7 días.",
+    "BTC cae -12.78% en 24 h hasta mínimos de 28 meses; ETH cae -5.23% siguiendo el mercado.",
+    "Las alertas sobre criptografía (NSA, IA) generan incertidumbre sin fecha ni sistemas concretos afectados, lo que aumenta el riesgo a corto plazo.",
+    "Dato macro de empleo (NFP) previsto para 2026-12-04 13:30 UTC, dentro de las próximas 24 h, con posible volatilidad adicional."
   ],
-  "alerta_posiciones": "",
+  "alerta_posiciones": "Sin alerta: no hay riesgo grave e inmediato de exploit, halt o depeg que justifique cierre manual; se recomienda seguir el stop de 3 ATR de la estrategia.",
   "version": 1,
-  "generado": "2026-12-03T16:59:43+00:00",
-  "valido_hasta": "2026-12-03T19:59:43+00:00",
+  "generado": "2026-12-03T18:58:07+00:00",
+  "valido_hasta": "2026-12-03T21:58:07+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": -8.86,
-    "noticias_analizadas": 47,
+    "cambio_mercado_24h": -11.52,
+    "noticias_analizadas": 51,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -36,14 +36,9 @@
       "link": "https://news.bitcoin.com/market-updates/bitcoin-price-plunges-to-52k-as-ai-encryption-fears-trigger-1-77b-crypto-rout/"
     },
     {
-      "titulo": "Blackrock Leads Bitcoin ETF Flow Reversal as Price Tanks Below $57K",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/bitcoin-etf/blackrock-leads-bitcoin-etf-flow-reversal-as-price-tanks-below-57k/"
-    },
-    {
-      "titulo": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+      "titulo": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears"
     },
     {
       "titulo": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
@@ -59,17 +54,22 @@
       "titulo": "9 Satoshi-Era Bitcoin Block Rewards From 2009 Awaken Amid Cryptographic Panic",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/featured/9-satoshi-era-bitcoin-block-rewards-2009-awaken-cryptographic-panic/"
+    },
+    {
+      "titulo": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9475,
+    "input_tokens": 9425,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 706,
+    "output_tokens": 835,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
