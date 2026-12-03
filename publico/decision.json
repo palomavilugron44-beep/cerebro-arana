@@ -1,24 +1,23 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "La capitalización total cripto cae un 12.58% en 24 h, con más de 1.700 millones en liquidaciones y miedo extremo (índice 13), tras una caída provocada por las alertas de la NSA y del gobierno de EE. UU. sobre criptografía vulnerable a la IA y la computación cuántica. Este es un movimiento brusco del mercado en curso que supera el umbral de -7% con noticias de liquidaciones, por lo que se pausan las compras nuevas en general. No hay evento macro de alto impacto en las próximas 24 h, y el riesgo de un hackeo puntual (ApeChain) no afecta a las monedas operadas.",
+  "resumen": "La capitalización total cripto cae un 11.27% en 24 h, con miedo extremo (índice 13) y más de 1.79 mil millones en liquidaciones, tras el aviso del NSA y de grandes empresas tecnológicas sobre la vulnerabilidad de la criptografía por IA y computación cuántica. Todas las monedas vigentes caen entre 4% y 11% en 24 h, lo que indica una caída brusca generalizada en curso. Se decide pausa global de compras nuevas; el bot conserva su stop a 3 ATR para las posiciones abiertas.",
   "motivos": [
-    "Capitalización total cripto -12.58% en 24 h, por encima del umbral de -7% con liquidaciones masivas (más de 1.79 mil millones de dólares según CoinGlass).",
-    "Todas las monedas operadas caen entre -6.5% y -11.3% en 24 h, así que la caída es generalizada y no se limita a una moneda.",
-    "Miedo extremo (13), con esa lectura sostenida en los últimos 7 días.",
-    "BTC toca su nivel más bajo desde septiembre de 2024, con ventas de holders de bitcoin y riesgo de nuevos descensos en curso.",
-    "El hackeo de ApeChain (APE) no afecta a las monedas operadas por el bot, por lo que no se aplica pausa por moneda."
+    "Caída de la capitalización total de -11.27% en 24 h, superior al umbral de -7% con noticias de liquidaciones (más de 1.79 mil millones).",
+    "Riesgo de seguridad sistémico por aviso del NSA y de agencias de EE. UU. sobre criptografía vulnerable a IA y computación cuántica, que afecta a toda la clase de activos.",
+    "Miedo extremo (índice 13, en mínimos recientes) y BTC en mínimos de más de dos años (alrededor de 52-53 mil USD).",
+    "Todas las monedas de la lista caen entre -4% y -11% en 24 h, sin excepción, por lo que no hay monedas que justifiquen un tratamiento individual."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-03T11:21:47+00:00",
-  "valido_hasta": "2026-12-03T14:21:47+00:00",
+  "generado": "2026-12-03T14:09:02+00:00",
+  "valido_hasta": "2026-12-03T17:09:02+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": -12.58,
-    "noticias_analizadas": 31,
+    "cambio_mercado_24h": -11.27,
+    "noticias_analizadas": 44,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -27,7 +26,7 @@
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
-    "eventos_usd_24h": 0
+    "eventos_usd_24h": 3
   },
   "titulares": [
     {
@@ -51,25 +50,25 @@
       "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography"
     },
     {
-      "titulo": "Bitcoin Breaks Below $57,000: Quantum Fears and a Possible 50bps Fed Hike",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-quantum-fed-rate-hike/"
-    },
-    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Bitcoin Breaks Below $57,000: Quantum Fears and a Possible 50bps Fed Hike",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-quantum-fed-rate-hike/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8334,
+    "input_tokens": 9495,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 616,
+    "output_tokens": 576,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
