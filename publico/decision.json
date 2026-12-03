@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 13 (miedo extremo) durante toda la última semana, la capitalización total cae un 2.93% en 24 h y BTC sigue bajo los 60.000 USD tras una caída de casi un 25% en noviembre. No hay eventos macro de alto impacto en las próximas 24 h, y los incidentes de hackeo (Binance, Bybit) son antiguos y no afectan de forma directa a las monedas operadas. Dado el miedo extremo y la volatilidad elevada, se recomienda cautela general sin pausar el bot.",
+  "resumen": "El miedo extremo (índice 13, racha de 7 días por debajo de 20) y una caída de la capitalización total del -4.71% en 24 h justifican cautela global, aunque sin llegar a la caída de -7% que activaría pausa. No hay eventos macro de alto impacto en las próximas 24 h ni un hackeo que afecte directamente a las monedas operadas; el exploit de APE no está en nuestra lista. Las 10 monedas caen entre -1.5% y -4.8% en 24 h, así que no se justifica una medida específica por moneda.",
   "motivos": [
-    "Índice Miedo/Codicia en 13 (Extreme Fear) con valores de 10-19 durante 7 días",
-    "Capitalización total -2.93% en 24 h y BTC por debajo de 60.000 USD tras pérdida de casi un 25% en noviembre",
-    "Salidas récord de ETFs de BTC (más de 4.000 millones USD en la última semana de datos citada)",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no hay motivo para pausa macro",
-    "Hackeos de Binance y Bybit son antiguos y no hay indicios de anomalía en las monedas operadas (sin halt, depeg ni delist)"
+    "Índice Miedo/Codicia en 13 (Extreme Fear) y han sido valores de miedo durante los últimos 7 días.",
+    "Capitalización total cripto -4.71% en 24 h, con $8.1B en pérdidas realizadas y salidas récord de ETF de bitcoin.",
+    "BTC cerca de 58.5k, por debajo de la zona de 60k que Bitfinex señala como soporte; volatilidad elevada.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no se activa pausa macro.",
+    "Los exploits y hackeos recientes (Binance, APE) no afectan a las monedas operadas de forma directa ni son anómalos para ellas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-03T02:16:24+00:00",
-  "valido_hasta": "2026-12-03T05:16:24+00:00",
+  "generado": "2026-12-03T05:08:10+00:00",
+  "valido_hasta": "2026-12-03T08:08:10+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": -2.93,
-    "noticias_analizadas": 39,
+    "cambio_mercado_24h": -4.71,
+    "noticias_analizadas": 36,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -41,14 +41,9 @@
       "link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust"
     },
     {
-      "titulo": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms"
-    },
-    {
-      "titulo": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Robert Kiyosaki Points to Bitcoin and Nvidia in Latest Crash Warning",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/robert-kiyosaki-points-to-bitcoin-and-nvidia-in-latest-crash-warning/"
     },
     {
       "titulo": "Here’s what happened in crypto today",
@@ -59,17 +54,22 @@
       "titulo": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
       "fuente": "Decrypt",
       "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts"
+    },
+    {
+      "titulo": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9153,
+    "input_tokens": 8800,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 561,
+    "output_tokens": 569,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
