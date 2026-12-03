@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 12, sostenido una semana) con una caída de la capitalización total del -3.92% en 24 h y BTC bajo 60.000 USD tras salidas récord de ETF y subida de rentabilidades del Tesoro por encima del 5%. No hay un evento macro de alto impacto en las próximas 24 h ni una caída de -7% o peor, así que no se justifica pausar. Se recomienda cautela general por volatilidad e incertidumbre elevada, sin medidas específicas por moneda.",
+  "resumen": "El índice Miedo/Codicia está en 13 (miedo extremo) durante toda la última semana, la capitalización total cae un 2.93% en 24 h y BTC sigue bajo los 60.000 USD tras una caída de casi un 25% en noviembre. No hay eventos macro de alto impacto en las próximas 24 h, y los incidentes de hackeo (Binance, Bybit) son antiguos y no afectan de forma directa a las monedas operadas. Dado el miedo extremo y la volatilidad elevada, se recomienda cautela general sin pausar el bot.",
   "motivos": [
-    "Miedo extremo (índice 12) sostenido durante 7 días con salidas récord de ETF de bitcoin (10 sesiones consecutivas, ~6.200 M USD en noviembre).",
-    "Capitalización total -3.92% en 24 h, por debajo del umbral de -7% que justificaría pausa.",
-    "Rentabilidad del bono a 10 años por encima del 5% y expectativas de subida de tipos antes de la Fed, con incertidumbre macro elevada.",
-    "Hackeos recientes (Binance ~6.300 M USD, ApeChain ~9.9 M USD) son noticias negativas relevantes pero no afectan directamente a las monedas operadas ni son de riesgo sistémico inmediato.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no hay motivo para pausa macro."
+    "Índice Miedo/Codicia en 13 (Extreme Fear) con valores de 10-19 durante 7 días",
+    "Capitalización total -2.93% en 24 h y BTC por debajo de 60.000 USD tras pérdida de casi un 25% en noviembre",
+    "Salidas récord de ETFs de BTC (más de 4.000 millones USD en la última semana de datos citada)",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no hay motivo para pausa macro",
+    "Hackeos de Binance y Bybit son antiguos y no hay indicios de anomalía en las monedas operadas (sin halt, depeg ni delist)"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-02T23:54:44+00:00",
-  "valido_hasta": "2026-12-03T02:54:44+00:00",
+  "generado": "2026-12-03T02:16:24+00:00",
+  "valido_hasta": "2026-12-03T05:16:24+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 12,
-    "cambio_mercado_24h": -3.92,
-    "noticias_analizadas": 50,
+    "miedo_codicia": 13,
+    "cambio_mercado_24h": -2.93,
+    "noticias_analizadas": 39,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -36,11 +36,6 @@
       "link": "https://news.bitcoin.com/market-updates/bitcoin-price-steadies-8-1b-losses-jobs-data-fed-decision-loom-bitfinex/"
     },
     {
-      "titulo": "Bitcoin’s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market?",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-four-year-cycle-bear-market-2027/"
-    },
-    {
       "titulo": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
       "fuente": "Decrypt",
       "link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust"
@@ -56,20 +51,25 @@
       "link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+      "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9296,
+    "input_tokens": 9153,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 610,
+    "output_tokens": 561,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
