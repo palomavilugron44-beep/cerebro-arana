@@ -1,24 +1,24 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "La capitalización total cae un 11.5% en 24 h y el índice Miedo/Codicia está en 13 (miedo extremo), con liquidaciones cercanas a 1.8 mil millones USD tras alertas de la NSA y del gobierno de EE. UU. sobre criptografía amenazada por IA. BTC toca mínimos desde 2024 y, aunque ha rebotado desde 50.7K, el mercado sigue muy volátil. Como la caída es brusca y en curso, con noticias de liquidaciones, se decide pausa general y pausa adicional para BTC y ETH.",
+  "resumen": "El mercado está en una caída brusca: la capitalización total baja -10.9% en 24 h, BTC cae -11.6% hasta mínimos de dos años y hay unos 2.700 M$ en liquidaciones, con el índice de miedo en 13 (miedo extremo). El detonante son temores sobre la criptografía ante la IA y la computación cuántica, además de la posibilidad de subidas de tipos de la Fed. Dado que la caída en curso es grave, se propone pausar las compras nuevas de forma general, con pausa reforzada en BTC, ETH, BNB y XRP, que caen más.",
   "motivos": [
-    "Caída de la capitalización total de -11.52% en 24 h, con liquidaciones de más de 1.7 mil millones USD (criterio de caída brusca con noticias de liquidaciones).",
-    "Miedo extremo (índice 13) con lecturas bajas sostenidas durante 7 días.",
-    "BTC cae -12.78% en 24 h hasta mínimos de 28 meses; ETH cae -5.23% siguiendo el mercado.",
-    "Las alertas sobre criptografía (NSA, IA) generan incertidumbre sin fecha ni sistemas concretos afectados, lo que aumenta el riesgo a corto plazo.",
-    "Dato macro de empleo (NFP) previsto para 2026-12-04 13:30 UTC, dentro de las próximas 24 h, con posible volatilidad adicional."
+    "Caída de la capitalización total de -10.9% en 24 h con liquidaciones de unos 2.700 M$ (criterio de caída brusca con noticias de liquidaciones).",
+    "Índice Miedo/Codicia en 13 (miedo extremo), sostenido durante toda la última semana.",
+    "BTC en mínimos desde agosto de 2024 / 28 meses tras la caída de -11.6% en 24 h y ocho semanas consecutivas de pérdidas.",
+    "Temor a una subida de tipos de la Fed (50 pb con probabilidad implícita del 8.2%) y publicación de empleo EEUU (NFP) a las 13:30 UTC del 4 de diciembre, dentro de las próximas 24 h.",
+    "Apecoin (APE) sufrió un exploit de 9.9 M$ y la red Apechain está detenida; no está en la lista de monedas operadas, por lo que no afecta directamente al bot."
   ],
-  "alerta_posiciones": "Sin alerta: no hay riesgo grave e inmediato de exploit, halt o depeg que justifique cierre manual; se recomienda seguir el stop de 3 ATR de la estrategia.",
+  "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-03T18:58:07+00:00",
-  "valido_hasta": "2026-12-03T21:58:07+00:00",
+  "generado": "2026-12-03T21:03:13+00:00",
+  "valido_hasta": "2026-12-04T00:03:13+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": -11.52,
-    "noticias_analizadas": 51,
+    "cambio_mercado_24h": -10.89,
+    "noticias_analizadas": 50,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -31,9 +31,19 @@
   },
   "titulares": [
     {
-      "titulo": "Bitcoin Price Plunges to $52K as AI Encryption Fears Trigger $1.77B Crypto Rout",
+      "titulo": "Apecoin Crashes to New Low Price After $9.9M Exploit, Apechain Halted",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-plunges-to-52k-as-ai-encryption-fears-trigger-1-77b-crypto-rout/"
+      "link": "https://news.bitcoin.com/crypto-news/apecoin-crashes-new-low-price-9-9m-exploit-aprechain-halted/"
+    },
+    {
+      "titulo": "Bitcoin Nears $1 Trillion Market Cap as Quantum Panic Grips Investors",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-nears-1-trillion-market-cap-as-quantum-panic-grips-investors/"
+    },
+    {
+      "titulo": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"
     },
     {
       "titulo": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
@@ -46,30 +56,20 @@
       "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography"
     },
     {
-      "titulo": "Bitcoin Price Prediction 2027: Could BTC Fall Below $50,000?",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-prediction-2027/"
-    },
-    {
-      "titulo": "9 Satoshi-Era Bitcoin Block Rewards From 2009 Awaken Amid Cryptographic Panic",
+      "titulo": "XRP Price Craters to $0.84 as Traders Brace for Even Deeper December Sell-Off",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/9-satoshi-era-bitcoin-block-rewards-2009-awaken-cryptographic-panic/"
-    },
-    {
-      "titulo": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027"
+      "link": "https://news.bitcoin.com/market-updates/xrp-price-craters-0-84-traders-brace-even-deeper-december-sell-off/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9425,
+    "input_tokens": 9482,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 835,
+    "output_tokens": 933,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
