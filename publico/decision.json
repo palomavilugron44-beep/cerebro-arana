@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El miedo extremo (índice 13, racha de 7 días por debajo de 20) y una caída de la capitalización total del -4.71% en 24 h justifican cautela global, aunque sin llegar a la caída de -7% que activaría pausa. No hay eventos macro de alto impacto en las próximas 24 h ni un hackeo que afecte directamente a las monedas operadas; el exploit de APE no está en nuestra lista. Las 10 monedas caen entre -1.5% y -4.8% en 24 h, así que no se justifica una medida específica por moneda.",
+  "resumen": "El mercado cripto cae un 7.79% en 24 h con miedo extremo (índice 13) y BTC por debajo de 57.000 USD, presionado por temores cuánticos y la posibilidad de un alza de tipos de 50 pb de la Fed. No hay eventos macro de alto impacto en las próximas 24 h ni una caída que, por sí sola, justifique pausar, pero la volatilidad y el sentimiento negativo elevan la incertidumbre. Se recomienda cautela general, sin pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 13 (Extreme Fear) y han sido valores de miedo durante los últimos 7 días.",
-    "Capitalización total cripto -4.71% en 24 h, con $8.1B en pérdidas realizadas y salidas récord de ETF de bitcoin.",
-    "BTC cerca de 58.5k, por debajo de la zona de 60k que Bitfinex señala como soporte; volatilidad elevada.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no se activa pausa macro.",
-    "Los exploits y hackeos recientes (Binance, APE) no afectan a las monedas operadas de forma directa ni son anómalos para ellas."
+    "Capitalización total -7.79% en 24 h y todas las monedas de la lista caen entre -4% y -8%.",
+    "Índice Miedo/Codicia en 13 (miedo extremo), con valores similares durante los últimos 7 días.",
+    "Riesgo macro: se discute una posible subida de 50 pb de la Fed, aunque sin evento de alto impacto confirmado en las próximas 24 h.",
+    "El exploit de ApeCoin (APE) afecta solo a un token fuera de la lista operada; no hay indicios de problema en las monedas del bot.",
+    "No hay señales de halt, depeg ni problema de seguridad en las monedas operadas, por lo que no se justifica pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-03T05:08:10+00:00",
-  "valido_hasta": "2026-12-03T08:08:10+00:00",
+  "generado": "2026-12-03T08:27:10+00:00",
+  "valido_hasta": "2026-12-03T11:27:10+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": -4.71,
-    "noticias_analizadas": 36,
+    "cambio_mercado_24h": -7.79,
+    "noticias_analizadas": 28,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -31,19 +31,9 @@
   },
   "titulares": [
     {
-      "titulo": "Bitcoin Price Steadies After $8.1B Losses as Jobs Data, Fed Decision Loom: Bitfinex",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-steadies-8-1b-losses-jobs-data-fed-decision-loom-bitfinex/"
-    },
-    {
-      "titulo": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust"
-    },
-    {
-      "titulo": "Robert Kiyosaki Points to Bitcoin and Nvidia in Latest Crash Warning",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/robert-kiyosaki-points-to-bitcoin-and-nvidia-in-latest-crash-warning/"
+      "titulo": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
     },
     {
       "titulo": "Here’s what happened in crypto today",
@@ -51,25 +41,35 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
+      "titulo": "Robert Kiyosaki Points to Bitcoin and Nvidia in Latest Crash Warning",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/robert-kiyosaki-points-to-bitcoin-and-nvidia-in-latest-crash-warning/"
+    },
+    {
       "titulo": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
       "fuente": "Decrypt",
       "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts"
     },
     {
-      "titulo": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence"
+      "titulo": "ApeCoin Exploit Moves 13.8% of APE Supply in a Single Transaction",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/altcoin-news/apecoin-exploit-138-million-ape/"
+    },
+    {
+      "titulo": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8800,
+    "input_tokens": 7925,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 569,
+    "output_tokens": 545,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
