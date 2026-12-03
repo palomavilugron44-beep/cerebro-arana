@@ -1,24 +1,25 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "El mercado está en una caída brusca: la capitalización total baja -10.9% en 24 h, BTC cae -11.6% hasta mínimos de dos años y hay unos 2.700 M$ en liquidaciones, con el índice de miedo en 13 (miedo extremo). El detonante son temores sobre la criptografía ante la IA y la computación cuántica, además de la posibilidad de subidas de tipos de la Fed. Dado que la caída en curso es grave, se propone pausar las compras nuevas de forma general, con pausa reforzada en BTC, ETH, BNB y XRP, que caen más.",
+  "resumen": "El mercado cripto cae con fuerza: la capitalización total baja un 8,17% en 24 h, BTC cae cerca de un 9% (intradía más de un 13%) con unos 2.670 millones en liquidaciones, y el índice de miedo está en 13 (miedo extremo). La causa principal es el temor a amenazas cuánticas y de IA a la criptografía, junto con un exploit en ApeChain que es grave pero ajeno a las monedas operadas. Como hay una caída de mercado de más de -7% en 24 h con liquidaciones masivas, se decide pausa global, con pausa adicional para BTC y XRP por su caída y mínimos de dos años, y cautela para BNB.",
   "motivos": [
-    "Caída de la capitalización total de -10.9% en 24 h con liquidaciones de unos 2.700 M$ (criterio de caída brusca con noticias de liquidaciones).",
-    "Índice Miedo/Codicia en 13 (miedo extremo), sostenido durante toda la última semana.",
-    "BTC en mínimos desde agosto de 2024 / 28 meses tras la caída de -11.6% en 24 h y ocho semanas consecutivas de pérdidas.",
-    "Temor a una subida de tipos de la Fed (50 pb con probabilidad implícita del 8.2%) y publicación de empleo EEUU (NFP) a las 13:30 UTC del 4 de diciembre, dentro de las próximas 24 h.",
-    "Apecoin (APE) sufrió un exploit de 9.9 M$ y la red Apechain está detenida; no está en la lista de monedas operadas, por lo que no afecta directamente al bot."
+    "[",
+    "\"",
+    "C",
+    "a",
+    "p",
+    "i"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-03T21:03:13+00:00",
-  "valido_hasta": "2026-12-04T00:03:13+00:00",
+  "generado": "2026-12-03T22:43:22+00:00",
+  "valido_hasta": "2026-12-04T01:43:22+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": -10.89,
-    "noticias_analizadas": 50,
+    "cambio_mercado_24h": -8.17,
+    "noticias_analizadas": 51,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -41,6 +42,11 @@
       "link": "https://news.bitcoin.com/market-updates/bitcoin-nears-1-trillion-market-cap-as-quantum-panic-grips-investors/"
     },
     {
+      "titulo": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
       "titulo": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
       "fuente": "Decrypt",
       "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"
@@ -51,25 +57,20 @@
       "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears"
     },
     {
-      "titulo": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography"
-    },
-    {
-      "titulo": "XRP Price Craters to $0.84 as Traders Brace for Even Deeper December Sell-Off",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/xrp-price-craters-0-84-traders-brace-even-deeper-december-sell-off/"
+      "titulo": "Here’s what happened in crypto today",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9482,
+    "input_tokens": 9492,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 933,
+    "output_tokens": 970,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
