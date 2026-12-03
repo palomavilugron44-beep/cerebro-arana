@@ -1,24 +1,24 @@
 {
-  "modo": "cautela",
+  "modo": "pausa",
   "monedas": {},
-  "resumen": "El mercado cripto cae un 7.79% en 24 h con miedo extremo (índice 13) y BTC por debajo de 57.000 USD, presionado por temores cuánticos y la posibilidad de un alza de tipos de 50 pb de la Fed. No hay eventos macro de alto impacto en las próximas 24 h ni una caída que, por sí sola, justifique pausar, pero la volatilidad y el sentimiento negativo elevan la incertidumbre. Se recomienda cautela general, sin pausa.",
+  "resumen": "La capitalización total cripto cae un 12.58% en 24 h, con más de 1.700 millones en liquidaciones y miedo extremo (índice 13), tras una caída provocada por las alertas de la NSA y del gobierno de EE. UU. sobre criptografía vulnerable a la IA y la computación cuántica. Este es un movimiento brusco del mercado en curso que supera el umbral de -7% con noticias de liquidaciones, por lo que se pausan las compras nuevas en general. No hay evento macro de alto impacto en las próximas 24 h, y el riesgo de un hackeo puntual (ApeChain) no afecta a las monedas operadas.",
   "motivos": [
-    "Capitalización total -7.79% en 24 h y todas las monedas de la lista caen entre -4% y -8%.",
-    "Índice Miedo/Codicia en 13 (miedo extremo), con valores similares durante los últimos 7 días.",
-    "Riesgo macro: se discute una posible subida de 50 pb de la Fed, aunque sin evento de alto impacto confirmado en las próximas 24 h.",
-    "El exploit de ApeCoin (APE) afecta solo a un token fuera de la lista operada; no hay indicios de problema en las monedas del bot.",
-    "No hay señales de halt, depeg ni problema de seguridad en las monedas operadas, por lo que no se justifica pausa."
+    "Capitalización total cripto -12.58% en 24 h, por encima del umbral de -7% con liquidaciones masivas (más de 1.79 mil millones de dólares según CoinGlass).",
+    "Todas las monedas operadas caen entre -6.5% y -11.3% en 24 h, así que la caída es generalizada y no se limita a una moneda.",
+    "Miedo extremo (13), con esa lectura sostenida en los últimos 7 días.",
+    "BTC toca su nivel más bajo desde septiembre de 2024, con ventas de holders de bitcoin y riesgo de nuevos descensos en curso.",
+    "El hackeo de ApeChain (APE) no afecta a las monedas operadas por el bot, por lo que no se aplica pausa por moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-03T08:27:10+00:00",
-  "valido_hasta": "2026-12-03T11:27:10+00:00",
+  "generado": "2026-12-03T11:21:47+00:00",
+  "valido_hasta": "2026-12-03T14:21:47+00:00",
   "origen": "claude:claude-haiku-5-5",
-  "multiplicador_riesgo": 0.5,
+  "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": -7.79,
-    "noticias_analizadas": 28,
+    "cambio_mercado_24h": -12.58,
+    "noticias_analizadas": 31,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -31,45 +31,45 @@
   },
   "titulares": [
     {
+      "titulo": "Bitcoin Price Plunges to $52K as AI Encryption Fears Trigger $1.77B Crypto Rout",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-plunges-to-52k-as-ai-encryption-fears-trigger-1-77b-crypto-rout/"
+    },
+    {
+      "titulo": "Blackrock Leads Bitcoin ETF Flow Reversal as Price Tanks Below $57K",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/bitcoin-etf/blackrock-leads-bitcoin-etf-flow-reversal-as-price-tanks-below-57k/"
+    },
+    {
       "titulo": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
       "fuente": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
     },
     {
+      "titulo": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography"
+    },
+    {
+      "titulo": "Bitcoin Breaks Below $57,000: Quantum Fears and a Possible 50bps Fed Hike",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-quantum-fed-rate-hike/"
+    },
+    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Robert Kiyosaki Points to Bitcoin and Nvidia in Latest Crash Warning",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/robert-kiyosaki-points-to-bitcoin-and-nvidia-in-latest-crash-warning/"
-    },
-    {
-      "titulo": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts"
-    },
-    {
-      "titulo": "ApeCoin Exploit Moves 13.8% of APE Supply in a Single Transaction",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/altcoin-news/apecoin-exploit-138-million-ape/"
-    },
-    {
-      "titulo": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7925,
+    "input_tokens": 8334,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 545,
+    "output_tokens": 616,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
