@@ -1,23 +1,24 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "La capitalización total cripto cae un 11.27% en 24 h, con miedo extremo (índice 13) y más de 1.79 mil millones en liquidaciones, tras el aviso del NSA y de grandes empresas tecnológicas sobre la vulnerabilidad de la criptografía por IA y computación cuántica. Todas las monedas vigentes caen entre 4% y 11% en 24 h, lo que indica una caída brusca generalizada en curso. Se decide pausa global de compras nuevas; el bot conserva su stop a 3 ATR para las posiciones abiertas.",
+  "resumen": "La capitalización total cripto cae un 8.86% en 24 h, con BTC en torno a 54.000 USD tras tocar 50.700 y liquidaciones de más de 1.700 M USD, y el índice Miedo/Codicia está en 13 (miedo extremo). El detonante es una alerta del NSA y grandes empresas tecnológicas sobre la vulnerabilidad de la criptografía ante la IA y la computación cuántica, que genera pánico generalizado. Además, mañana a las 13:30 UTC se publican datos de empleo de EE. UU. (NFP, salarios, paro) con la posibilidad de un endurecimiento de la Fed en discusión, lo que encaja en el criterio de evento macro de alto impacto en las próximas horas.",
   "motivos": [
-    "Caída de la capitalización total de -11.27% en 24 h, superior al umbral de -7% con noticias de liquidaciones (más de 1.79 mil millones).",
-    "Riesgo de seguridad sistémico por aviso del NSA y de agencias de EE. UU. sobre criptografía vulnerable a IA y computación cuántica, que afecta a toda la clase de activos.",
-    "Miedo extremo (índice 13, en mínimos recientes) y BTC en mínimos de más de dos años (alrededor de 52-53 mil USD).",
-    "Todas las monedas de la lista caen entre -4% y -11% en 24 h, sin excepción, por lo que no hay monedas que justifiquen un tratamiento individual."
+    "Caída brusca del mercado en curso: capitalización total -8.86% en 24 h, con BTC -9.4% y liquidaciones superiores a 1.700 M USD.",
+    "Riesgo de seguridad criptográfica: alerta del NSA y de grandes empresas tecnológicas sobre debilidades ante la IA y la computación cuántica, que afecta a la confianza en la red de BTC y otras.",
+    "Miedo extremo (índice 13), con valores bajos sostenidos durante los últimos 7 días.",
+    "Dato macro de alto impacto (empleo de EE. UU., NFP, salarios y paro) programado para el 4 de diciembre a las 13:30 UTC, con debate sobre una posible subida de tipos de 50 pb de la Fed.",
+    "Todas las monedas de la lista caen entre -3% y -7% en 24 h, por lo que el riesgo es general y no se limita a una moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-03T14:09:02+00:00",
-  "valido_hasta": "2026-12-03T17:09:02+00:00",
+  "generado": "2026-12-03T16:59:43+00:00",
+  "valido_hasta": "2026-12-03T19:59:43+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": -11.27,
-    "noticias_analizadas": 44,
+    "cambio_mercado_24h": -8.86,
+    "noticias_analizadas": 47,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -50,25 +51,25 @@
       "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography"
     },
     {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Bitcoin Price Prediction 2027: Could BTC Fall Below $50,000?",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-prediction-2027/"
     },
     {
-      "titulo": "Bitcoin Breaks Below $57,000: Quantum Fears and a Possible 50bps Fed Hike",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-quantum-fed-rate-hike/"
+      "titulo": "9 Satoshi-Era Bitcoin Block Rewards From 2009 Awaken Amid Cryptographic Panic",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/9-satoshi-era-bitcoin-block-rewards-2009-awaken-cryptographic-panic/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9495,
+    "input_tokens": 9475,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 576,
+    "output_tokens": 706,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
