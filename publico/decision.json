@@ -1,25 +1,25 @@
 {
-  "modo": "pausa",
+  "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado cripto cae con fuerza: la capitalización total baja un 8,17% en 24 h, BTC cae cerca de un 9% (intradía más de un 13%) con unos 2.670 millones en liquidaciones, y el índice de miedo está en 13 (miedo extremo). La causa principal es el temor a amenazas cuánticas y de IA a la criptografía, junto con un exploit en ApeChain que es grave pero ajeno a las monedas operadas. Como hay una caída de mercado de más de -7% en 24 h con liquidaciones masivas, se decide pausa global, con pausa adicional para BTC y XRP por su caída y mínimos de dos años, y cautela para BNB.",
+  "resumen": "El mercado está en miedo extremo (índice 6) tras una caída de la capitalización total del -9.26% en 24 h, con BTC cerca de 51-53K USD y liquidaciones de unos 2.7 mil millones; el detonante son temores de seguridad cuántica y advertencias de la NSA, que los desarrolladores y analistas consideran en gran parte exagerados. No hay un hackeo que afecte a las monedas operadas ni una anomalía de exchange o red de ellas, y la caída de BTC no supera el umbral de pausa de -7% con noticias de liquidaciones... aunque es brusca, así que se aplica cautela global. Hay además un dato macro de empleo (NFP) a las 13:30 UTC, dentro de 24 h, lo que justifica prudencia adicional.",
   "motivos": [
     "[",
     "\"",
-    "C",
-    "a",
-    "p",
+    "Í",
+    "n",
+    "d",
     "i"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-03T22:43:22+00:00",
-  "valido_hasta": "2026-12-04T01:43:22+00:00",
+  "generado": "2026-12-04T01:15:12+00:00",
+  "valido_hasta": "2026-12-04T04:15:12+00:00",
   "origen": "claude:claude-haiku-5-5",
-  "multiplicador_riesgo": 0.0,
+  "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 13,
-    "cambio_mercado_24h": -8.17,
-    "noticias_analizadas": 51,
+    "miedo_codicia": 6,
+    "cambio_mercado_24h": -9.26,
+    "noticias_analizadas": 43,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -63,14 +63,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9492,
+    "input_tokens": 9444,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 970,
+    "output_tokens": 758,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
