@@ -1,23 +1,23 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 6) tras una fuerte liquidación de apalancamiento: BTC tocó 50.855 USD, su nivel más bajo en dos años, con más de 2.800 M$ liquidados y capitalización total -1.46% en 24 h. El temor por la amenaza cuántica y la caída de las tecnológicas-IA añaden incertidumbre, y a las 13:30 UTC salen datos de empleo de EE. UU. (nóminas, salarios y paro) de impacto alto. No hay hackeo, medida regulatoria grave ni halt o depeg, así que no se justifica pausa, pero sí reducir el tamaño de las compras nuevas.",
+  "resumen": "El mercado cripto está en miedo extremo (índice 6) tras una caída de capitalización total del -4.6% en 24 h, con BTC en mínimos de dos años (~51.000 USD) y liquidaciones de unos 2.800 M USD. Hay además una fuerte incertidumbre por la alarma de seguridad cuántica y la publicación de datos de empleo de EE. UU. (ya publicados a las 13:30 UTC) que refuerzan las expectativas de subidas de tipos. Ante esta volatilidad elevada se recomienda cautela general, sin pausa, porque no hay un hackeo, una moneda anómala ni una acción regulatoria grave contra los activos operados.",
   "motivos": [
-    "Miedo extremo (índice 6) con caída de BTC a mínimos de dos años y liquidaciones de 2.800 M$ en 24 h.",
-    "Datos de empleo de EE. UU. (NFP, salarios por hora, paro) previstos a las 13:30 UTC, evento macro importante en las próximas horas.",
-    "Incertidumbre por el riesgo cuántico y la caída de acciones de IA, sin llegar a un riesgo grave de pausa (no hay hackeo, halt ni medida regulatoria contra una moneda concreta).",
-    "Caída de capitalización total de -1.46% en 24 h, por debajo del umbral de -7% que justificaría pausa."
+    "Miedo extremo (índice 6) y caída de capitalización total del -4.6% en 24 h con BTC en mínimos de dos años.",
+    "Liquidaciones de unos 2.810 M USD en 24 h, con predominio de posiciones largas, lo que indica presión vendedora y volatilidad elevada.",
+    "Incertidumbre por el riesgo cuántico y el dato de empleo de EE. UU. (-6.000 empleos en noviembre) que refuerza la expectativa de subida de tipos la próxima semana.",
+    "No hay señales de hackeo grave, halt, depeg ni delist de las monedas operadas, por lo que no se justifica pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-04T13:20:30+00:00",
-  "valido_hasta": "2026-12-04T16:20:30+00:00",
+  "generado": "2026-12-04T15:06:08+00:00",
+  "valido_hasta": "2026-12-04T18:06:08+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 6,
-    "cambio_mercado_24h": -1.46,
-    "noticias_analizadas": 38,
+    "cambio_mercado_24h": -4.6,
+    "noticias_analizadas": 40,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -40,35 +40,35 @@
       "link": "https://news.bitcoin.com/regulation-and-legal/california-sues-kalshi-for-illegal-sports-gambling/"
     },
     {
-      "titulo": "Elon Musk: Bitcoin Is ‘Extremely Good Engineered Scarcity’",
+      "titulo": "Ancient Bitcoin Awakening Hits 4,750 BTC With Craig Wright Message Link",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/elon-musk-bitcoin-long-term-future-good-engineered-scarcity-tesla/"
+      "link": "https://news.bitcoin.com/featured/ancient-bitcoin-awakening-hits-4750-btc-with-craig-wright-message-link/"
     },
     {
-      "titulo": "Stablecoin AML Compliance: Who Is Responsible for KYC, Monitoring, and Sanctions Screening?",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/stablecoin-aml-compliance-who-is-responsible-for-kyc-monitoring-and-sanctions-screening/"
-    },
-    {
-      "titulo": "Bitcoin Price Crashes Below $51,000, With $40 Billion Still in Futures",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-quantum-leverage/"
+      "titulo": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4"
     },
     {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Elon Musk: Bitcoin Is ‘Extremely Good Engineered Scarcity’",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/elon-musk-bitcoin-long-term-future-good-engineered-scarcity-tesla/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9576,
+    "input_tokens": 9713,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 602,
+    "output_tokens": 595,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
