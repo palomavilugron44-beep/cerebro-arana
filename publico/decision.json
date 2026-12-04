@@ -1,23 +1,23 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado cripto está en caída fuerte: capitalización total -6.79% en 24 h, BTC perdiendo los 50.000 USD por primera vez en casi tres años y el índice Miedo/Codicia en mínimos históricos (4 de 100 en CoinMarketCap). Pesan además el temor por amenazas cuánticas a la criptografía, la pérdida de 6.000 empleos en EEUU y la expectativa de una subida de tipos de la Fed la próxima semana. No hay una caída que llegue a -7% ni un exploit o halt confirmado, así que no justifica pausar, pero la incertidumbre elevada aconseja operar con la mitad del tamaño.",
+  "resumen": "El mercado cripto cae con fuerza (capitalización -6.46% en 24 h, BTC bajo 50.000 USD por primera vez en casi tres años) y el índice Miedo/Codicia está en Extreme Fear (6), con lecturas mínimas en la serie de 7 días. Hay presión por las preocupaciones sobre computación cuántica e IA, salidas de ETFs de BTC y ETH y un dato de empleo negativo antes de la decisión de la Fed. No hay una anomalía de seguridad confirmada en una red o exchange ni una acción regulatoria grave, por lo que no se justifica pausar, pero la volatilidad y el riesgo macro hacen prudente reducir el tamaño de las compras nuevas.",
   "motivos": [
-    "Capitalización total -6.79% en 24 h, cerca del umbral de pausa (-7%), con BTC en mínimos de casi tres años.",
-    "Miedo extremo: Fear & Greed en 6 (Alternative.me) y mínimo histórico de 4 en CoinMarketCap.",
-    "Riesgo macro relevante: pérdida de 6.000 empleos en noviembre y expectativa de subida de tipos de la Fed la próxima semana; el evento cae fuera de las 2-3 horas de la pausa, por lo que se aplica cautela.",
-    "Salidas de ETF de bitcoin de 715 M USD y presión vendedora; preocupación por amenazas cuánticas, sin exploit ni problema de seguridad confirmado en una red o exchange.",
-    "Ninguna moneda muestra halt, depeg o delist; las caídas en 24 h son similares entre activos, por lo que no se aplica un tratamiento específico por moneda."
+    "Capitalización total -6.46% en 24 h y BTC bajo 50.000 USD, con caídas de 8-10% en BTC, XRP y SOL.",
+    "Índice Miedo/Codicia en Extreme Fear (6), con lecturas de 6 a 19 en los últimos 7 días.",
+    "Salidas de 715 millones USD en ETFs spot de BTC y 14 sesiones seguidas de salidas en ETH.",
+    "Dato de empleo de noviembre negativo (-6.000) y subida de tipos de la Fed esperada la próxima semana, aunque sin evento de alto impacto en las próximas 24 h.",
+    "Noticias sobre riesgo cuántico y de IA son relevantes pero no constituyen un hackeo, exploit ni acción regulatoria concreta contra una moneda o Binance."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-04T19:04:15+00:00",
-  "valido_hasta": "2026-12-04T22:04:15+00:00",
+  "generado": "2026-12-04T20:11:45+00:00",
+  "valido_hasta": "2026-12-04T23:11:45+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 6,
-    "cambio_mercado_24h": -6.79,
+    "cambio_mercado_24h": -6.46,
     "noticias_analizadas": 44,
     "articulos_leidos": 8,
     "fuentes": {
@@ -41,35 +41,35 @@
       "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest"
     },
     {
+      "titulo": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf"
+    },
+    {
       "titulo": "Blackrock, Fidelity Lead $716M Bitcoin ETF Exit in Worst Day Since May",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/market-updates/blackrock-fidelity-lead-716m-bitcoin-etf-exit-in-worst-day-since-may/"
     },
     {
+      "titulo": "Standard Chartered Halves Bitcoin Price Targets as BTC Crashes Below $49K",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/standard-chartered-halves-bitcoin-price-targets-btc-crashes-below-49k/"
+    },
+    {
       "titulo": "Bitcoin Price Tests $50K as Analysts Say Markets Are Misreading Quantum Threats",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/market-updates/bitcoin-price-tests-50k-analysts-warn-markets-misreading-quantum-threats/"
-    },
-    {
-      "titulo": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
-    },
-    {
-      "titulo": "Ancient Bitcoin Awakening Hits 4,750 BTC With Craig Wright Message Link",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/ancient-bitcoin-awakening-hits-4750-btc-with-craig-wright-message-link/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9537,
+    "input_tokens": 9538,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 690,
+    "output_tokens": 667,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
