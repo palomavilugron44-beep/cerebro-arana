@@ -1,28 +1,28 @@
 {
-  "modo": "pausa",
+  "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado cripto cae con fuerza: la capitalización total baja un -7.47% en 24 h, BTC marca mínimos de más de dos años (~51.000 USD) con unos 2.800 M$ liquidados, y el miedo está en nivel \"Extreme Fear\" (6). La caída se atribuye a la alerta de criptografía cuántica y a la venta en acciones de IA, con un ajuste de tipos de la Fed previsto y sin eventos USD de alto impacto en las próximas 24 h. Se decide pausa general por caída brusca del mercado en curso con noticias de liquidaciones, y pausa adicional en XRP por su caída más acusada.",
+  "resumen": "El mercado cripto cae con fuerza (capitalización -7.39% en 24 h, BTC cerca de 50.500 USD y mínimos de más de dos años) con miedo extremo (índice 6) y salidas récord de ETFs de bitcoin, además de liquidaciones de unos 2.800 M USD. Hay además incertidumbre por la noticia de riesgo cuántico y la macro (empleo de EE. UU. peor de lo previsto y posible subida de tipos), aunque no hay evento de alto impacto en las próximas 24 h ni hackeo, exploit o anomalía en ninguna moneda. Dado que la caída de capitalización supera el -7% con liquidaciones, se elige cautela (mitad de tamaño) en lugar de normal, sin pausa total porque no hay un riesgo concreto de seguridad o regulatorio.",
   "motivos": [
-    "Capitalización total -7.47% en 24 h con liquidaciones de unos 2.810 M$ en 24 h, lo que cumple el criterio de caída brusca con noticias de liquidaciones.",
-    "BTC en mínimos de más de dos años (~50.855 USD) y en su novena semana consecutiva de pérdidas, con miedo extremo (índice 6).",
-    "XRP cae -10.33% en 24 h y -14.49% en 7 d, con su precio más bajo desde nov-2024 tras el anuncio de la alerta cuántica.",
-    "Las noticias sobre amenaza cuántica y venta en acciones de IA sostienen la presión vendedora; no se ven eventos macro USD de alto impacto en 24 h que expliquen la decisión por sí solos."
+    "Capitalización total cripto -7.39% en 24 h con liquidaciones cercanas a 2.800 M USD y BTC en mínimos de más de dos años.",
+    "Índice Miedo/Codicia en 6 (Extreme Fear) y salidas récord de ETFs spot de bitcoin (715 M USD).",
+    "Incertidumbre por el riesgo cuántico y por el dato de empleo de EE. UU. que aumenta la probabilidad de subida de tipos, aunque sin evento macro de alto impacto en 24 h.",
+    "No hay hackeo, exploit, depeg, halt ni acción regulatoria grave contra ninguna de las monedas operadas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-04T16:06:20+00:00",
-  "valido_hasta": "2026-12-04T19:06:20+00:00",
+  "generado": "2026-12-04T17:08:08+00:00",
+  "valido_hasta": "2026-12-04T20:08:08+00:00",
   "origen": "claude:claude-haiku-5-5",
-  "multiplicador_riesgo": 0.0,
+  "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 6,
-    "cambio_mercado_24h": -7.47,
-    "noticias_analizadas": 41,
+    "cambio_mercado_24h": -7.39,
+    "noticias_analizadas": 39,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 39,
+      "Decrypt": 38,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -35,9 +35,9 @@
       "link": "https://news.bitcoin.com/market-updates/bitcoin-price-crash-2-81b-liquidations-top-10-event/"
     },
     {
-      "titulo": "California Sues Kalshi for Illegal Sports Gambling",
+      "titulo": "Blackrock, Fidelity Lead $716M Bitcoin ETF Exit in Worst Day Since May",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/california-sues-kalshi-for-illegal-sports-gambling/"
+      "link": "https://news.bitcoin.com/market-updates/blackrock-fidelity-lead-716m-bitcoin-etf-exit-in-worst-day-since-may/"
     },
     {
       "titulo": "Ancient Bitcoin Awakening Hits 4,750 BTC With Craig Wright Message Link",
@@ -61,14 +61,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9595,
+    "input_tokens": 9486,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 701,
+    "output_tokens": 653,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
