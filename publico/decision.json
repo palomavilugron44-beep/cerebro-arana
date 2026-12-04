@@ -1,28 +1,29 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado cripto cae con fuerza (capitalización -7.39% en 24 h, BTC cerca de 50.500 USD y mínimos de más de dos años) con miedo extremo (índice 6) y salidas récord de ETFs de bitcoin, además de liquidaciones de unos 2.800 M USD. Hay además incertidumbre por la noticia de riesgo cuántico y la macro (empleo de EE. UU. peor de lo previsto y posible subida de tipos), aunque no hay evento de alto impacto en las próximas 24 h ni hackeo, exploit o anomalía en ninguna moneda. Dado que la caída de capitalización supera el -7% con liquidaciones, se elige cautela (mitad de tamaño) en lugar de normal, sin pausa total porque no hay un riesgo concreto de seguridad o regulatorio.",
+  "resumen": "El mercado cripto está en caída fuerte: capitalización total -6.79% en 24 h, BTC perdiendo los 50.000 USD por primera vez en casi tres años y el índice Miedo/Codicia en mínimos históricos (4 de 100 en CoinMarketCap). Pesan además el temor por amenazas cuánticas a la criptografía, la pérdida de 6.000 empleos en EEUU y la expectativa de una subida de tipos de la Fed la próxima semana. No hay una caída que llegue a -7% ni un exploit o halt confirmado, así que no justifica pausar, pero la incertidumbre elevada aconseja operar con la mitad del tamaño.",
   "motivos": [
-    "Capitalización total cripto -7.39% en 24 h con liquidaciones cercanas a 2.800 M USD y BTC en mínimos de más de dos años.",
-    "Índice Miedo/Codicia en 6 (Extreme Fear) y salidas récord de ETFs spot de bitcoin (715 M USD).",
-    "Incertidumbre por el riesgo cuántico y por el dato de empleo de EE. UU. que aumenta la probabilidad de subida de tipos, aunque sin evento macro de alto impacto en 24 h.",
-    "No hay hackeo, exploit, depeg, halt ni acción regulatoria grave contra ninguna de las monedas operadas."
+    "Capitalización total -6.79% en 24 h, cerca del umbral de pausa (-7%), con BTC en mínimos de casi tres años.",
+    "Miedo extremo: Fear & Greed en 6 (Alternative.me) y mínimo histórico de 4 en CoinMarketCap.",
+    "Riesgo macro relevante: pérdida de 6.000 empleos en noviembre y expectativa de subida de tipos de la Fed la próxima semana; el evento cae fuera de las 2-3 horas de la pausa, por lo que se aplica cautela.",
+    "Salidas de ETF de bitcoin de 715 M USD y presión vendedora; preocupación por amenazas cuánticas, sin exploit ni problema de seguridad confirmado en una red o exchange.",
+    "Ninguna moneda muestra halt, depeg o delist; las caídas en 24 h son similares entre activos, por lo que no se aplica un tratamiento específico por moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-04T17:08:08+00:00",
-  "valido_hasta": "2026-12-04T20:08:08+00:00",
+  "generado": "2026-12-04T19:04:15+00:00",
+  "valido_hasta": "2026-12-04T22:04:15+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 6,
-    "cambio_mercado_24h": -7.39,
-    "noticias_analizadas": 39,
+    "cambio_mercado_24h": -6.79,
+    "noticias_analizadas": 44,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 38,
+      "Decrypt": 37,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -30,9 +31,14 @@
   },
   "titulares": [
     {
-      "titulo": "Bitcoin Price Crash Triggers $2.81B Wipeout, a Top-10 Liquidation Day",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-crash-2-81b-liquidations-top-10-event/"
+      "titulo": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest"
     },
     {
       "titulo": "Blackrock, Fidelity Lead $716M Bitcoin ETF Exit in Worst Day Since May",
@@ -40,35 +46,30 @@
       "link": "https://news.bitcoin.com/market-updates/blackrock-fidelity-lead-716m-bitcoin-etf-exit-in-worst-day-since-may/"
     },
     {
+      "titulo": "Bitcoin Price Tests $50K as Analysts Say Markets Are Misreading Quantum Threats",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-tests-50k-analysts-warn-markets-misreading-quantum-threats/"
+    },
+    {
+      "titulo": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
+    },
+    {
       "titulo": "Ancient Bitcoin Awakening Hits 4,750 BTC With Craig Wright Message Link",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/featured/ancient-bitcoin-awakening-hits-4750-btc-with-craig-wright-message-link/"
-    },
-    {
-      "titulo": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4"
-    },
-    {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Elon Musk: Bitcoin Is ‘Extremely Good Engineered Scarcity’",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/elon-musk-bitcoin-long-term-future-good-engineered-scarcity-tesla/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9486,
+    "input_tokens": 9537,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 653,
+    "output_tokens": 690,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
