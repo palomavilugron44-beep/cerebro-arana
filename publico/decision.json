@@ -1,23 +1,23 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "La capitalización total cae un 10.26% en 24 h y BTC ha bajado más de un 11% con 2.670 M$ en liquidaciones, con el índice de miedo en 6 (miedo extremo). Hay además un exploit de 9.9 M$ en Apechain con la red detenida, y el dato de empleo (NFP) sale a las 13:30 UTC, dentro de las próximas 24 h. Dado que la caída de mercado en curso supera el umbral de -7% con liquidaciones, se pausan las compras nuevas de forma global.",
+  "resumen": "La capitalización total cripto cae un -10.9% en 24 h con 2.690 M$ en liquidaciones, BTC en mínimos multianuales (~51.5k USD) y el índice de miedo en 6 (miedo extremo). Hay además un dato macro de alto impacto (NFP y salarios, 13:30 UTC) dentro de las próximas horas, lo que suma riesgo. Se decide pausa general de compras nuevas durante la caída, y pausa explícita para BTC, ETH, BNB y XRP por su caída más fuerte.",
   "motivos": [
-    "Caída de la capitalización total de -10.26% en 24 h con liquidaciones por 2.67 mil millones de USD, superando el umbral de -7% con noticias de liquidaciones.",
-    "Índice Miedo/Codicia en 6 (Extreme Fear), con caída de 7 días en BTC de -14.36%.",
-    "Exploit de 9.9 M$ en la red Apechain con la cadena detenida (riesgo de seguridad en red, aunque APE no es una de las monedas operadas).",
-    "Dato macro de alto impacto (Non-Farm Payrolls y tasa de paro) programado para las 13:30 UTC, dentro de las próximas 24 h."
+    "Caída de capitalización total de -10.88% en 24 h con liquidaciones de unos 2.690 M$ en el mercado de derivados.",
+    "BTC cae -12.09% en 24 h y ronda mínimos multianuales (~51.5k USD) con miedo extremo (índice 6).",
+    "Publicación de Nonfarm Payrolls y salarios medios (USD, alto impacto) a las 13:30 UTC, dentro de las próximas horas, con riesgo de volatilidad adicional.",
+    "Ataques y riesgos de seguridad (exploit de Apechain, debate sobre amenaza cuántica a criptografía) añaden incertidumbre, aunque sin afectar directamente a las monedas operadas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-04T03:41:00+00:00",
-  "valido_hasta": "2026-12-04T06:41:00+00:00",
+  "generado": "2026-12-04T05:11:36+00:00",
+  "valido_hasta": "2026-12-04T08:11:36+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 6,
-    "cambio_mercado_24h": -10.26,
-    "noticias_analizadas": 35,
+    "cambio_mercado_24h": -10.88,
+    "noticias_analizadas": 33,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -40,6 +40,11 @@
       "link": "https://news.bitcoin.com/market-updates/bitcoin-nears-1-trillion-market-cap-as-quantum-panic-grips-investors/"
     },
     {
+      "titulo": "XRP Price Craters to $0.84 as Traders Brace for Even Deeper December Sell-Off",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/xrp-price-craters-0-84-traders-brace-even-deeper-december-sell-off/"
+    },
+    {
       "titulo": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
@@ -50,25 +55,20 @@
       "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"
     },
     {
-      "titulo": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears"
-    },
-    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8854,
+    "input_tokens": 9067,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 548,
+    "output_tokens": 848,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
