@@ -1,23 +1,23 @@
 {
-  "modo": "cautela",
+  "modo": "pausa",
   "monedas": {},
-  "resumen": "El mercado cripto está en miedo extremo (índice 6) tras una caída de capitalización total del -4.6% en 24 h, con BTC en mínimos de dos años (~51.000 USD) y liquidaciones de unos 2.800 M USD. Hay además una fuerte incertidumbre por la alarma de seguridad cuántica y la publicación de datos de empleo de EE. UU. (ya publicados a las 13:30 UTC) que refuerzan las expectativas de subidas de tipos. Ante esta volatilidad elevada se recomienda cautela general, sin pausa, porque no hay un hackeo, una moneda anómala ni una acción regulatoria grave contra los activos operados.",
+  "resumen": "El mercado cripto cae con fuerza: la capitalización total baja un -7.47% en 24 h, BTC marca mínimos de más de dos años (~51.000 USD) con unos 2.800 M$ liquidados, y el miedo está en nivel \"Extreme Fear\" (6). La caída se atribuye a la alerta de criptografía cuántica y a la venta en acciones de IA, con un ajuste de tipos de la Fed previsto y sin eventos USD de alto impacto en las próximas 24 h. Se decide pausa general por caída brusca del mercado en curso con noticias de liquidaciones, y pausa adicional en XRP por su caída más acusada.",
   "motivos": [
-    "Miedo extremo (índice 6) y caída de capitalización total del -4.6% en 24 h con BTC en mínimos de dos años.",
-    "Liquidaciones de unos 2.810 M USD en 24 h, con predominio de posiciones largas, lo que indica presión vendedora y volatilidad elevada.",
-    "Incertidumbre por el riesgo cuántico y el dato de empleo de EE. UU. (-6.000 empleos en noviembre) que refuerza la expectativa de subida de tipos la próxima semana.",
-    "No hay señales de hackeo grave, halt, depeg ni delist de las monedas operadas, por lo que no se justifica pausa."
+    "Capitalización total -7.47% en 24 h con liquidaciones de unos 2.810 M$ en 24 h, lo que cumple el criterio de caída brusca con noticias de liquidaciones.",
+    "BTC en mínimos de más de dos años (~50.855 USD) y en su novena semana consecutiva de pérdidas, con miedo extremo (índice 6).",
+    "XRP cae -10.33% en 24 h y -14.49% en 7 d, con su precio más bajo desde nov-2024 tras el anuncio de la alerta cuántica.",
+    "Las noticias sobre amenaza cuántica y venta en acciones de IA sostienen la presión vendedora; no se ven eventos macro USD de alto impacto en 24 h que expliquen la decisión por sí solos."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-04T15:06:08+00:00",
-  "valido_hasta": "2026-12-04T18:06:08+00:00",
+  "generado": "2026-12-04T16:06:20+00:00",
+  "valido_hasta": "2026-12-04T19:06:20+00:00",
   "origen": "claude:claude-haiku-5-5",
-  "multiplicador_riesgo": 0.5,
+  "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 6,
-    "cambio_mercado_24h": -4.6,
-    "noticias_analizadas": 40,
+    "cambio_mercado_24h": -7.47,
+    "noticias_analizadas": 41,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -26,7 +26,7 @@
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
-    "eventos_usd_24h": 3
+    "eventos_usd_24h": 0
   },
   "titulares": [
     {
@@ -61,14 +61,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9713,
+    "input_tokens": 9595,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 595,
+    "output_tokens": 701,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
