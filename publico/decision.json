@@ -1,29 +1,29 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado cripto cae con fuerza (capitalización total -9.9% en 24 h) con miedo extremo (índice 6) y liquidaciones masivas de largos, sobre todo en BTC. Además hay incertidumbre por la narrativa de riesgo cuántico y datos de empleo de EE. UU. (NFP, paro) a las 13:30 UTC, un evento macro importante dentro de 24 h. No llega al nivel de pausa (no hay hackeo, exploit ni dato de muy alto impacto en las próximas 2-3 h), así que se opera con cautela.",
+  "resumen": "El mercado está en miedo extremo (índice 6) tras una caída de la capitalización total del -4,23% en 24 h, con BTC tocando ~50.000 USD y liquidaciones por unos 2.800 M$. No hay pausa por ahora: no se detecta hackeo, depeg, halt ni acción regulatoria fuerte contra las monedas operadas, y las noticias de seguridad cuántica son inciertas pero no inmediatas. Se recomienda cautela global por el miedo extremo y la volatilidad, y cautela puntual en BTC y XRP por su debilidad; el dato de empleo (NFP) a las 13:30 UTC es de impacto alto pero no inmediato para la decisión dentro de horas, así que se mantiene la cautela.",
   "motivos": [
-    "Capitalización total -9.9% en 24 h con liquidaciones de unos 2.81 B USD; caída brusca del mercado en curso, aunque sin llegar a una pausa.",
-    "Índice Miedo/Codicia en 6 (Extreme Fear) y en niveles bajos durante toda la última semana.",
-    "Publicación del informe de empleo de EE. UU. (NFP y paro) a las 13:30 UTC, evento macro relevante en las próximas 24 h.",
-    "BTC cae -8.4% en 24 h y -17% en 7 días, y el resto de altcoins también muestran caídas significativas en la semana (XRP -8%, BNB -6.4% en 24 h).",
-    "Noticias sobre riesgo cuántico y presión vendedora de Metaplanet: negativas, pero no constituyen un riesgo grave ni un problema de seguridad concreto en una red."
+    "Miedo extremo (índice 6) con caída de capitalización total del -4,23% en 24 h.",
+    "BTC en mínimos de ~50.000 USD (desde agosto 2024) tras liquidaciones de unos 2.800 M$ y con más de 40.000 M$ en futuros abiertos.",
+    "XRP cae -7,15% en 24 h hasta ~0,84 USD, su precio más bajo desde nov 2024.",
+    "Publicación de Non-Farm Payrolls a las 13:30 UTC (evento macro importante dentro de 24 h), lo que justifica cautela global.",
+    "Ninguna señal de hackeo, depeg, halt, delist ni acción regulatoria grave contra las monedas operadas, por lo que no procede pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-04T09:08:08+00:00",
-  "valido_hasta": "2026-12-04T12:08:08+00:00",
+  "generado": "2026-12-04T10:58:53+00:00",
+  "valido_hasta": "2026-12-04T13:58:53+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 6,
-    "cambio_mercado_24h": -9.9,
+    "cambio_mercado_24h": -4.23,
     "noticias_analizadas": 29,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 37,
+      "Decrypt": 38,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -41,9 +41,9 @@
       "link": "https://news.bitcoin.com/regulation-and-legal/california-sues-kalshi-for-illegal-sports-gambling/"
     },
     {
-      "titulo": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Elon Musk: Bitcoin Is ‘Extremely Good Engineered Scarcity’",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/elon-musk-bitcoin-long-term-future-good-engineered-scarcity-tesla/"
     },
     {
       "titulo": "Stablecoin AML Compliance: Who Is Responsible for KYC, Monitoring, and Sanctions Screening?",
@@ -62,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8497,
+    "input_tokens": 8457,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 716,
+    "output_tokens": 830,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
