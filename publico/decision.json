@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado cripto cae con fuerza (capitalización -6.46% en 24 h, BTC bajo 50.000 USD por primera vez en casi tres años) y el índice Miedo/Codicia está en Extreme Fear (6), con lecturas mínimas en la serie de 7 días. Hay presión por las preocupaciones sobre computación cuántica e IA, salidas de ETFs de BTC y ETH y un dato de empleo negativo antes de la decisión de la Fed. No hay una anomalía de seguridad confirmada en una red o exchange ni una acción regulatoria grave, por lo que no se justifica pausar, pero la volatilidad y el riesgo macro hacen prudente reducir el tamaño de las compras nuevas.",
+  "resumen": "El mercado cripto cae con fuerza (capitalización -9.43% en 24 h, BTC bajo 50.000 USD por primera vez en casi tres años) y el miedo/codicia está en Extreme Fear (6), con lecturas mínimas históricas en algunos índices. Hay además riesgo macro cercano: la Fed decide la próxima semana con expectativas de subida de tipos, aunque los datos de empleo no han sido suficientes para cambiar esa expectativa. No hay señales de hackeo, halt o depeg de las monedas operadas, así que no justifica pausa, pero sí una postura prudente de cautela para compras nuevas.",
   "motivos": [
-    "Capitalización total -6.46% en 24 h y BTC bajo 50.000 USD, con caídas de 8-10% en BTC, XRP y SOL.",
-    "Índice Miedo/Codicia en Extreme Fear (6), con lecturas de 6 a 19 en los últimos 7 días.",
-    "Salidas de 715 millones USD en ETFs spot de BTC y 14 sesiones seguidas de salidas en ETH.",
-    "Dato de empleo de noviembre negativo (-6.000) y subida de tipos de la Fed esperada la próxima semana, aunque sin evento de alto impacto en las próximas 24 h.",
-    "Noticias sobre riesgo cuántico y de IA son relevantes pero no constituyen un hackeo, exploit ni acción regulatoria concreta contra una moneda o Binance."
+    "Caída brusca de la capitalización total (-9.43% en 24 h) con BTC por debajo de 50.000 USD, mínimo de más de dos años.",
+    "Índice Miedo/Codicia en Extreme Fear (6) y lecturas mínimas en el historial de algunos índices.",
+    "Decisión de la Fed la próxima semana con expectativa de subida de tipos de 25 pb, evento macro relevante dentro de 24 h.",
+    "Salidas netas de ETFs de bitcoin (-715 M USD) y de ETH (14 sesiones consecutivas), presión vendedora.",
+    "Ninguna moneda operada muestra halt, depeg, delist o incidente de seguridad propio; no se justifica pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-04T20:11:45+00:00",
-  "valido_hasta": "2026-12-04T23:11:45+00:00",
+  "generado": "2026-12-04T21:53:05+00:00",
+  "valido_hasta": "2026-12-05T00:53:05+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 6,
-    "cambio_mercado_24h": -6.46,
-    "noticias_analizadas": 44,
+    "cambio_mercado_24h": -9.43,
+    "noticias_analizadas": 46,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -51,25 +51,25 @@
       "link": "https://news.bitcoin.com/market-updates/blackrock-fidelity-lead-716m-bitcoin-etf-exit-in-worst-day-since-may/"
     },
     {
+      "titulo": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan"
+    },
+    {
       "titulo": "Standard Chartered Halves Bitcoin Price Targets as BTC Crashes Below $49K",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/market-updates/standard-chartered-halves-bitcoin-price-targets-btc-crashes-below-49k/"
-    },
-    {
-      "titulo": "Bitcoin Price Tests $50K as Analysts Say Markets Are Misreading Quantum Threats",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-tests-50k-analysts-warn-markets-misreading-quantum-threats/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9538,
+    "input_tokens": 9525,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 667,
+    "output_tokens": 600,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
