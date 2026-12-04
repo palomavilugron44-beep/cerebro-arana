@@ -1,23 +1,24 @@
 {
-  "modo": "pausa",
+  "modo": "cautela",
   "monedas": {},
-  "resumen": "La capitalización total cripto cae un -10.9% en 24 h con 2.690 M$ en liquidaciones, BTC en mínimos multianuales (~51.5k USD) y el índice de miedo en 6 (miedo extremo). Hay además un dato macro de alto impacto (NFP y salarios, 13:30 UTC) dentro de las próximas horas, lo que suma riesgo. Se decide pausa general de compras nuevas durante la caída, y pausa explícita para BTC, ETH, BNB y XRP por su caída más fuerte.",
+  "resumen": "El mercado cripto cayó -9.18% en 24 h con miedo extremo (índice 6) y liquidaciones cercanas a 2.7 mil millones de dólares, principalmente por temores sobre la computación cuántica y expectativas de tipos de interés. Hay además datos de empleo de EE. UU. (NFP y salarios) a las 13:30 UTC, dentro de las próximas 24 h, lo que añade incertidumbre macro. No hay hackeos, depegs, halts ni acciones regulatorias graves contra las monedas operadas, así que no justifica pausa; se recomienda cautela (mitad de tamaño) para nuevas compras.",
   "motivos": [
-    "Caída de capitalización total de -10.88% en 24 h con liquidaciones de unos 2.690 M$ en el mercado de derivados.",
-    "BTC cae -12.09% en 24 h y ronda mínimos multianuales (~51.5k USD) con miedo extremo (índice 6).",
-    "Publicación de Nonfarm Payrolls y salarios medios (USD, alto impacto) a las 13:30 UTC, dentro de las próximas horas, con riesgo de volatilidad adicional.",
-    "Ataques y riesgos de seguridad (exploit de Apechain, debate sobre amenaza cuántica a criptografía) añaden incertidumbre, aunque sin afectar directamente a las monedas operadas."
+    "Miedo extremo (índice 6) y capitalización total -9.18% en 24 h con ~2.7 mil millones en liquidaciones.",
+    "Dato macro de alto impacto (NFP, salarios, desempleo) a las 13:30 UTC, dentro de las próximas 24 h pero no en las próximas 2-3 horas.",
+    "Riesgo de temor cuántico que afecta al sentimiento general, sin exploit ni problema de seguridad confirmado en una red o exchange.",
+    "BTC cae -9.4% en 24 h; se aplica cautela específica por la alta volatilidad.",
+    "Sin noticias de halt, depeg, delist ni acción regulatoria grave contra las monedas operadas (la demanda contra Kalshi no afecta a cripto operada)."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-04T05:11:36+00:00",
-  "valido_hasta": "2026-12-04T08:11:36+00:00",
+  "generado": "2026-12-04T07:17:49+00:00",
+  "valido_hasta": "2026-12-04T10:17:49+00:00",
   "origen": "claude:claude-haiku-5-5",
-  "multiplicador_riesgo": 0.0,
+  "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 6,
-    "cambio_mercado_24h": -10.88,
-    "noticias_analizadas": 33,
+    "cambio_mercado_24h": -9.18,
+    "noticias_analizadas": 30,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -30,11 +31,6 @@
   },
   "titulares": [
     {
-      "titulo": "Apecoin Crashes to New Low Price After $9.9M Exploit, Apechain Halted",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/crypto-news/apecoin-crashes-new-low-price-9-9m-exploit-aprechain-halted/"
-    },
-    {
       "titulo": "Bitcoin Nears $1 Trillion Market Cap as Quantum Panic Grips Investors",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/market-updates/bitcoin-nears-1-trillion-market-cap-as-quantum-panic-grips-investors/"
@@ -43,6 +39,11 @@
       "titulo": "XRP Price Craters to $0.84 as Traders Brace for Even Deeper December Sell-Off",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/market-updates/xrp-price-craters-0-84-traders-brace-even-deeper-december-sell-off/"
+    },
+    {
+      "titulo": "California Sues Kalshi for Illegal Sports Gambling",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/regulation-and-legal/california-sues-kalshi-for-illegal-sports-gambling/"
     },
     {
       "titulo": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
@@ -55,20 +56,20 @@
       "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"
     },
     {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Stablecoin AML Compliance: Who Is Responsible for KYC, Monitoring, and Sanctions Screening?",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/regulation-and-legal/stablecoin-aml-compliance-who-is-responsible-for-kyc-monitoring-and-sanctions-screening/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9067,
+    "input_tokens": 8673,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 848,
+    "output_tokens": 711,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
