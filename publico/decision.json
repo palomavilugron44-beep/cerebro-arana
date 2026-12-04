@@ -1,29 +1,28 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 6) tras una caída de BTC a mínimos de dos años (~50.000-51.000 USD) con liquidaciones de unos 2.800 M$ en 24 h, y la capitalización total cae un 3.05%. Hay además un dato macro de empleo de EE. UU. a las 13:30 UTC (NFP y salarios), que cae dentro de las próximas 24 h. No hay señales de hackeo, halt, depeg ni acción regulatoria grave contra una moneda concreta, así que se recomienda cautela general y no pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 6) tras una fuerte liquidación de apalancamiento: BTC tocó 50.855 USD, su nivel más bajo en dos años, con más de 2.800 M$ liquidados y capitalización total -1.46% en 24 h. El temor por la amenaza cuántica y la caída de las tecnológicas-IA añaden incertidumbre, y a las 13:30 UTC salen datos de empleo de EE. UU. (nóminas, salarios y paro) de impacto alto. No hay hackeo, medida regulatoria grave ni halt o depeg, así que no se justifica pausa, pero sí reducir el tamaño de las compras nuevas.",
   "motivos": [
-    "Índice Miedo/Codicia en 6 (Extreme Fear) y caída de capitalización total de -3.05% en 24 h.",
-    "BTC en mínimos de dos años (~50.855 USD) con liquidaciones de unos 2.810 M$, en su mayoría largos.",
-    "Dato macro de alto impacto (Non-Farm Payrolls, salarios por hora y paro de EE. UU.) a las 13:30 UTC, dentro de las próximas 24 h.",
-    "Ruido de noticias sobre computación cuántica y venta en acciones de IA, sin evidencia de riesgo grave e inmediato en una moneda concreta.",
-    "El dato de NFP está a unas 1,5 horas; no alcanza el umbral de pausa al no tratarse de un riesgo de 2-3 horas con impacto de tasas confirmado, pero justifica prudencia."
+    "Miedo extremo (índice 6) con caída de BTC a mínimos de dos años y liquidaciones de 2.800 M$ en 24 h.",
+    "Datos de empleo de EE. UU. (NFP, salarios por hora, paro) previstos a las 13:30 UTC, evento macro importante en las próximas horas.",
+    "Incertidumbre por el riesgo cuántico y la caída de acciones de IA, sin llegar a un riesgo grave de pausa (no hay hackeo, halt ni medida regulatoria contra una moneda concreta).",
+    "Caída de capitalización total de -1.46% en 24 h, por debajo del umbral de -7% que justificaría pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-04T12:02:39+00:00",
-  "valido_hasta": "2026-12-04T15:02:39+00:00",
+  "generado": "2026-12-04T13:20:30+00:00",
+  "valido_hasta": "2026-12-04T16:20:30+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 6,
-    "cambio_mercado_24h": -3.05,
-    "noticias_analizadas": 34,
+    "cambio_mercado_24h": -1.46,
+    "noticias_analizadas": 38,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 38,
+      "Decrypt": 39,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -62,14 +61,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9109,
+    "input_tokens": 9576,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 628,
+    "output_tokens": 602,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
