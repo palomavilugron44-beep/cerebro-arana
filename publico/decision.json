@@ -1,23 +1,24 @@
 {
-  "modo": "cautela",
+  "modo": "pausa",
   "monedas": {},
-  "resumen": "El mercado cripto cae con fuerza (capitalización -14.8% en 24 h) y el índice Miedo/Codicia marca Extreme Fear (6), con BTC en mínimos de más de dos años (cerca de 47.5k-50k) y salidas récord de ETFs. Hay presión por temores de seguridad cuántica y un dato macro negativo, pero no hay hackeo, halt, depeg ni evento macro de alto impacto en las próximas 24 h. Por ello se recomienda cautela general, no pausa, y ninguna moneda requiere un tratamiento más restrictivo.",
+  "resumen": "La capitalización total cae un 14.74% en 24 h, con todas las monedas de la lista en caídas de entre -12% y -18% y BTC perforando los 50.000 USD, en mínimos de más de dos años. El miedo extremo (índice 6) y las salidas récord de ETF, junto con el temor cuántico y el aviso de un margin call de 25 M$ sobre un préstamo respaldado en BTC, configuran una caída brusca del mercado en curso con noticias de liquidaciones. Por ello se decide pausa general de nuevas compras hasta que el mercado se estabilice.",
   "motivos": [
-    "Miedo extremo (índice 6) y caída de la capitalización total de -14.8% en 24 h: volatilidad elevada.",
-    "BTC rompe soportes por debajo de 50.000 USD y registra salidas de ETFs de 715 M USD; riesgo de liquidaciones (caso Trump Media) pero sin evento sistémico confirmado.",
-    "Temores de seguridad cuántica y noticias negativas relevantes, pero no graves: no hay exploit, hackeo de exchange ni acción regulatoria fuerte contra una moneda.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h; el dato de empleo ya se publicó y la decisión de la Fed está fuera de la ventana de pausa."
+    "Capitalización total -14.74% en 24 h, muy por debajo del umbral de -7% con noticias de liquidaciones.",
+    "Las 10 monedas caen entre -12% y -18% en 24 h; BTC bajo 50.000 USD, mínimo desde 2024.",
+    "Miedo extremo (6) con mínimos históricos recientes del índice y salidas de ETF de BTC de 715 M$ (mayor desde mayo).",
+    "Margin call de ~25 M$ sobre préstamo de 200 M$ respaldado en BTC (Trump Media), posible venta forzada de colateral.",
+    "Incertidumbre por riesgo cuántico y ausencia de un evento macro de alto impacto en las próximas 24 h que aclare la situación."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-04T22:54:44+00:00",
-  "valido_hasta": "2026-12-05T01:54:44+00:00",
+  "generado": "2026-12-04T23:54:45+00:00",
+  "valido_hasta": "2026-12-05T02:54:45+00:00",
   "origen": "claude:claude-haiku-5-5",
-  "multiplicador_riesgo": 0.5,
+  "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 6,
-    "cambio_mercado_24h": -14.8,
-    "noticias_analizadas": 46,
+    "cambio_mercado_24h": -14.74,
+    "noticias_analizadas": 43,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -61,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9446,
+    "input_tokens": 9495,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 590,
+    "output_tokens": 589,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
