@@ -1,24 +1,24 @@
 {
-  "modo": "cautela",
+  "modo": "pausa",
   "monedas": {},
-  "resumen": "El mercado sufre una caída fuerte en curso: la capitalización total cae -11.87% en 24 h, con $4.34 mil millones en liquidaciones y el índice Miedo/Codicia en 9 (miedo extremo). No hay eventos macro de alto impacto en las próximas 24 h ni se ha detectado un hackeo, halt o acción regulatoria grave contra una moneda concreta del universo operado. Dado que la caída es brusca y el sentimiento muy negativo, conviene reducir el tamaño de nuevas compras a la mitad en lugar de pausarlas, ya que la estrategia cuenta con su propio stop.",
+  "resumen": "El mercado cripto se encuentra en una caída brusca en curso: la capitalización total cae un 13,29% en 24 h, BTC ronda los 43.400 USD tras tocar mínimos cercanos a 40.782, y hay liquidaciones por 4.340 millones en 24 h. El índice de Miedo/Codicia está en 9 (miedo extremo) y todas las monedas del bot bajan entre un 6,7% y un 20% en 24 h. Esto supera el umbral de caída brusca con noticias de liquidaciones, por lo que se pausan las compras nuevas en general.",
   "motivos": [
-    "Caída de capitalización total de -11.87% en 24 h con liquidaciones de $4.34 mil millones, lo que supera el umbral de volatilidad fuerte pero no llega al de pausa por sí solo.",
-    "Índice Miedo/Codicia en 9 (Extreme Fear) con mínimos históricos recientes, señal de incertidumbre elevada.",
-    "Todas las monedas del universo caen entre -4% y -18% en 24 h y entre -17% y -27% en 7 días; no hay una moneda en situación anómala.",
-    "Noticias negativas relevantes (ventas de ballenas, desbloqueo de exchanges, bloqueo de retiros de exchanges cripto en Irán, investigación de FinCEN sobre MEXC) pero sin hackeo confirmado ni acción grave contra una moneda del universo; el hackeo de Sa",
-    "Sin eventos macro de alto impacto en las próximas 24 h."
+    "Capitalización total -13,29% en 24 h con liquidaciones de 4.340 millones de dólares, lo que cumple el criterio de caída brusca en curso (-7% o peor con noticias de liquidaciones).",
+    "Todas las monedas de la lista caen entre -6,7% y -20% en 24 h, así que la caída no se limita a una sola moneda.",
+    "Índice Miedo/Codicia en 9 (miedo extremo), con un mínimo histórico de 2 reportado en las noticias.",
+    "BTC ha caído por debajo de su mínimo CVDD y ha perdido aproximadamente dos tercios desde su máximo de octubre de 2025.",
+    "No hay eventos macro de alto impacto en 24 h, así que el motivo de la pausa es la caída del mercado y no un dato macro."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T17:47:33+00:00",
-  "valido_hasta": "2026-12-05T20:47:33+00:00",
+  "generado": "2026-12-05T18:50:46+00:00",
+  "valido_hasta": "2026-12-05T21:50:46+00:00",
   "origen": "claude:claude-haiku-5-5",
-  "multiplicador_riesgo": 0.5,
+  "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -11.87,
-    "noticias_analizadas": 21,
+    "cambio_mercado_24h": -13.29,
+    "noticias_analizadas": 22,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -62,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7241,
+    "input_tokens": 7361,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 686,
+    "output_tokens": 609,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
