@@ -1,23 +1,23 @@
 {
-  "modo": "cautela",
+  "modo": "pausa",
   "monedas": {},
-  "resumen": "El mercado sufre una fuerte caída (capitalización total -12.07% en 24 h, BTC cerca de 40-44K USD) con $4.34 mil millones en liquidaciones y miedo extremo (índice 9). No hay evento macro de alto impacto en las próximas 24 h ni anomalía de moneda concreta, así que no justifica pausa, pero la volatilidad y el pánico aconsejan reducir el tamaño de las compras nuevas.",
+  "resumen": "La capitalización total cripto cayó un 10.97% en 24 h con liquidaciones de 4.340 millones de dólares y el índice Miedo/Codicia en 9 (miedo extremo). BTC rozó los 40.000 dólares tras perder cerca de dos tercios de su máximo, y no hay eventos macro de alto impacto en las próximas 24 h. Según los criterios, una caída de mercado de -7% o peor en 24 h con noticias de liquidaciones justifica la pausa general de nuevas compras.",
   "motivos": [
-    "Caída brusca de la capitalización total (-12.07% en 24 h), por encima del umbral de -7% que se asocia a pausa, con noticias de liquidaciones masivas.",
-    "Miedo extremo (índice 9) y volatilidad fuerte: el riesgo de nuevas compras en este entorno es elevado.",
-    "Noticias sobre vulnerabilidades criptográficas encontradas por IA y una posible amenaza cuántica generan incertidumbre, aunque las fuentes indican que no es una amenaza inmediata.",
-    "Sin evento macro de alto impacto en 24 h y sin anomalía, halt, depeg ni hackeo confirmado de una red o exchange, por lo que no se activa pausa."
+    "Capitalización total -10.97% en 24 h, por encima del umbral de -7% con noticias de liquidaciones (4.340 M$ en 24 h).",
+    "Índice Miedo/Codicia en 9 (Extreme Fear), con valores de 6 a 19 durante la última semana.",
+    "BTC cerca de 40.000 USD y todas las monedas de la lista con caídas de entre -3% y -14.6% en 24 h y de -16% a -27% en 7 días.",
+    "Noticias sobre posibles riesgos de criptografía por IA y cuentas antiguas de BTC que se mueven, sin hechos confirmados de hackeo de una red o exchange."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T20:50:15+00:00",
-  "valido_hasta": "2026-12-05T23:50:15+00:00",
+  "generado": "2026-12-05T21:47:37+00:00",
+  "valido_hasta": "2026-12-06T00:47:37+00:00",
   "origen": "claude:claude-haiku-5-5",
-  "multiplicador_riesgo": 0.5,
+  "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -12.07,
-    "noticias_analizadas": 21,
+    "cambio_mercado_24h": -10.97,
+    "noticias_analizadas": 20,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -33,11 +33,6 @@
       "titulo": "Bitcoin Price Nears $40K as Crypto Liquidations Swell to $4.34 Billion",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/"
-    },
-    {
-      "titulo": "XRP Price Crashes to $0.64, the Worst of the Top Coins in 2026",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/xrp-price-crashes-0-64-worst-top-coin-2026-ripple-rlusd/"
     },
     {
       "titulo": "Bitcoin’s False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims",
@@ -58,17 +53,22 @@
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Peter Schiff Eyes $19K Bitcoin as Polymarket Favors a $40K Dip",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/price-predictions/peter-schiff-19k-bitcoin-polymarket-40k-dip-odds/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7213,
+    "input_tokens": 7102,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 535,
+    "output_tokens": 537,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
