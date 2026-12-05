@@ -1,24 +1,24 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "El mercado cripto sufre una caída brusca en curso: capitalización total -16.16% en 24 h, BTC cerca de 40.000 USD y 4.340 millones en liquidaciones, con miedo extremo (índice 9, mínimo histórico de 2 según las noticias). Todas las monedas vigiladas caen entre -11% y -23% en 24 h, lo que supera ampliamente el umbral de -7% con liquidaciones que define una pausa. Se recomienda no abrir compras nuevas hasta que la volatilidad se estabilice; las posiciones existentes siguen protegidas por su stop de 3 ATR.",
+  "resumen": "El mercado cripto se desploma: capitalización total -15.33% en 24 h, ~$4.34 mil millones en liquidaciones y BTC cerca de 40.000 USD, con el índice Miedo/Codicia en 9 (Extreme Fear). Es una caída brusca en curso que supera el umbral de -7% con noticias de liquidaciones, por lo que se pausan las compras nuevas para todas las monedas. No se detecta hackeo ni anomalía de una moneda concreta; las noticias de seguridad (Satoshi, implantes en wallets) son mayormente informativas y no justifican una alerta sobre posiciones.",
   "motivos": [
-    "Caída de la capitalización total de -16.16% en 24 h, muy por debajo del umbral de -7% con noticias de liquidaciones (4.340 M USD en 24 h).",
-    "BTC cerca de 40.000 USD, con el índice Miedo/Codicia en 9 (Extreme Fear) y un mínimo histórico de 2 reportado en las noticias.",
-    "Todas las monedas vigiladas caen entre -11% y -23% en 24 h, por lo que la caída es generalizada y no se limita a una moneda concreta.",
-    "No hay ningún evento macro de alto impacto programado; el riesgo principal es la caída del mercado en curso.",
-    "Noticias negativas adicionales (ballenas vendiendo, margin call de Trump Media, sanciones a MEXC) no motivan la pausa por sí solas, pero refuerzan el clima de riesgo."
+    "Capitalización total -15.33% en 24 h, muy por debajo del umbral de -7% con liquidaciones masivas (~$4.34 mil millones).",
+    "BTC cerca de 40.000 USD, con caídas de 7 días de -20% a -29% en todas las monedas analizadas.",
+    "Índice Miedo/Codicia en 9 (Extreme Fear), mínimo histórico reportado de 2 en un día reciente.",
+    "Sin evento macro de alto impacto en 24 h; el riesgo es la caída de mercado en curso, no un dato programado.",
+    "Las noticias de seguridad (movimiento de BTC antiguo, implantes en wallets) no indican hackeo de la red ni problema de exchange confirmado, por lo que no justifican alerta de posiciones."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T15:46:31+00:00",
-  "valido_hasta": "2026-12-05T18:46:31+00:00",
+  "generado": "2026-12-05T16:49:59+00:00",
+  "valido_hasta": "2026-12-05T19:49:59+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -16.16,
-    "noticias_analizadas": 16,
+    "cambio_mercado_24h": -15.33,
+    "noticias_analizadas": 20,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -41,35 +41,35 @@
       "link": "https://news.bitcoin.com/market-updates/xrp-price-crashes-0-64-worst-top-coin-2026-ripple-rlusd/"
     },
     {
+      "titulo": "Bitcoin’s False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/bitcoins-false-satoshi-movement-scare-unravels-as-arkham-debunks-hack-claims/"
+    },
+    {
       "titulo": "Bitcoin Whale Who Bought Near $15K Dumps 502 BTC at the Crash Low",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/crypto-news/bitcoin-whale-bought-15k-dumps-502-btc-binance-crash/"
     },
     {
+      "titulo": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
+    },
+    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Peter Schiff Eyes $19K Bitcoin as Polymarket Favors a $40K Dip",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/price-predictions/peter-schiff-19k-bitcoin-polymarket-40k-dip-odds/"
-    },
-    {
-      "titulo": "Ancient Bitcoin Whale Moves 9,000 BTC Worth $385M as Awakening Expands",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/crypto-news/ancient-bitcoin-whale-moves-9000-btc-worth-385m-as-awakening-expands/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6545,
+    "input_tokens": 7128,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 645,
+    "output_tokens": 616,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
