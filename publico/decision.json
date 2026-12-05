@@ -1,23 +1,31 @@
 {
-  "modo": "pausa",
-  "monedas": {},
-  "resumen": "La capitalización total cripto cayó un 10.97% en 24 h con liquidaciones de 4.340 millones de dólares y el índice Miedo/Codicia en 9 (miedo extremo). BTC rozó los 40.000 dólares tras perder cerca de dos tercios de su máximo, y no hay eventos macro de alto impacto en las próximas 24 h. Según los criterios, una caída de mercado de -7% o peor en 24 h con noticias de liquidaciones justifica la pausa general de nuevas compras.",
+  "modo": "cautela",
+  "monedas": {
+    "DOGEUSDT": {
+      "modo": "pausa",
+      "motivo": "Caída de -13.27% en 24 h, la mayor del grupo, en medio de liquidaciones masivas; no hay datos de anomalía específica, pero se prefiere no abrir compras nuevas en la moneda más volátil.",
+      "multiplicador_riesgo": 0.0
+    }
+  },
+  "resumen": "La capitalización total cae -10.2% en 24 h con liquidaciones de 4.340 M$ y miedo extremo (índice 9), y BTC ronda los 40-44 mil dólares. No hay eventos macro de alto impacto en las próximas 24 h ni un hackeo o problema de seguridad confirmado en una red o exchange que justifique una pausa global. Se recomienda cautela general (mitad de tamaño) y pausa solo en DOGE por su caída más pronunciada.",
   "motivos": [
-    "Capitalización total -10.97% en 24 h, por encima del umbral de -7% con noticias de liquidaciones (4.340 M$ en 24 h).",
-    "Índice Miedo/Codicia en 9 (Extreme Fear), con valores de 6 a 19 durante la última semana.",
-    "BTC cerca de 40.000 USD y todas las monedas de la lista con caídas de entre -3% y -14.6% en 24 h y de -16% a -27% en 7 días.",
-    "Noticias sobre posibles riesgos de criptografía por IA y cuentas antiguas de BTC que se mueven, sin hechos confirmados de hackeo de una red o exchange."
+    "Capitalización total -10.2% en 24 h con liquidaciones de 4.340 M$ y casi 600.000 traders afectados: caída brusca en curso.",
+    "Índice Miedo/Codicia en 9 (Extreme Fear) y tendencia de 7 días en niveles de miedo extremo.",
+    "BTC y ETH cayeron alrededor de -8% a -10% en 24 h y el 7 días muestra caídas de -15% a -26% en todo el grupo.",
+    "Noticias sobre posible debilidad criptográfica por IA y restricciones de retiro en Irán: relevantes pero no confirman un riesgo grave e inmediato para las monedas operadas.",
+    "Sin eventos macro USD de alto impacto en 24 h; el riesgo principal es de mercado, no de evento puntual.",
+    "DOGE tiene la mayor caída diaria (-13.27%) del grupo, por lo que se pausa solo esa moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T21:47:37+00:00",
-  "valido_hasta": "2026-12-06T00:47:37+00:00",
+  "generado": "2026-12-05T22:45:24+00:00",
+  "valido_hasta": "2026-12-06T01:45:24+00:00",
   "origen": "claude:claude-haiku-5-5",
-  "multiplicador_riesgo": 0.0,
+  "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -10.97,
-    "noticias_analizadas": 20,
+    "cambio_mercado_24h": -10.2,
+    "noticias_analizadas": 19,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -61,14 +69,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7102,
+    "input_tokens": 6990,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 537,
+    "output_tokens": 725,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
