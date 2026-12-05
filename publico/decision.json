@@ -1,28 +1,30 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "El mercado cripto está en caída brusca: la capitalización total cae -12.49% en 24 h, BTC perdió por debajo de 42.000 USD con 3.620 M$ en liquidaciones y el índice Miedo/Codicia está en 9 (miedo extremo). Hay además margin calls generalizadas (Trump Media, Maple Finance) y la caída se apoya en temores de seguridad cuántica, lo que encaja con el criterio de caída brusca del mercado en curso con noticias de liquidaciones. Por ello, y dado que todas las monedas caen entre -9% y -17% en 24 h, se recomienda pausar las compras nuevas de forma global.",
+  "resumen": "El mercado cripto cae con fuerza: capitalización total -11.21% en 24 h, BTC cerca de 45.000 USD tras tocar 41.666 con 3.620 M$ en liquidaciones, y el índice Miedo/Codicia en 9 (el mínimo histórico según las noticias fue 2). Esto encaja con una caída brusca del mercado en curso con noticias de liquidaciones, que es uno de los criterios de pausa. Se pausan las compras nuevas de forma global mientras dure la caída; no hay alerta de posiciones porque no consta un hackeo, depeg ni halt.",
   "motivos": [
-    "Capitalización total -12.49% en 24 h, por encima del umbral de -7% con noticias de liquidaciones.",
-    "Liquidaciones de 3.620 M$ y BTC por debajo de 42.000 USD, con margin calls en el sector (Trump Media, Maple Finance).",
-    "Índice Miedo/Codicia en 9 (Extreme Fear), con los 7 días previos también en miedo extremo.",
-    "Caída generalizada en las 10 monedas operadas (entre -9.41% y -17.13% en 24 h), sin señal de estabilización clara en los datos."
+    "Capitalización total cripto -11.21% en 24 h, superando el umbral de -7% con noticias de liquidaciones.",
+    "Liquidaciones de 3.620 M$ y margin calls generalizados (Trump Media, Maple Finance), con BTC tocando 41.666 USD.",
+    "Todas las monedas de la lista caen entre -8% y -16% en 24 h y entre -14% y -25% en 7 días.",
+    "Índice Miedo/Codicia en 9 (Extreme Fear), con 2 según reportes, en niveles extremos.",
+    "Sin eventos macro de alto impacto en 24 h; la pausa se basa en la caída del mercado, no en un dato macro.",
+    "Preocupación por computación cuántica afecta a la red de BTC, pero no se trata de un exploit confirmado ni de un problema de seguridad concreto de una red o exchange."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T07:08:33+00:00",
-  "valido_hasta": "2026-12-05T10:08:33+00:00",
+  "generado": "2026-12-05T08:51:41+00:00",
+  "valido_hasta": "2026-12-05T11:51:41+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -12.49,
-    "noticias_analizadas": 26,
+    "cambio_mercado_24h": -11.21,
+    "noticias_analizadas": 22,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 38,
+      "Decrypt": 37,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -35,19 +37,9 @@
       "link": "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-to-41666-as-3-62b-in-liquidations-shake-markets/"
     },
     {
-      "titulo": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf"
-    },
-    {
       "titulo": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
       "fuente": "Decrypt",
       "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation"
-    },
-    {
-      "titulo": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan"
     },
     {
       "titulo": "Here’s what happened in crypto today",
@@ -58,17 +50,27 @@
       "titulo": "People Are Rushing to Buy Gold With Crypto as Bitcoin Plunges on Quantum Fears",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/finance/people-rushing-buy-gold-crypto-bitcoin-plunges-quantum-fears/"
+    },
+    {
+      "titulo": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
+    },
+    {
+      "titulo": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7772,
+    "input_tokens": 7280,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 560,
+    "output_tokens": 636,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
