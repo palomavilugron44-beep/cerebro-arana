@@ -1,30 +1,24 @@
 {
   "modo": "cautela",
-  "monedas": {
-    "DOGEUSDT": {
-      "modo": "pausa",
-      "motivo": "Caída de -13.27% en 24 h, la mayor del grupo, en medio de liquidaciones masivas; no hay datos de anomalía específica, pero se prefiere no abrir compras nuevas en la moneda más volátil.",
-      "multiplicador_riesgo": 0.0
-    }
-  },
-  "resumen": "La capitalización total cae -10.2% en 24 h con liquidaciones de 4.340 M$ y miedo extremo (índice 9), y BTC ronda los 40-44 mil dólares. No hay eventos macro de alto impacto en las próximas 24 h ni un hackeo o problema de seguridad confirmado en una red o exchange que justifique una pausa global. Se recomienda cautela general (mitad de tamaño) y pausa solo en DOGE por su caída más pronunciada.",
+  "monedas": {},
+  "resumen": "El mercado cripto cae con fuerza: capitalización total -7.67% en 24 h, BTC cerca de 40-42K USD tras liquidaciones de 4.340 millones y miedo extremo (índice 9). Las noticias sobre computación cuántica y criptografía generan incertidumbre, pero no hay hackeo, acción regulatoria grave ni evento macro de alto impacto en las próximas 24 h. Dado que la caída es brusca pero no alcanza el umbral de pausa, se recomienda cautela general (mitad de tamaño) en lugar de pausar.",
   "motivos": [
-    "Capitalización total -10.2% en 24 h con liquidaciones de 4.340 M$ y casi 600.000 traders afectados: caída brusca en curso.",
-    "Índice Miedo/Codicia en 9 (Extreme Fear) y tendencia de 7 días en niveles de miedo extremo.",
-    "BTC y ETH cayeron alrededor de -8% a -10% en 24 h y el 7 días muestra caídas de -15% a -26% en todo el grupo.",
-    "Noticias sobre posible debilidad criptográfica por IA y restricciones de retiro en Irán: relevantes pero no confirman un riesgo grave e inmediato para las monedas operadas.",
-    "Sin eventos macro USD de alto impacto en 24 h; el riesgo principal es de mercado, no de evento puntual.",
-    "DOGE tiene la mayor caída diaria (-13.27%) del grupo, por lo que se pausa solo esa moneda."
+    "Capitalización total -7.67% en 24 h con liquidaciones de 4.340 millones de USD: caída brusca, aunque sin llegar a la pausa automática (-7% con noticias de liquidaciones se considera grave, por lo que la decisión está en el límite).",
+    "Miedo extremo (índice 9) con tendencia bajista de 7 días en todas las monedas (-16% a -27%).",
+    "Incertidumbre por noticias sobre amenazas cuánticas y fallos criptográficos descubiertos por IA, sin impacto concreto confirmado en redes.",
+    "Iran restringe retiros bancarios en 8 exchanges cripto: noticia negativa relevante pero no grave para Binance ni para las monedas operadas.",
+    "Sin eventos macro de alto impacto USD en las próximas 24 h; no hay motivo para pausa por macro.",
+    "Ninguna moneda muestra anomalía (halt, depeg, delist) ni incidente de seguridad confirmado; la caída es generalizada, no específica de una moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T22:45:24+00:00",
-  "valido_hasta": "2026-12-06T01:45:24+00:00",
+  "generado": "2026-12-05T23:43:23+00:00",
+  "valido_hasta": "2026-12-06T02:43:23+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -10.2,
+    "cambio_mercado_24h": -7.67,
     "noticias_analizadas": 19,
     "articulos_leidos": 8,
     "fuentes": {
@@ -63,20 +57,20 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Peter Schiff Eyes $19K Bitcoin as Polymarket Favors a $40K Dip",
+      "titulo": "Freeze Satoshi’s 1.1 Million BTC? Bitcoin’s Most Explosive Debate Intensifies",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/price-predictions/peter-schiff-19k-bitcoin-polymarket-40k-dip-odds/"
+      "link": "https://news.bitcoin.com/featured/freeze-satoshis-1-1-million-btc-bitcoins-most-explosive-debate-intensifies/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6990,
+    "input_tokens": 6962,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 725,
+    "output_tokens": 683,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
