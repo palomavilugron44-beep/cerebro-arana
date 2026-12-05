@@ -1,23 +1,22 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "La capitalización total cae un 14% en 24 h y el BTC perfora los 42.000 USD, con $3.620 millones en liquidaciones y el índice Miedo/Codicia en 9 (miedo extremo). Hay además una cascada de margin calls en el sector y el dato macro de empleo ya se publicó, aunque no hay eventos de alto impacto en las próximas 24 h. Dado que se trata de una caída brusca del mercado en curso con liquidaciones, se pausan las compras nuevas para todas las monedas.",
+  "resumen": "El mercado cripto está en caída brusca: la capitalización total cae -13.4% en 24 h, el miedo/codicia está en 9 (miedo extremo, mínimo histórico del índice de CoinMarketCap) y BTC ha perdido más de 60% desde su máximo, con liquidaciones de unos 3.620 M$. Hay además presión de margin calls sobre préstamos respaldados por BTC (Trump Media, Maple Finance), lo que puede forzar ventas adicionales. Dado que la caída es brusca y está en curso con noticias de liquidaciones, se aplica pausa general de nuevas compras.",
   "motivos": [
-    "Capitalización total cripto -14,01% en 24 h, por encima del umbral de -7% con noticias de liquidaciones (3.620 M USD).",
-    "Todas las monedas vigoradas en caída de entre -11% y -18% en 24 h y entre -15% y -26% en 7 días.",
-    "BTC por debajo de 42.000 USD; Trump Media recibe margin call de 25 M USD sobre préstamo garantizado con BTC, señal de presión forzada en el mercado.",
-    "Índice Miedo/Codicia en 9 (Extreme Fear), mínimo histórico reciente de 4 en otra lectura."
+    "Caída brusca del mercado en curso: capitalización total -13.4% en 24 h, con todas las monedas vigiladas entre -9% y -16% en ese periodo.",
+    "Liquidaciones masivas (~3.620 M$) y margin calls en préstamos respaldados por BTC (Trump Media, Maple Finance) que pueden forzar ventas adicionales.",
+    "Miedo extremo (índice 9) y BTC por debajo de 42.000 USD, con preocupación por la seguridad criptográfica frente a IA y computación cuántica."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T05:00:43+00:00",
-  "valido_hasta": "2026-12-05T08:00:43+00:00",
+  "generado": "2026-12-05T05:59:01+00:00",
+  "valido_hasta": "2026-12-05T08:59:01+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -14.01,
-    "noticias_analizadas": 33,
+    "cambio_mercado_24h": -13.4,
+    "noticias_analizadas": 28,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -35,16 +34,6 @@
       "link": "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-to-41666-as-3-62b-in-liquidations-shake-markets/"
     },
     {
-      "titulo": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest"
-    },
-    {
       "titulo": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
       "fuente": "Decrypt",
       "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf"
@@ -58,17 +47,27 @@
       "titulo": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
       "fuente": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan"
+    },
+    {
+      "titulo": "Here’s what happened in crypto today",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "People Are Rushing to Buy Gold With Crypto as Bitcoin Plunges on Quantum Fears",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/finance/people-rushing-buy-gold-crypto-bitcoin-plunges-quantum-fears/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8661,
+    "input_tokens": 8088,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 526,
+    "output_tokens": 533,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
