@@ -1,24 +1,23 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "El mercado cripto cae con fuerza: la capitalización total baja un 14,58% en 24 h y BTC perfora los 42.000 USD, con más de 3.600 M$ en liquidaciones y miedo extremo (índice 9, mínimos históricos de sentimiento). Hay además presión de margin calls en la industria y préstamos respaldados por BTC cerca de niveles de liquidación, lo que cumple el criterio de caída brusca del mercado con noticias de liquidaciones (≤ -7% en 24 h). Se recomienda pausar las compras nuevas en todas las monedas hasta que la caída se estabilice; las posiciones existentes siguen gobernadas por su stop de 3 ATR.",
+  "resumen": "La capitalización total cae un 14% en 24 h y el BTC perfora los 42.000 USD, con $3.620 millones en liquidaciones y el índice Miedo/Codicia en 9 (miedo extremo). Hay además una cascada de margin calls en el sector y el dato macro de empleo ya se publicó, aunque no hay eventos de alto impacto en las próximas 24 h. Dado que se trata de una caída brusca del mercado en curso con liquidaciones, se pausan las compras nuevas para todas las monedas.",
   "motivos": [
-    "Capitalización total cripto -14,58% en 24 h, muy por debajo del umbral de -7% con noticias de liquidaciones.",
-    "Liquidaciones de 3.620 M$ y margin calls generalizadas (Trump Media, Maple Finance) indican presión vendedora forzada.",
-    "BTC en 42.000 USD tras perder niveles psicológicos y todas las monedas del universo caen entre -12% y -19% en 24 h.",
-    "Índice Miedo/Codicia en 9 (Extreme Fear), con lecturas récord de pesimismo; el sentimiento no ofrece soporte a corto plazo.",
-    "No hay evento macro de alto impacto en 24 h, pero el contexto de caída en curso justifica la pausa global."
+    "Capitalización total cripto -14,01% en 24 h, por encima del umbral de -7% con noticias de liquidaciones (3.620 M USD).",
+    "Todas las monedas vigoradas en caída de entre -11% y -18% en 24 h y entre -15% y -26% en 7 días.",
+    "BTC por debajo de 42.000 USD; Trump Media recibe margin call de 25 M USD sobre préstamo garantizado con BTC, señal de presión forzada en el mercado.",
+    "Índice Miedo/Codicia en 9 (Extreme Fear), mínimo histórico reciente de 4 en otra lectura."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T04:00:30+00:00",
-  "valido_hasta": "2026-12-05T07:00:30+00:00",
+  "generado": "2026-12-05T05:00:43+00:00",
+  "valido_hasta": "2026-12-05T08:00:43+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -14.58,
-    "noticias_analizadas": 36,
+    "cambio_mercado_24h": -14.01,
+    "noticias_analizadas": 33,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -62,14 +61,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9010,
+    "input_tokens": 8661,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 632,
+    "output_tokens": 526,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
