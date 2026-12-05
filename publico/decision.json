@@ -1,25 +1,24 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "El mercado cripto se desplomó en las últimas 24 h (capitalización total -16.5%, BTC cerca de 41.4K tras cerrar por debajo de su modelo CVDD por primera vez), con el índice Miedo/Codicia en 9 (miedo extremo) y liquidaciones y margin calls generalizados. Es una caída brusca en curso que supera el umbral de -7% con noticias de liquidaciones, por lo que se pausan las compras nuevas en todas las monedas. No hay eventos macro de alto impacto en 24 h ni se identifica un hackeo o problema regulatorio concreto que afecte a una moneda en particular.",
+  "resumen": "El mercado cripto está en una caída brusca en curso: la capitalización total cae un 16,76% en 24 h, con liquidaciones de 4.340 M$ y BTC cerca de 40.000 USD tras perder el suelo del CVDD. El índice Miedo/Codicia está en 9 (miedo extremo) y todas las monedas de la lista caen entre un 12% y un 22% en 24 h. Dado que la estrategia de tendencia abre compras y no hay evidencia de estabilización, conviene pausar las compras nuevas en todas las monedas hasta que el mercado se estabilice.",
   "motivos": [
-    "Capitalización total cripto -16.52% en 24 h, muy por debajo del umbral de -7% con liquidaciones en curso",
-    "Índice Miedo/Codicia en 9 (Extreme Fear), con mínimo histórico de 2 reportado en las noticias",
-    "BTC cerró por debajo de su modelo CVDD por primera vez y las pérdidas realizadas superan los 5.000 millones de dólares",
-    "Margin calls generalizados en la industria y préstamos respaldados por BTC bajo presión (Maple Finance, Trump Media)",
-    "Todas las monedas caen entre -14% y -24% en 24 h, por lo que el riesgo es de mercado y no específico de una moneda"
+    "Caída brusca del mercado en curso: capitalización total -16,76% en 24 h con 4.340 M$ en liquidaciones, que supera el umbral de -7% con noticias de liquidaciones.",
+    "BTC por debajo de 42.000 USD y con mínimos intradía cerca de 40.800 USD; según las noticias ha cerrado por debajo de su modelo CVDD por primera vez, lo que indica una situación anómala y de estrés extremo.",
+    "Todas las monedas de la lista caen entre -12% y -22% en 24 h y entre -19% y -28% en 7 días, así que la caída es generalizada y no localizada en una sola moneda.",
+    "Índice Miedo/Codicia en 9 (miedo extremo), con mínimo histórico de 2 reportado en las noticias; no hay señales de estabilización."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T12:59:35+00:00",
-  "valido_hasta": "2026-12-05T15:59:35+00:00",
+  "generado": "2026-12-05T14:07:38+00:00",
+  "valido_hasta": "2026-12-05T17:07:38+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -16.52,
-    "noticias_analizadas": 12,
-    "articulos_leidos": 6,
+    "cambio_mercado_24h": -16.76,
+    "noticias_analizadas": 14,
+    "articulos_leidos": 7,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
@@ -31,6 +30,11 @@
   },
   "titulares": [
     {
+      "titulo": "Bitcoin Price Nears $40K as Crypto Liquidations Swell to $4.34 Billion",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/"
+    },
+    {
       "titulo": "XRP Price Crashes to $0.64, the Worst of the Top Coins in 2026",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/market-updates/xrp-price-crashes-0-64-worst-top-coin-2026-ripple-rlusd/"
@@ -41,6 +45,11 @@
       "link": "https://news.bitcoin.com/price-predictions/peter-schiff-19k-bitcoin-polymarket-40k-dip-odds/"
     },
     {
+      "titulo": "Ancient Bitcoin Whale Moves 9,000 BTC Worth $385M as Awakening Expands",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/crypto-news/ancient-bitcoin-whale-moves-9000-btc-worth-385m-as-awakening-expands/"
+    },
+    {
       "titulo": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
@@ -49,27 +58,17 @@
       "titulo": "Bitcoin Price At $44.5K Breaks 16-Year Floor; Fear Index Hits Record 2",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/crypto-news/bitcoin-price-cvdd-record-fear-greed-index-2-rsi/"
-    },
-    {
-      "titulo": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/feds-charge-bronx-man-6m-coinbase-impersonation-crypto-fraud/"
-    },
-    {
-      "titulo": "What if Satoshi Nakamoto Moves His Bitcoin? 8 AI Models Predict the Fallout",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/what-if-satoshi-nakamoto-moves-his-bitcoin-8-ai-models-predict-the-fallout/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5531,
+    "input_tokens": 6105,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 594,
+    "output_tokens": 620,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
