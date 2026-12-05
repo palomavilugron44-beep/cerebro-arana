@@ -1,25 +1,24 @@
 {
-  "modo": "pausa",
+  "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado cripto está en caída brusca: la capitalización total cae un 13,46% en 24 h, BTC perdió cerca de un 16% y ha tocado 41.666 USD con 3.620 M$ en liquidaciones, y el índice Miedo/Codicia está en 9 (miedo extremo, con un mínimo histórico de 2 según las noticias). Hay además llamadas de margen generalizadas en el sector y todas las monedas de la lista caen entre un 8% y un 19% en 24 h. Dado que cumple el criterio de caída brusca con liquidaciones en curso, se recomienda pausar las compras nuevas en todo el universo.",
+  "resumen": "El mercado cripto está en miedo extremo (índice 9, mínimo histórico de 2 en el índice citado por la prensa) tras una caída de la capitalización total del -13.59% en 24 h, con BTC cerca de 43.000 USD por debajo de su CVDD y liquidaciones de 3.620 M USD. Todas las monedas vigiladas caen entre -10% y -19% en 24 h, lo que justifica abrir compras nuevas solo con la mitad del tamaño. No hay eventos macro de alto impacto en 24 h ni una amenaza de seguridad, regulatoria o de anomalía en un activo concreto que justifique pausar.",
   "motivos": [
-    "Capitalización total -13,46% en 24 h con liquidaciones de 3.620 M$ (criterio de caída brusca con noticias de liquidaciones).",
-    "Índice Miedo/Codicia en 9 (Extreme Fear), con lectura de 2 en el día de cierre según las noticias.",
-    "Caídas generalizadas en las 10 monedas (de -8,5% a -19,1% en 24 h) y BTC por debajo de su modelo CVDD.",
-    "Margin calls en el sector (Trump Media, Maple Finance) que podrían forzar ventas adicionales a corto plazo.",
-    "No hay eventos macro de alto impacto en 24 h, pero la presión vendedora activa justifica no abrir compras nuevas por ahora."
+    "Miedo extremo (índice 9) y caída de la capitalización total del -13.59% en 24 h con liquidaciones de 3.620 M USD.",
+    "Caída generalizada de las 10 monedas vigiladas (entre -10% y -19% en 24 h), con volatilidad elevada.",
+    "Sin eventos macro de alto impacto en las próximas 24 h y sin incidentes de seguridad, regulatorios o anomalías de moneda que justifiquen pausa.",
+    "Las noticias de fraude (Coinbase) y de margin calls no afectan directamente a las monedas operadas; no se aplica un modo más prudente por moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T10:55:10+00:00",
-  "valido_hasta": "2026-12-05T13:55:10+00:00",
+  "generado": "2026-12-05T11:52:45+00:00",
+  "valido_hasta": "2026-12-05T14:52:45+00:00",
   "origen": "claude:claude-haiku-5-5",
-  "multiplicador_riesgo": 0.0,
+  "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -13.46,
-    "noticias_analizadas": 17,
-    "articulos_leidos": 7,
+    "cambio_mercado_24h": -13.59,
+    "noticias_analizadas": 14,
+    "articulos_leidos": 6,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
@@ -46,11 +45,6 @@
       "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
     },
     {
-      "titulo": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
-    },
-    {
       "titulo": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
@@ -59,17 +53,22 @@
       "titulo": "Bitcoin Price At $44.5K Breaks 16-Year Floor; Fear Index Hits Record 2",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/crypto-news/bitcoin-price-cvdd-record-fear-greed-index-2-rsi/"
+    },
+    {
+      "titulo": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/regulation-and-legal/feds-charge-bronx-man-6m-coinbase-impersonation-crypto-fraud/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6420,
+    "input_tokens": 5814,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 611,
+    "output_tokens": 575,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
