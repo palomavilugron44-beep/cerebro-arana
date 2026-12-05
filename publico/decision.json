@@ -1,30 +1,22 @@
 {
   "modo": "cautela",
-  "monedas": {
-    "DOGEUSDT": {
-      "modo": "pausa",
-      "motivo": "Caída de -19,29% en 24 h, la mayor del grupo, en mercado con miedo extremo; no abrir compras nuevas hasta que se estabilice.",
-      "multiplicador_riesgo": 0.0
-    }
-  },
-  "resumen": "El mercado cripto sufre una caída brusca: capitalización total -12,67% en 24 h, liquidaciones por 4.340 M$ e índice de miedo en 9 (Extreme Fear), con BTC cerca de 40.000 USD. No hay eventos macro de alto impacto en las próximas 24 h y las noticias de IA sobre criptografía se describen como sin amenaza inmediata, por lo que no hay un riesgo de seguridad concreto que justifique pausar todo el bot. Se elige cautela global (mitad de tamaño) por volatilidad fuerte y miedo extremo, con pausa adicional en DOGE por su caída especialmente severa.",
+  "monedas": {},
+  "resumen": "El mercado sufre una fuerte caída (capitalización total -12.07% en 24 h, BTC cerca de 40-44K USD) con $4.34 mil millones en liquidaciones y miedo extremo (índice 9). No hay evento macro de alto impacto en las próximas 24 h ni anomalía de moneda concreta, así que no justifica pausa, pero la volatilidad y el pánico aconsejan reducir el tamaño de las compras nuevas.",
   "motivos": [
-    "Capitalización total -12,67% en 24 h con liquidaciones de 4.340 M$ (caída brusca en curso, aunque sin pausa total al no haber hackeo ni evento macro inminente).",
-    "Índice Miedo/Codicia en 9 (Extreme Fear) con valores bajos durante toda la última semana.",
-    "BTC por debajo de 42.000 USD y la mayoría de altcoins con caídas de 10-16% en 24 h y de 17-27% en 7 días.",
-    "DOGE cae -19,29% en 24 h, la peor del grupo, por lo que se pausan sus compras nuevas.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h.",
-    "Noticias sobre fallos criptográficos descritos por OpenAI y Anthropic como no inmediatos; el hackeo de Satoshi fue desmentido por Arkham; no hay exploit confirmado ni halt de moneda."
+    "Caída brusca de la capitalización total (-12.07% en 24 h), por encima del umbral de -7% que se asocia a pausa, con noticias de liquidaciones masivas.",
+    "Miedo extremo (índice 9) y volatilidad fuerte: el riesgo de nuevas compras en este entorno es elevado.",
+    "Noticias sobre vulnerabilidades criptográficas encontradas por IA y una posible amenaza cuántica generan incertidumbre, aunque las fuentes indican que no es una amenaza inmediata.",
+    "Sin evento macro de alto impacto en 24 h y sin anomalía, halt, depeg ni hackeo confirmado de una red o exchange, por lo que no se activa pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T19:55:29+00:00",
-  "valido_hasta": "2026-12-05T22:55:29+00:00",
+  "generado": "2026-12-05T20:50:15+00:00",
+  "valido_hasta": "2026-12-05T23:50:15+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -12.67,
+    "cambio_mercado_24h": -12.07,
     "noticias_analizadas": 21,
     "articulos_leidos": 8,
     "fuentes": {
@@ -76,7 +68,7 @@
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 765,
+    "output_tokens": 535,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
