@@ -1,23 +1,24 @@
 {
-  "modo": "cautela",
+  "modo": "pausa",
   "monedas": {},
-  "resumen": "El mercado cripto está en miedo extremo (índice 9, mínimo histórico de 2 en el índice citado por la prensa) tras una caída de la capitalización total del -13.59% en 24 h, con BTC cerca de 43.000 USD por debajo de su CVDD y liquidaciones de 3.620 M USD. Todas las monedas vigiladas caen entre -10% y -19% en 24 h, lo que justifica abrir compras nuevas solo con la mitad del tamaño. No hay eventos macro de alto impacto en 24 h ni una amenaza de seguridad, regulatoria o de anomalía en un activo concreto que justifique pausar.",
+  "resumen": "El mercado cripto se desplomó en las últimas 24 h (capitalización total -16.5%, BTC cerca de 41.4K tras cerrar por debajo de su modelo CVDD por primera vez), con el índice Miedo/Codicia en 9 (miedo extremo) y liquidaciones y margin calls generalizados. Es una caída brusca en curso que supera el umbral de -7% con noticias de liquidaciones, por lo que se pausan las compras nuevas en todas las monedas. No hay eventos macro de alto impacto en 24 h ni se identifica un hackeo o problema regulatorio concreto que afecte a una moneda en particular.",
   "motivos": [
-    "Miedo extremo (índice 9) y caída de la capitalización total del -13.59% en 24 h con liquidaciones de 3.620 M USD.",
-    "Caída generalizada de las 10 monedas vigiladas (entre -10% y -19% en 24 h), con volatilidad elevada.",
-    "Sin eventos macro de alto impacto en las próximas 24 h y sin incidentes de seguridad, regulatorios o anomalías de moneda que justifiquen pausa.",
-    "Las noticias de fraude (Coinbase) y de margin calls no afectan directamente a las monedas operadas; no se aplica un modo más prudente por moneda."
+    "Capitalización total cripto -16.52% en 24 h, muy por debajo del umbral de -7% con liquidaciones en curso",
+    "Índice Miedo/Codicia en 9 (Extreme Fear), con mínimo histórico de 2 reportado en las noticias",
+    "BTC cerró por debajo de su modelo CVDD por primera vez y las pérdidas realizadas superan los 5.000 millones de dólares",
+    "Margin calls generalizados en la industria y préstamos respaldados por BTC bajo presión (Maple Finance, Trump Media)",
+    "Todas las monedas caen entre -14% y -24% en 24 h, por lo que el riesgo es de mercado y no específico de una moneda"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T11:52:45+00:00",
-  "valido_hasta": "2026-12-05T14:52:45+00:00",
+  "generado": "2026-12-05T12:59:35+00:00",
+  "valido_hasta": "2026-12-05T15:59:35+00:00",
   "origen": "claude:claude-haiku-5-5",
-  "multiplicador_riesgo": 0.5,
+  "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -13.59,
-    "noticias_analizadas": 14,
+    "cambio_mercado_24h": -16.52,
+    "noticias_analizadas": 12,
     "articulos_leidos": 6,
     "fuentes": {
       "CoinDesk": 25,
@@ -30,19 +31,14 @@
   },
   "titulares": [
     {
-      "titulo": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-to-41666-as-3-62b-in-liquidations-shake-markets/"
-    },
-    {
       "titulo": "XRP Price Crashes to $0.64, the Worst of the Top Coins in 2026",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/market-updates/xrp-price-crashes-0-64-worst-top-coin-2026-ripple-rlusd/"
     },
     {
-      "titulo": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
+      "titulo": "Peter Schiff Eyes $19K Bitcoin as Polymarket Favors a $40K Dip",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/price-predictions/peter-schiff-19k-bitcoin-polymarket-40k-dip-odds/"
     },
     {
       "titulo": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
@@ -58,17 +54,22 @@
       "titulo": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/regulation-and-legal/feds-charge-bronx-man-6m-coinbase-impersonation-crypto-fraud/"
+    },
+    {
+      "titulo": "What if Satoshi Nakamoto Moves His Bitcoin? 8 AI Models Predict the Fallout",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/what-if-satoshi-nakamoto-moves-his-bitcoin-8-ai-models-predict-the-fallout/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5814,
+    "input_tokens": 5531,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 575,
+    "output_tokens": 594,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
