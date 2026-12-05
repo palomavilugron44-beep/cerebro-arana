@@ -1,24 +1,31 @@
 {
-  "modo": "pausa",
-  "monedas": {},
-  "resumen": "El mercado cripto se encuentra en una caída brusca en curso: la capitalización total cae un 13,29% en 24 h, BTC ronda los 43.400 USD tras tocar mínimos cercanos a 40.782, y hay liquidaciones por 4.340 millones en 24 h. El índice de Miedo/Codicia está en 9 (miedo extremo) y todas las monedas del bot bajan entre un 6,7% y un 20% en 24 h. Esto supera el umbral de caída brusca con noticias de liquidaciones, por lo que se pausan las compras nuevas en general.",
+  "modo": "cautela",
+  "monedas": {
+    "DOGEUSDT": {
+      "modo": "pausa",
+      "motivo": "Caída de -19,29% en 24 h, la mayor del grupo, en mercado con miedo extremo; no abrir compras nuevas hasta que se estabilice.",
+      "multiplicador_riesgo": 0.0
+    }
+  },
+  "resumen": "El mercado cripto sufre una caída brusca: capitalización total -12,67% en 24 h, liquidaciones por 4.340 M$ e índice de miedo en 9 (Extreme Fear), con BTC cerca de 40.000 USD. No hay eventos macro de alto impacto en las próximas 24 h y las noticias de IA sobre criptografía se describen como sin amenaza inmediata, por lo que no hay un riesgo de seguridad concreto que justifique pausar todo el bot. Se elige cautela global (mitad de tamaño) por volatilidad fuerte y miedo extremo, con pausa adicional en DOGE por su caída especialmente severa.",
   "motivos": [
-    "Capitalización total -13,29% en 24 h con liquidaciones de 4.340 millones de dólares, lo que cumple el criterio de caída brusca en curso (-7% o peor con noticias de liquidaciones).",
-    "Todas las monedas de la lista caen entre -6,7% y -20% en 24 h, así que la caída no se limita a una sola moneda.",
-    "Índice Miedo/Codicia en 9 (miedo extremo), con un mínimo histórico de 2 reportado en las noticias.",
-    "BTC ha caído por debajo de su mínimo CVDD y ha perdido aproximadamente dos tercios desde su máximo de octubre de 2025.",
-    "No hay eventos macro de alto impacto en 24 h, así que el motivo de la pausa es la caída del mercado y no un dato macro."
+    "Capitalización total -12,67% en 24 h con liquidaciones de 4.340 M$ (caída brusca en curso, aunque sin pausa total al no haber hackeo ni evento macro inminente).",
+    "Índice Miedo/Codicia en 9 (Extreme Fear) con valores bajos durante toda la última semana.",
+    "BTC por debajo de 42.000 USD y la mayoría de altcoins con caídas de 10-16% en 24 h y de 17-27% en 7 días.",
+    "DOGE cae -19,29% en 24 h, la peor del grupo, por lo que se pausan sus compras nuevas.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h.",
+    "Noticias sobre fallos criptográficos descritos por OpenAI y Anthropic como no inmediatos; el hackeo de Satoshi fue desmentido por Arkham; no hay exploit confirmado ni halt de moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T18:50:46+00:00",
-  "valido_hasta": "2026-12-05T21:50:46+00:00",
+  "generado": "2026-12-05T19:55:29+00:00",
+  "valido_hasta": "2026-12-05T22:55:29+00:00",
   "origen": "claude:claude-haiku-5-5",
-  "multiplicador_riesgo": 0.0,
+  "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -13.29,
-    "noticias_analizadas": 22,
+    "cambio_mercado_24h": -12.67,
+    "noticias_analizadas": 21,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -62,14 +69,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7361,
+    "input_tokens": 7213,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 609,
+    "output_tokens": 765,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
