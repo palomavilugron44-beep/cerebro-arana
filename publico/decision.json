@@ -1,24 +1,24 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "La capitalización total cae un 14.74% en 24 h, con todas las monedas de la lista en caídas de entre -12% y -18% y BTC perforando los 50.000 USD, en mínimos de más de dos años. El miedo extremo (índice 6) y las salidas récord de ETF, junto con el temor cuántico y el aviso de un margin call de 25 M$ sobre un préstamo respaldado en BTC, configuran una caída brusca del mercado en curso con noticias de liquidaciones. Por ello se decide pausa general de nuevas compras hasta que el mercado se estabilice.",
+  "resumen": "El mercado cripto cae con fuerza: capitalización total -15.19% en 24 h, miedo extremo (índice 9) y liquidaciones de 3.620 M$, con BTC perdiendo el soporte de 50.000 USD y tocando 41.666 USD. Hay además una caída de todas las monedas de la lista entre -14% y -20% en 24 h, y el dato de empleo y las decisiones de tipos de la Fed sugieren presión macro adicional. Dado que la caída brusca de más del 7% con liquidaciones cumple el criterio de pausa, no conviene abrir compras nuevas hasta que el mercado se estabilice.",
   "motivos": [
-    "Capitalización total -14.74% en 24 h, muy por debajo del umbral de -7% con noticias de liquidaciones.",
-    "Las 10 monedas caen entre -12% y -18% en 24 h; BTC bajo 50.000 USD, mínimo desde 2024.",
-    "Miedo extremo (6) con mínimos históricos recientes del índice y salidas de ETF de BTC de 715 M$ (mayor desde mayo).",
-    "Margin call de ~25 M$ sobre préstamo de 200 M$ respaldado en BTC (Trump Media), posible venta forzada de colateral.",
-    "Incertidumbre por riesgo cuántico y ausencia de un evento macro de alto impacto en las próximas 24 h que aclare la situación."
+    "Capitalización total cripto -15.19% en 24 h con noticias de liquidaciones por 3.620 M$ (criterio de caída brusca con liquidaciones).",
+    "Índice Miedo/Codicia en 9 (Extreme Fear), mínimos de la serie de 7 días.",
+    "BTC perfora 50.000 USD y toca 41.666 USD; las 10 monedas caen entre -14% y -20% en 24 h.",
+    "Salidas récord de ETF de BTC (715 M$) y caída de las salidas de capital institucional; riesgo de presión adicional por la situación de Trump Media y su préstamo colateralizado con BTC.",
+    "Incertidumbre sobre seguridad criptográfica (computación cuántica/IA) que afecta a la red BTC y a otras redes, lo que sugiere riesgo sistémico de sentimiento."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-04T23:54:45+00:00",
-  "valido_hasta": "2026-12-05T02:54:45+00:00",
+  "generado": "2026-12-05T01:21:02+00:00",
+  "valido_hasta": "2026-12-05T04:21:02+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
-    "miedo_codicia": 6,
-    "cambio_mercado_24h": -14.74,
-    "noticias_analizadas": 43,
+    "miedo_codicia": 9,
+    "cambio_mercado_24h": -15.19,
+    "noticias_analizadas": 38,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -30,6 +30,11 @@
     "eventos_usd_24h": 0
   },
   "titulares": [
+    {
+      "titulo": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-to-41666-as-3-62b-in-liquidations-shake-markets/"
+    },
     {
       "titulo": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
       "fuente": "Cointelegraph",
@@ -54,22 +59,17 @@
       "titulo": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
       "fuente": "Decrypt",
       "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation"
-    },
-    {
-      "titulo": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9495,
+    "input_tokens": 9321,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 589,
+    "output_tokens": 646,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
