@@ -1,24 +1,25 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "La capitalización total cripto cae un -12.78% en 24 h, con BTC cerca de 44.500 USD tras tocar un mínimo intradía de 41.666 y liquidaciones por 3.620 M USD. El índice Miedo/Codicia está en 2 (mínimo histórico) y BTC ha cerrado por debajo de su modelo CVDD por primera vez, lo que encaja con una caída brusca del mercado en curso con liquidaciones en cascada. Por ello se pausan las compras nuevas en general; no hay alerta de posiciones porque no se identifica un evento de seguridad, regulatorio o de depeg que exija cierre inmediato.",
+  "resumen": "El mercado cripto está en caída brusca: la capitalización total cae un 13,46% en 24 h, BTC perdió cerca de un 16% y ha tocado 41.666 USD con 3.620 M$ en liquidaciones, y el índice Miedo/Codicia está en 9 (miedo extremo, con un mínimo histórico de 2 según las noticias). Hay además llamadas de margen generalizadas en el sector y todas las monedas de la lista caen entre un 8% y un 19% en 24 h. Dado que cumple el criterio de caída brusca con liquidaciones en curso, se recomienda pausar las compras nuevas en todo el universo.",
   "motivos": [
-    "Caída de la capitalización total del -12.78% en 24 h, cumpliendo el umbral de -7% con noticias de liquidaciones (3.620 M USD).",
-    "Índice Miedo/Codicia en 2, mínimo histórico, con todas las monedas de la lista cayendo entre -7.9% y -17.1% en 24 h.",
-    "BTC cerró por debajo de su modelo CVDD por primera vez en su historia y hay llamadas de margen generalizadas en la industria.",
-    "Las altcoins caen en bloque (DOGE -17%, SOL -14.5%), por lo que no hay una moneda aislada que justifique pausa específica; se aplica a nivel global."
+    "Capitalización total -13,46% en 24 h con liquidaciones de 3.620 M$ (criterio de caída brusca con noticias de liquidaciones).",
+    "Índice Miedo/Codicia en 9 (Extreme Fear), con lectura de 2 en el día de cierre según las noticias.",
+    "Caídas generalizadas en las 10 monedas (de -8,5% a -19,1% en 24 h) y BTC por debajo de su modelo CVDD.",
+    "Margin calls en el sector (Trump Media, Maple Finance) que podrían forzar ventas adicionales a corto plazo.",
+    "No hay eventos macro de alto impacto en 24 h, pero la presión vendedora activa justifica no abrir compras nuevas por ahora."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T09:54:52+00:00",
-  "valido_hasta": "2026-12-05T12:54:52+00:00",
+  "generado": "2026-12-05T10:55:10+00:00",
+  "valido_hasta": "2026-12-05T13:55:10+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -12.78,
-    "noticias_analizadas": 19,
-    "articulos_leidos": 8,
+    "cambio_mercado_24h": -13.46,
+    "noticias_analizadas": 17,
+    "articulos_leidos": 7,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
@@ -35,19 +36,9 @@
       "link": "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-to-41666-as-3-62b-in-liquidations-shake-markets/"
     },
     {
-      "titulo": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation"
-    },
-    {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "People Are Rushing to Buy Gold With Crypto as Bitcoin Plunges on Quantum Fears",
+      "titulo": "XRP Price Crashes to $0.64, the Worst of the Top Coins in 2026",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/finance/people-rushing-buy-gold-crypto-bitcoin-plunges-quantum-fears/"
+      "link": "https://news.bitcoin.com/market-updates/xrp-price-crashes-0-64-worst-top-coin-2026-ripple-rlusd/"
     },
     {
       "titulo": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
@@ -58,17 +49,27 @@
       "titulo": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
       "fuente": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
+    },
+    {
+      "titulo": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Bitcoin Price At $44.5K Breaks 16-Year Floor; Fear Index Hits Record 2",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/crypto-news/bitcoin-price-cvdd-record-fear-greed-index-2-rsi/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6862,
+    "input_tokens": 6420,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 590,
+    "output_tokens": 611,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
