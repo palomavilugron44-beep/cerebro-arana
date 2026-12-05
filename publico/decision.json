@@ -1,24 +1,24 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "La capitalización total cae un 16.07% en 24 h, con todas las monedas operadas entre -13% y -20% y el miedo/codicia en 9 (miedo extremo). Hay liquidaciones masivas (3.620 M$), margin calls en la industria y BTC en mínimos de más de dos años, con un riesgo de caída en curso que supera el umbral de -7% con liquidaciones. Por ello se pausan las compras nuevas en general hasta que el mercado se estabilice.",
+  "resumen": "El mercado cripto cae con fuerza: la capitalización total baja un 14,58% en 24 h y BTC perfora los 42.000 USD, con más de 3.600 M$ en liquidaciones y miedo extremo (índice 9, mínimos históricos de sentimiento). Hay además presión de margin calls en la industria y préstamos respaldados por BTC cerca de niveles de liquidación, lo que cumple el criterio de caída brusca del mercado con noticias de liquidaciones (≤ -7% en 24 h). Se recomienda pausar las compras nuevas en todas las monedas hasta que la caída se estabilice; las posiciones existentes siguen gobernadas por su stop de 3 ATR.",
   "motivos": [
-    "Caída de la capitalización total de -16.07% en 24 h con noticias de liquidaciones por 3.620 M$ (umbral de pausa: -7% o peor con liquidaciones).",
-    "Todas las monedas operadas caen entre -13.44% y -19.56% en 24 h y entre -17.96% y -27.71% en 7 días; BTC perfora 42.000 USD.",
-    "Índice Miedo/Codicia en 9 (Extreme Fear), con mínimos históricos recientes y dinámica de capitulación.",
-    "Margin calls generalizadas (Trump Media, Maple Finance) y riesgo de ventas forzadas adicionales.",
-    "Presión por temores de seguridad cuántica (NSA, Google, Ethereum) que afectan a toda la clase de activos cripto."
+    "Capitalización total cripto -14,58% en 24 h, muy por debajo del umbral de -7% con noticias de liquidaciones.",
+    "Liquidaciones de 3.620 M$ y margin calls generalizadas (Trump Media, Maple Finance) indican presión vendedora forzada.",
+    "BTC en 42.000 USD tras perder niveles psicológicos y todas las monedas del universo caen entre -12% y -19% en 24 h.",
+    "Índice Miedo/Codicia en 9 (Extreme Fear), con lecturas récord de pesimismo; el sentimiento no ofrece soporte a corto plazo.",
+    "No hay evento macro de alto impacto en 24 h, pero el contexto de caída en curso justifica la pausa global."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T02:57:48+00:00",
-  "valido_hasta": "2026-12-05T05:57:48+00:00",
+  "generado": "2026-12-05T04:00:30+00:00",
+  "valido_hasta": "2026-12-05T07:00:30+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -16.07,
-    "noticias_analizadas": 38,
+    "cambio_mercado_24h": -14.58,
+    "noticias_analizadas": 36,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -62,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9250,
+    "input_tokens": 9010,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 569,
+    "output_tokens": 632,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
