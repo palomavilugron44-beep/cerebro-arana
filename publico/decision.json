@@ -1,25 +1,23 @@
 {
   "modo": "pausa",
   "monedas": {},
-  "resumen": "El mercado cripto cae con fuerza: capitalización total -11.21% en 24 h, BTC cerca de 45.000 USD tras tocar 41.666 con 3.620 M$ en liquidaciones, y el índice Miedo/Codicia en 9 (el mínimo histórico según las noticias fue 2). Esto encaja con una caída brusca del mercado en curso con noticias de liquidaciones, que es uno de los criterios de pausa. Se pausan las compras nuevas de forma global mientras dure la caída; no hay alerta de posiciones porque no consta un hackeo, depeg ni halt.",
+  "resumen": "La capitalización total cripto cae un -12.78% en 24 h, con BTC cerca de 44.500 USD tras tocar un mínimo intradía de 41.666 y liquidaciones por 3.620 M USD. El índice Miedo/Codicia está en 2 (mínimo histórico) y BTC ha cerrado por debajo de su modelo CVDD por primera vez, lo que encaja con una caída brusca del mercado en curso con liquidaciones en cascada. Por ello se pausan las compras nuevas en general; no hay alerta de posiciones porque no se identifica un evento de seguridad, regulatorio o de depeg que exija cierre inmediato.",
   "motivos": [
-    "Capitalización total cripto -11.21% en 24 h, superando el umbral de -7% con noticias de liquidaciones.",
-    "Liquidaciones de 3.620 M$ y margin calls generalizados (Trump Media, Maple Finance), con BTC tocando 41.666 USD.",
-    "Todas las monedas de la lista caen entre -8% y -16% en 24 h y entre -14% y -25% en 7 días.",
-    "Índice Miedo/Codicia en 9 (Extreme Fear), con 2 según reportes, en niveles extremos.",
-    "Sin eventos macro de alto impacto en 24 h; la pausa se basa en la caída del mercado, no en un dato macro.",
-    "Preocupación por computación cuántica afecta a la red de BTC, pero no se trata de un exploit confirmado ni de un problema de seguridad concreto de una red o exchange."
+    "Caída de la capitalización total del -12.78% en 24 h, cumpliendo el umbral de -7% con noticias de liquidaciones (3.620 M USD).",
+    "Índice Miedo/Codicia en 2, mínimo histórico, con todas las monedas de la lista cayendo entre -7.9% y -17.1% en 24 h.",
+    "BTC cerró por debajo de su modelo CVDD por primera vez en su historia y hay llamadas de margen generalizadas en la industria.",
+    "Las altcoins caen en bloque (DOGE -17%, SOL -14.5%), por lo que no hay una moneda aislada que justifique pausa específica; se aplica a nivel global."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T08:51:41+00:00",
-  "valido_hasta": "2026-12-05T11:51:41+00:00",
+  "generado": "2026-12-05T09:54:52+00:00",
+  "valido_hasta": "2026-12-05T12:54:52+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.0,
   "datos": {
     "miedo_codicia": 9,
-    "cambio_mercado_24h": -11.21,
-    "noticias_analizadas": 22,
+    "cambio_mercado_24h": -12.78,
+    "noticias_analizadas": 19,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -63,14 +61,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7280,
+    "input_tokens": 6862,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 636,
+    "output_tokens": 590,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
