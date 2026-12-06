@@ -1,23 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 8) tras una caída fuerte: la capitalización total baja -2.46% en 24 h y BTC acumula cerca de -26% en 7 días, con liquidaciones realizadas de unos 9.000 millones de dólares en dos días. Las noticias recientes sobre supuestas vulnerabilidades criptográficas causadas por IA generan incertidumbre, aunque OpenAI y Anthropic las han minimizado y no hay un hackeo confirmado ni una acción regulatoria contra una moneda concreta. No hay eventos macro de alto impacto en 24 h, así que se recomienda cautela (mitad de tamaño) en lugar de pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 8), con la capitalización total cayendo -3.5% en 24 h y BTC -25.7% en 7 días, tras pérdidas realizadas récord de unos 9.000 M$ en dos días. Las noticias recientes giran en torno a un debate sobre seguridad cuántica y riesgos de IA contra la criptografía, pero no hay un hackeo confirmado, ni acción regulatoria grave, ni evento macro de alto impacto en las próximas 24 h. Se elige cautela global por volatilidad y miedo extremo, reforzada en BTC y ETH, sin llegar a pausa porque no hay un riesgo concreto y grave.",
   "motivos": [
-    "Miedo extremo (índice 8) con tendencia de miedo sostenida durante la última semana.",
-    "Capitalización total en caída (-2.46% en 24 h) y BTC cerca de -26% en 7 días, con liquidaciones realizadas récord de unos 9.000 millones en dos días.",
-    "Incertidumbre por noticias sobre posibles debilidades criptográficas descubiertas con IA; las empresas implicadas las calificaron de no inmediatas.",
-    "No hay hackeo confirmado, acción regulatoria fuerte ni evento macro de alto impacto en las próximas 24 h, por lo que no se justifica pausa."
+    "Miedo extremo (índice 8) con tendencia a la baja durante la última semana.",
+    "Capitalización total -3.52% en 24 h y BTC -25.7% en 7 días; pérdidas realizadas récord de ~9.000 M$ en dos días.",
+    "Noticias sobre riesgos de seguridad cuántica/IA en criptografía: incertidumbre elevada, pero sin exploit ni ataque confirmado.",
+    "Sin eventos macro USD de alto impacto en 24 h; no hay motivo para pausa general.",
+    "Las demás monedas caen entre -15% y -25% en 7 días, pero sin situación anómala concreta; no se les aplica un modo más prudente individual."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-06T05:02:26+00:00",
-  "valido_hasta": "2026-12-06T08:02:26+00:00",
+  "generado": "2026-12-06T05:58:07+00:00",
+  "valido_hasta": "2026-12-06T08:58:07+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 8,
-    "cambio_mercado_24h": -2.46,
-    "noticias_analizadas": 10,
+    "cambio_mercado_24h": -3.52,
+    "noticias_analizadas": 9,
     "articulos_leidos": 7,
     "fuentes": {
       "CoinDesk": 25,
@@ -61,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5565,
+    "input_tokens": 5425,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 592,
+    "output_tokens": 749,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
