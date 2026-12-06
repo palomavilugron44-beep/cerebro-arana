@@ -1,25 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 8) tras una fuerte caída de BTC (-26% en 7 días) y liquidaciones récord de unos 9.000 M$ en dos días, aunque la capitalización total solo cae -2.14% en 24 h y no hay eventos macro de alto impacto en las próximas 24 h. Las noticias sobre supuestas brechas criptográficas por IA y el movimiento de coins antiguas han sido desmentidas o son ruido, y no hay un hackeo ni una acción regulatoria grave contra alguna moneda concreta. Se opta por cautela (mitad de tamaño en compras nuevas) por la volatilidad y el miedo extremo, sin llegar a pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 8) tras una caída fuerte: la capitalización total baja -2.46% en 24 h y BTC acumula cerca de -26% en 7 días, con liquidaciones realizadas de unos 9.000 millones de dólares en dos días. Las noticias recientes sobre supuestas vulnerabilidades criptográficas causadas por IA generan incertidumbre, aunque OpenAI y Anthropic las han minimizado y no hay un hackeo confirmado ni una acción regulatoria contra una moneda concreta. No hay eventos macro de alto impacto en 24 h, así que se recomienda cautela (mitad de tamaño) en lugar de pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 8 (Extreme Fear), con valores bajos durante toda la última semana.",
-    "BTC -26% en 7 días y pérdidas realizadas récord de unos 9.000 M$ en dos días: volatilidad y estrés de mercado elevados.",
-    "Noticias sobre vulnerabilidades criptográficas por IA: Anthropic y OpenAI indican que no son una amenaza inmediata y OpenAI lo desmiente; incertidumbre, no riesgo grave confirmado.",
-    "Sin eventos macro de alto impacto en las próximas 24 h y sin hackeo, halt ni acción regulatoria concreta contra las monedas operadas; la caída de capitalización (-2.14%) no alcanza el umbral de pausa.",
-    "Riesgo de Iran restringiendo retiros en exchanges cripto: noticia negativa relevante pero no grave para las monedas del bot."
+    "Miedo extremo (índice 8) con tendencia de miedo sostenida durante la última semana.",
+    "Capitalización total en caída (-2.46% en 24 h) y BTC cerca de -26% en 7 días, con liquidaciones realizadas récord de unos 9.000 millones en dos días.",
+    "Incertidumbre por noticias sobre posibles debilidades criptográficas descubiertas con IA; las empresas implicadas las calificaron de no inmediatas.",
+    "No hay hackeo confirmado, acción regulatoria fuerte ni evento macro de alto impacto en las próximas 24 h, por lo que no se justifica pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-06T03:57:31+00:00",
-  "valido_hasta": "2026-12-06T06:57:31+00:00",
+  "generado": "2026-12-06T05:02:26+00:00",
+  "valido_hasta": "2026-12-06T08:02:26+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 8,
-    "cambio_mercado_24h": -2.14,
-    "noticias_analizadas": 14,
-    "articulos_leidos": 8,
+    "cambio_mercado_24h": -2.46,
+    "noticias_analizadas": 10,
+    "articulos_leidos": 7,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
@@ -30,16 +29,6 @@
     "eventos_usd_24h": 0
   },
   "titulares": [
-    {
-      "titulo": "Bitcoin’s False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/bitcoins-false-satoshi-movement-scare-unravels-as-arkham-debunks-hack-claims/"
-    },
-    {
-      "titulo": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
-    },
     {
       "titulo": "Bitcoin Realized Losses Hit $5 Billion in a Single Day: Can BTC Recover?",
       "fuente": "NewsBTC",
@@ -59,17 +48,27 @@
       "titulo": "Anthropic and OpenAI Say AI-Found Flaws ‘Aren’t an Immediate Threat to the Public’",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/crypto-news/anthropic-and-openai-say-ai-found-flaws-arent-an-immediate-threat-to-the-public/"
+    },
+    {
+      "titulo": "Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/robert-kiyosaki-says-he-sold-all-his-crypto-after-ai-hack-warning/"
+    },
+    {
+      "titulo": "River Moves $1.4 Billion in Bitcoin as Whale Transfers Flood Trackers",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/river-moves-1-4-billion-in-bitcoin-as-whale-transfers-flood-trackers/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6332,
+    "input_tokens": 5565,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 698,
+    "output_tokens": 592,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
