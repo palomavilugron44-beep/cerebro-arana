@@ -1,25 +1,23 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado cripto viene de una caída muy brusca: BTC bajó hasta cerca de 40.782 USD y ha rebotado a unos 46.000 USD, con más de 2.800 millones en liquidaciones en 24 h y el índice Miedo/Codicia en Extreme Fear (8). Las noticias se centran en el temor a vulnerabilidades criptográficas por IA y computación cuántica, que Anthropic y OpenAI han calificado de \"no una amenaza inmediata\". No hay eventos macro de alto impacto en 24 h, ni hackeo, halt o acción regulatoria concreta contra las monedas operadas, así que no procede pausa; se recomienda cautela por la volatilidad y el miedo extremo.",
+  "resumen": "El mercado cripto está en miedo extremo (índice 8) tras una fuerte caída semanal: BTC llegó a caer cerca de 50.000 y luego a 40.782 según las noticias, con capitalización total en -20% semanal y liquidaciones récord de unos 2.800 millones de dólares en 24 h. Hoy hay un rebote de cerca del 5-7% en las monedas, pero la incertidumbre por el riesgo cuántico y las vulnerabilidades criptográficas reportadas por IA sigue muy alta. No hay un hackeo de exchange, una acción regulatoria grave ni un dato macro de alto impacto en las próximas 24 h, así que la decisión es cautela general y no pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en Extreme Fear (8) con tendencia a la baja en la última semana.",
-    "Caída de BTC hasta ~40.782 USD y liquidaciones de unos 2.800 M USD en 24 h: volatilidad fuerte.",
-    "Caída de 7 días de todas las monedas operadas entre -11% y -23%, con mercado oscilante.",
-    "Preocupación por vulnerabilidades criptográficas (IA/cuántica), calificada por OpenAI y Anthropic como no inmediata; no se identifica hackeo ni problema de seguridad de una red o exchange.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h.",
-    "Sin halt, depeg ni delist detectado en las monedas operadas."
+    "Miedo extremo (índice 8) con racha de caídas: 7 días entre 6 y 19 y capitalización total -20% en la semana.",
+    "Liquidaciones de unos 2.810 millones de dólares en 24 h tras el desplome de BTC, con rebote incierto del 5-7% hoy.",
+    "Incertidumbre por el riesgo cuántico y las debilidades criptográficas señaladas por IA, aunque los propios autores las minimizan como amenaza inmediata.",
+    "Sin eventos macro de alto impacto en 24 h y sin hackeo, exploit o acción regulatoria grave identificados, por lo que no se justifica pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-06T14:01:35+00:00",
-  "valido_hasta": "2026-12-06T17:01:35+00:00",
+  "generado": "2026-12-06T21:45:56+00:00",
+  "valido_hasta": "2026-12-07T00:45:56+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 8,
-    "cambio_mercado_24h": 3.79,
-    "noticias_analizadas": 18,
+    "cambio_mercado_24h": 3.4,
+    "noticias_analizadas": 20,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -32,45 +30,45 @@
   },
   "titulares": [
     {
+      "titulo": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
+    },
+    {
       "titulo": "Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/bitcoin-news/robert-kiyosaki-sells-crypto-ai-fears/"
     },
     {
-      "titulo": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
+      "titulo": "Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/john-deaton-says-bitcoin-etf-buyers-can-sue-over-crypto-fud/"
+      "link": "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/"
+    },
+    {
+      "titulo": "Here’s what happened in crypto today",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Payward wins conditional OCC approval for US national trust bank",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "titulo": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Bitcoin’s Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/bitcoins-liquidation-wave-coinbases-code-red-and-more-weekly-recap/"
-    },
-    {
-      "titulo": "Bitcoin Realized Losses Hit $5 Billion in a Single Day: Can BTC Recover?",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-losses-5-billion/"
-    },
-    {
-      "titulo": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/lawmakers-slam-cftc-over-new-sports-prediction-market-rule/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6787,
+    "input_tokens": 7030,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 649,
+    "output_tokens": 603,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
