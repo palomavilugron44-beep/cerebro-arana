@@ -1,25 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 8) tras una fuerte caída de BTC (-26.5% en 7 días) y la capitalización total cae -2.03% en 24 h, sin evento macro de alto impacto en las próximas 24 h. Las noticias dominantes son un debate sobre riesgo cuántico y supuestas vulnerabilidades criptográficas que los propios desarrolladores de IA han minimizado, además de movimientos de ballenas y presión sobre mineros, sin un hackeo ni una acción regulatoria grave contra una moneda concreta. Dado el miedo extremo y la volatilidad, se recomienda cautela general (mitad de tamaño) en lugar de pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 8) tras una fuerte caída de BTC (-26% en 7 días) y liquidaciones récord de unos 9.000 M$ en dos días, aunque la capitalización total solo cae -2.14% en 24 h y no hay eventos macro de alto impacto en las próximas 24 h. Las noticias sobre supuestas brechas criptográficas por IA y el movimiento de coins antiguas han sido desmentidas o son ruido, y no hay un hackeo ni una acción regulatoria grave contra alguna moneda concreta. Se opta por cautela (mitad de tamaño en compras nuevas) por la volatilidad y el miedo extremo, sin llegar a pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 8 (Extreme Fear), con tendencia de 7 días muy bajista.",
-    "BTC -26.5% y ETH -17.7% en 7 días; caída de capitalización total de -2.03% en 24 h.",
-    "Noticias sobre cuántica y criptografía con desmentidos de OpenAI y Anthropic: incertidumbre elevada pero sin amenaza confirmada ni exploit.",
-    "Sin eventos macro USD de alto impacto en las próximas 24 h, por lo que no se justifica pausa.",
-    "Caso MEXC (FinCEN) y restricciones de Irán son noticias negativas relevantes pero no graves ni dirigidas a las monedas operadas.",
-    "Sin señales de hackeo, halt, depeg o delist en las monedas del bot."
+    "Índice Miedo/Codicia en 8 (Extreme Fear), con valores bajos durante toda la última semana.",
+    "BTC -26% en 7 días y pérdidas realizadas récord de unos 9.000 M$ en dos días: volatilidad y estrés de mercado elevados.",
+    "Noticias sobre vulnerabilidades criptográficas por IA: Anthropic y OpenAI indican que no son una amenaza inmediata y OpenAI lo desmiente; incertidumbre, no riesgo grave confirmado.",
+    "Sin eventos macro de alto impacto en las próximas 24 h y sin hackeo, halt ni acción regulatoria concreta contra las monedas operadas; la caída de capitalización (-2.14%) no alcanza el umbral de pausa.",
+    "Riesgo de Iran restringiendo retiros en exchanges cripto: noticia negativa relevante pero no grave para las monedas del bot."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-06T02:16:10+00:00",
-  "valido_hasta": "2026-12-06T05:16:10+00:00",
+  "generado": "2026-12-06T03:57:31+00:00",
+  "valido_hasta": "2026-12-06T06:57:31+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 8,
-    "cambio_mercado_24h": -2.03,
-    "noticias_analizadas": 16,
+    "cambio_mercado_24h": -2.14,
+    "noticias_analizadas": 14,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -37,19 +36,19 @@
       "link": "https://news.bitcoin.com/featured/bitcoins-false-satoshi-movement-scare-unravels-as-arkham-debunks-hack-claims/"
     },
     {
-      "titulo": "Bitcoin Whale Who Bought Near $15K Dumps 502 BTC at the Crash Low",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/crypto-news/bitcoin-whale-bought-15k-dumps-502-btc-binance-crash/"
-    },
-    {
       "titulo": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
       "fuente": "CoinDesk",
       "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
     },
     {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Bitcoin Realized Losses Hit $5 Billion in a Single Day: Can BTC Recover?",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-losses-5-billion/"
+    },
+    {
+      "titulo": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/regulation-and-legal/lawmakers-slam-cftc-over-new-sports-prediction-market-rule/"
     },
     {
       "titulo": "Freeze Satoshi’s 1.1 Million BTC? Bitcoin’s Most Explosive Debate Intensifies",
@@ -63,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6528,
+    "input_tokens": 6332,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 653,
+    "output_tokens": 698,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
