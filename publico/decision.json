@@ -1,25 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 8) tras una caída fuerte: BTC cerca de 44.000 USD con -26% en 7 días y la capitalización total con -3.97% en 24 h, con pérdidas realizadas récord de unos 9.000 millones USD en dos días. No hay eventos macro de alto impacto en las próximas 24 h ni noticias de hackeo o acción regulatoria grave contra una moneda concreta, pero la volatilidad y el estrés del mercado justifican reducir el tamaño de nuevas compras. Se recomienda cautela global, sin pausa, porque la caída de 24 h no alcanza el umbral de -7%.",
+  "resumen": "El mercado está en miedo extremo (índice 8) tras una caída fuerte: la capitalización total cae un 3.95% en 24 h y BTC acumula cerca de -26% en 7 días, con pérdidas realizadas récord de unos 9.000 millones de dólares en dos días. No hay eventos macro de alto impacto en 24 h ni un exploit confirmado; las noticias sobre vulnerabilidades criptográficas han sido aclaradas por OpenAI y Anthropic como no inminentes. Dado el miedo extremo y la volatilidad, se recomienda cautela global (mitad de tamaño) sin pausar, al no existir un riesgo grave e inmediato.",
   "motivos": [
-    "Índice Miedo/Codicia en 8 (Extreme Fear) y lectura de 7 días baja (6-19), indicando miedo extremo sostenido.",
-    "Capitalización total -3.97% en 24 h y BTC -26% en 7 días con pérdidas realizadas récord (~9.000 M USD en dos días): volatilidad fuerte.",
-    "Minería con hashprice mínimo histórico (<20 USD/PH/s/día) y noticias sobre presión vendedora, pero sin evento de seguridad o regulatorio grave concreto.",
-    "Sin eventos macro USD de alto impacto en 24 h; la caída de 24 h no llega al umbral de pausa (-7%).",
-    "Noticias regulatorias (CFTC sobre mercados de predicción) y de computación cuántica son de impacto limitado y no concretan riesgo para las monedas operadas."
+    "Índice Miedo/Codicia en 8 (Extreme Fear) y en niveles bajos durante toda la última semana.",
+    "Caída de la capitalización total del -3.95% en 24 h y de BTC cerca del -26% en 7 días, con pérdidas realizadas récord (unos 9.000 M$ en dos días).",
+    "Hashprice minero en mínimos históricos, presión vendedora adicional en el sector.",
+    "Sin eventos macro de alto impacto en las próximas 24 h y sin exploit o problema de seguridad confirmado; la noticia sobre vulnerabilidades criptográficas fue desmentida como amenaza inmediata por OpenAI y Anthropic.",
+    "No hay anomalías en monedas concretas (sin halt, depeg ni delist), por lo que no se aplican restricciones por moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-06T08:52:23+00:00",
-  "valido_hasta": "2026-12-06T11:52:23+00:00",
+  "generado": "2026-12-06T09:53:51+00:00",
+  "valido_hasta": "2026-12-06T12:53:51+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 8,
-    "cambio_mercado_24h": -3.97,
-    "noticias_analizadas": 12,
-    "articulos_leidos": 7,
+    "cambio_mercado_24h": -3.95,
+    "noticias_analizadas": 13,
+    "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
@@ -30,6 +30,11 @@
     "eventos_usd_24h": 0
   },
   "titulares": [
+    {
+      "titulo": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/regulation-and-legal/john-deaton-says-bitcoin-etf-buyers-can-sue-over-crypto-fud/"
+    },
     {
       "titulo": "Bitcoin Realized Losses Hit $5 Billion in a Single Day: Can BTC Recover?",
       "fuente": "NewsBTC",
@@ -48,28 +53,23 @@
     {
       "titulo": "Bitcoin Miners Face Record Pressure With Hashprice Below $20",
       "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-mining/bitcoin-miners-hashprice-below-20/"
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-miners-hashprice-below-20/"
     },
     {
       "titulo": "Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/featured/robert-kiyosaki-says-he-sold-all-his-crypto-after-ai-hack-warning/"
-    },
-    {
-      "titulo": "River Moves $1.4 Billion in Bitcoin as Whale Transfers Flood Trackers",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/river-moves-1-4-billion-in-bitcoin-as-whale-transfers-flood-trackers/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5771,
+    "input_tokens": 6097,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 659,
+    "output_tokens": 650,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
