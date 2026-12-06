@@ -1,25 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado cripto cae con fuerza: capitalización total -7.67% en 24 h, BTC cerca de 40-42K USD tras liquidaciones de 4.340 millones y miedo extremo (índice 9). Las noticias sobre computación cuántica y criptografía generan incertidumbre, pero no hay hackeo, acción regulatoria grave ni evento macro de alto impacto en las próximas 24 h. Dado que la caída es brusca pero no alcanza el umbral de pausa, se recomienda cautela general (mitad de tamaño) en lugar de pausar.",
+  "resumen": "El mercado está en miedo extremo (índice 8) tras una caída de la capitalización total del -6.07% en 24 h, con liquidaciones de 4.340 millones de dólares y BTC cerca de 40.000-43.000 USD. Las noticias sobre computación cuántica y criptografía (Anthropic/OpenAI) son alarmistas pero sin impacto concreto demostrado, y no hay eventos macro de alto impacto en las próximas 24 h. Se recomienda cautela general (mitad de tamaño) por volatilidad y miedo extremo, sin llegar a pausa porque no hay hackeo, medida regulatoria grave ni dato macro inminente.",
   "motivos": [
-    "Capitalización total -7.67% en 24 h con liquidaciones de 4.340 millones de USD: caída brusca, aunque sin llegar a la pausa automática (-7% con noticias de liquidaciones se considera grave, por lo que la decisión está en el límite).",
-    "Miedo extremo (índice 9) con tendencia bajista de 7 días en todas las monedas (-16% a -27%).",
-    "Incertidumbre por noticias sobre amenazas cuánticas y fallos criptográficos descubiertos por IA, sin impacto concreto confirmado en redes.",
-    "Iran restringe retiros bancarios en 8 exchanges cripto: noticia negativa relevante pero no grave para Binance ni para las monedas operadas.",
-    "Sin eventos macro de alto impacto USD en las próximas 24 h; no hay motivo para pausa por macro.",
-    "Ninguna moneda muestra anomalía (halt, depeg, delist) ni incidente de seguridad confirmado; la caída es generalizada, no específica de una moneda."
+    "Índice Miedo/Codicia en 8 (Extreme Fear) y en mínimos recientes, con caída de capitalización total de -6.07% en 24 h.",
+    "Liquidaciones de 4.340 millones de dólares en 24 h; BTC ha perdido cerca de un tercio en 7 días y ha tocado mínimos de 40.782 USD.",
+    "Todas las monedas vigiladas caen entre -15% y -27% en 7 días, lo que indica volatilidad fuerte.",
+    "Noticias negativas relevantes (retiros restringidos en exchanges iraníes, retraso de FinCEN a MEXC) pero no graves ni dirigidas directamente a las monedas operadas.",
+    "Titulares sobre riesgos cuánticos y falsas alarmas de hackeo (caso Satoshi) desmentidos o no confirmados; no se aplica pausa por ruido.",
+    "Sin eventos macro USD de alto impacto en las próximas 24 h."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-05T23:43:23+00:00",
-  "valido_hasta": "2026-12-06T02:43:23+00:00",
+  "generado": "2026-12-06T01:05:14+00:00",
+  "valido_hasta": "2026-12-06T04:05:14+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 9,
-    "cambio_mercado_24h": -7.67,
-    "noticias_analizadas": 19,
+    "miedo_codicia": 8,
+    "cambio_mercado_24h": -6.07,
+    "noticias_analizadas": 18,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -63,14 +63,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6962,
+    "input_tokens": 6849,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 683,
+    "output_tokens": 695,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
