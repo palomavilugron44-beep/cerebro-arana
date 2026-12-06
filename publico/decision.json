@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 8) tras una fuerte caída: BTC ha bajado cerca de un 24% en 7 días y la capitalización total cae un 3.54% en 24 h, con pérdidas realizadas récord de unos 9.000 millones de dólares en dos días. No hay un evento de seguridad confirmado ni acción regulatoria grave, y los titulares sobre vulnerabilidades criptográficas han sido desmentidos en parte por OpenAI y Anthropic. Dado el entorno de volatilidad y miedo extremo, se recomienda cautela (mitad de tamaño en compras nuevas) sin pausar el bot.",
+  "resumen": "El mercado está en miedo extremo (índice 8) tras una fuerte liquidación de BTC: el precio cayó a unos 50.855 USD con más de 2.800 M$ liquidados en 24 h, y la capitalización total cayó un 2,71% en 24 h. Las noticias giran en torno a temores de seguridad criptográfica por IA y computación cuántica, que los propios Anthropic y OpenAI han matizado como no inminentes, y no hay eventos macro de alto impacto en 24 h. Dado el contexto de volatilidad y miedo extremo, pero sin una amenaza concreta y grave que justifique pausar, se recomienda cautela general.",
   "motivos": [
-    "Miedo extremo (índice 8) con tendencia a la baja sostenida en la última semana.",
-    "Capitalización total -3.54% en 24 h y BTC con -24.1% en 7 días; volatilidad elevada.",
-    "Pérdidas realizadas récord (~9.000 M USD en dos días), indicador de venta de pánico.",
-    "Preocupación por vulnerabilidades criptográficas: OpenAI y Anthropic afirman que no suponen una amenaza inmediata, por lo que no se justifica pausa.",
-    "Sin eventos macro de alto impacto en las próximas 24 h; no hay halt, depeg ni incidente de seguridad confirmado."
+    "Miedo extremo (índice 8) con caídas de BTC de alrededor del -23% en 7 días y liquidaciones récord de más de 2.800 M$ en 24 h.",
+    "Capitalización total en -2,71% en 24 h: volatilidad elevada, aunque no llega al umbral de caída brusca de -7% para pausa.",
+    "Noticias sobre vulnerabilidades criptográficas por IA y cuántica: Anthropic y OpenAI indican que no suponen una amenaza inmediata, por lo que no hay un exploit concreto en una red o exchange.",
+    "Sin eventos macro de alto impacto USD en las próximas 24 h.",
+    "No hay señales de halt, depeg, delist ni acción regulatoria grave contra alguna de las monedas operadas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-06T10:53:46+00:00",
-  "valido_hasta": "2026-12-06T13:53:46+00:00",
+  "generado": "2026-12-06T11:49:17+00:00",
+  "valido_hasta": "2026-12-06T14:49:17+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 8,
-    "cambio_mercado_24h": -3.54,
-    "noticias_analizadas": 14,
+    "cambio_mercado_24h": -2.71,
+    "noticias_analizadas": 16,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -31,6 +31,11 @@
   },
   "titulares": [
     {
+      "titulo": "Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/robert-kiyosaki-sells-crypto-ai-fears/"
+    },
+    {
       "titulo": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/regulation-and-legal/john-deaton-says-bitcoin-etf-buyers-can-sue-over-crypto-fud/"
@@ -41,6 +46,11 @@
       "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
+      "titulo": "Bitcoin’s Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/bitcoins-liquidation-wave-coinbases-code-red-and-more-weekly-recap/"
+    },
+    {
       "titulo": "Bitcoin Realized Losses Hit $5 Billion in a Single Day: Can BTC Recover?",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-losses-5-billion/"
@@ -49,27 +59,17 @@
       "titulo": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/regulation-and-legal/lawmakers-slam-cftc-over-new-sports-prediction-market-rule/"
-    },
-    {
-      "titulo": "Crypto OTC Agreements: Protecting Yourself Before Sending Funds or Tokens",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/crypto-otc-agreements-protecting-yourself-before-sending-funds-or-tokens/"
-    },
-    {
-      "titulo": "Bitcoin Miners Face Record Pressure With Hashprice Below $20",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-miners-hashprice-below-20/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6223,
+    "input_tokens": 6532,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 588,
+    "output_tokens": 626,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
