@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 8) tras una fuerte liquidación de BTC: el precio cayó a unos 50.855 USD con más de 2.800 M$ liquidados en 24 h, y la capitalización total cayó un 2,71% en 24 h. Las noticias giran en torno a temores de seguridad criptográfica por IA y computación cuántica, que los propios Anthropic y OpenAI han matizado como no inminentes, y no hay eventos macro de alto impacto en 24 h. Dado el contexto de volatilidad y miedo extremo, pero sin una amenaza concreta y grave que justifique pausar, se recomienda cautela general.",
+  "resumen": "El mercado sigue en miedo extremo (índice 8) tras una fuerte caída de BTC hasta unos 50.855 USD con más de 2.800 M$ en liquidaciones en 24 h, y el BTC cotiza ahora en torno a 46.700 USD con -23% en 7 días. El rebote de 24 h (+1,1% en capitalización) no cambia el contexto de alta volatilidad ni la incertidumbre sobre riesgos cripto (vulnerabilidades criptográficas y narrativa de computación cuántica/IA), aunque las noticias sobre esas vulnerabilidades han sido desmentidas parcialmente por Anthropic y OpenAI. No hay evento macro de alto impacto en 24 h ni indicios de hackeo, halt o problema de exchange, por lo que no procede pausa.",
   "motivos": [
-    "Miedo extremo (índice 8) con caídas de BTC de alrededor del -23% en 7 días y liquidaciones récord de más de 2.800 M$ en 24 h.",
-    "Capitalización total en -2,71% en 24 h: volatilidad elevada, aunque no llega al umbral de caída brusca de -7% para pausa.",
-    "Noticias sobre vulnerabilidades criptográficas por IA y cuántica: Anthropic y OpenAI indican que no suponen una amenaza inmediata, por lo que no hay un exploit concreto en una red o exchange.",
-    "Sin eventos macro de alto impacto USD en las próximas 24 h.",
-    "No hay señales de halt, depeg, delist ni acción regulatoria grave contra alguna de las monedas operadas."
+    "Índice Miedo/Codicia en Extreme Fear (8) y en niveles bajos durante toda la última semana.",
+    "Caída reciente fuerte: BTC cerca de 50.855 USD con más de 2.800 M$ liquidados en 24 h y caídas de 7 días de entre -11% y -23% en todas las monedas vigiladas.",
+    "Volatilidad elevada y narrativa de riesgo cripto (vulnerabilidades criptográficas, computación cuántica/IA) que genera incertidumbre, sin constituir un riesgo grave confirmado.",
+    "No hay eventos macro de alto impacto en las próximas 24 h ni pruebas de hackeo, halt, depeg o acción regulatoria grave contra una moneda concreta.",
+    "Las noticias de vulnerabilidades han sido matizadas por Anthropic y OpenAI como no 'amenaza inmediata', lo que reduce el riesgo de pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-06T11:49:17+00:00",
-  "valido_hasta": "2026-12-06T14:49:17+00:00",
+  "generado": "2026-12-06T12:56:56+00:00",
+  "valido_hasta": "2026-12-06T15:56:56+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 8,
-    "cambio_mercado_24h": -2.71,
-    "noticias_analizadas": 16,
+    "cambio_mercado_24h": 1.13,
+    "noticias_analizadas": 17,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -62,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6532,
+    "input_tokens": 6643,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 626,
+    "output_tokens": 738,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
