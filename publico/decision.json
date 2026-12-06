@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 8) tras una caída fuerte: la capitalización total cae un 3.95% en 24 h y BTC acumula cerca de -26% en 7 días, con pérdidas realizadas récord de unos 9.000 millones de dólares en dos días. No hay eventos macro de alto impacto en 24 h ni un exploit confirmado; las noticias sobre vulnerabilidades criptográficas han sido aclaradas por OpenAI y Anthropic como no inminentes. Dado el miedo extremo y la volatilidad, se recomienda cautela global (mitad de tamaño) sin pausar, al no existir un riesgo grave e inmediato.",
+  "resumen": "El mercado está en miedo extremo (índice 8) tras una fuerte caída: BTC ha bajado cerca de un 24% en 7 días y la capitalización total cae un 3.54% en 24 h, con pérdidas realizadas récord de unos 9.000 millones de dólares en dos días. No hay un evento de seguridad confirmado ni acción regulatoria grave, y los titulares sobre vulnerabilidades criptográficas han sido desmentidos en parte por OpenAI y Anthropic. Dado el entorno de volatilidad y miedo extremo, se recomienda cautela (mitad de tamaño en compras nuevas) sin pausar el bot.",
   "motivos": [
-    "Índice Miedo/Codicia en 8 (Extreme Fear) y en niveles bajos durante toda la última semana.",
-    "Caída de la capitalización total del -3.95% en 24 h y de BTC cerca del -26% en 7 días, con pérdidas realizadas récord (unos 9.000 M$ en dos días).",
-    "Hashprice minero en mínimos históricos, presión vendedora adicional en el sector.",
-    "Sin eventos macro de alto impacto en las próximas 24 h y sin exploit o problema de seguridad confirmado; la noticia sobre vulnerabilidades criptográficas fue desmentida como amenaza inmediata por OpenAI y Anthropic.",
-    "No hay anomalías en monedas concretas (sin halt, depeg ni delist), por lo que no se aplican restricciones por moneda."
+    "Miedo extremo (índice 8) con tendencia a la baja sostenida en la última semana.",
+    "Capitalización total -3.54% en 24 h y BTC con -24.1% en 7 días; volatilidad elevada.",
+    "Pérdidas realizadas récord (~9.000 M USD en dos días), indicador de venta de pánico.",
+    "Preocupación por vulnerabilidades criptográficas: OpenAI y Anthropic afirman que no suponen una amenaza inmediata, por lo que no se justifica pausa.",
+    "Sin eventos macro de alto impacto en las próximas 24 h; no hay halt, depeg ni incidente de seguridad confirmado."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-06T09:53:51+00:00",
-  "valido_hasta": "2026-12-06T12:53:51+00:00",
+  "generado": "2026-12-06T10:53:46+00:00",
+  "valido_hasta": "2026-12-06T13:53:46+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 8,
-    "cambio_mercado_24h": -3.95,
-    "noticias_analizadas": 13,
+    "cambio_mercado_24h": -3.54,
+    "noticias_analizadas": 14,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -34,6 +34,11 @@
       "titulo": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/regulation-and-legal/john-deaton-says-bitcoin-etf-buyers-can-sue-over-crypto-fud/"
+    },
+    {
+      "titulo": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "titulo": "Bitcoin Realized Losses Hit $5 Billion in a Single Day: Can BTC Recover?",
@@ -54,22 +59,17 @@
       "titulo": "Bitcoin Miners Face Record Pressure With Hashprice Below $20",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-miners-hashprice-below-20/"
-    },
-    {
-      "titulo": "Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/robert-kiyosaki-says-he-sold-all-his-crypto-after-ai-hack-warning/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6097,
+    "input_tokens": 6223,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 650,
+    "output_tokens": 588,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
