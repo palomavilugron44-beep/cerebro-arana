@@ -1,25 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado sigue en miedo extremo (índice 6) tras una caída fuerte de la semana: BTC -21% en 7 días y el total de capitalización ha perdido más de un 20%, aunque hoy rebota (+2.46% total, BTC +6.3% en 24 h). Las noticias dominantes son el temor por amenazas cuánticas y una vulnerabilidad de la curva BN254 señalada por la Ethereum Foundation, que afectan a la confianza general pero no son un hackeo activo de Binance ni de una moneda concreta. No hay eventos macro de alto impacto en 24 h, así que se opta por cautela (mitad de tamaño) por volatilidad y miedo extremo, sin pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 6) tras una caída de aproximadamente 22% semanal en BTC y ETFs con salidas récord, con el BTC cerca de mínimos de casi tres años por el pánico sobre la seguridad cuántica y de IA. Hoy la capitalización cae un 2.4% en 24 h, pero el precio rebota y no hay señal de colapso en curso ni hackeo confirmado de una red o exchange. Hay evento macro de alto impacto (decisión de la Fed el 8-9 de diciembre con IPC), que está dentro de las próximas 24 h, por lo que procede cautela general, no pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 6 (Extreme Fear) y la mayoría de los últimos 7 días en miedo extremo o alto.",
-    "Caída semanal fuerte: BTC -21.14%, ETH -11.17%, LTC -18.44%, XRP -16.45% en 7 días.",
-    "Volatilidad elevada: rebotes de +4% a +9% en 24 h tras la caída, con BVIV en máximos históricos según CoinDesk.",
-    "Incertidumbre por noticias de amenazas cuánticas y la vulnerabilidad BN254 (Tornado Cash), negativas pero sin afectar directamente a las monedas operadas.",
-    "No hay datos macro de alto impacto en las próximas 24 h, y no hay señales de hackeo, halt, delist ni acción regulatoria grave contra Binance o las monedas listadas."
+    "Índice Miedo/Codicia en 6 (Extreme Fear), con caída de BTC cercana a -21% en 7 días y salidas récord de ETFs de BTC (1.8 mil millones de dólares en una semana).",
+    "Decisión de tipos de la Fed y datos de IPC de EE. UU. previstos para el 8-9 de diciembre, dentro de las próximas 24 h (evento macro importante, no de los de pausa por estar fuera de la ventana de 2-3 h).",
+    "Incertidumbre por el pánico sobre amenazas cuánticas y de IA a la criptografía, con ventas de tesorerías de BTC, aunque sin hackeo confirmado ni anomalía en ninguna moneda.",
+    "La capitalización cae un 2.4% en 24 h, sin llegar al umbral de -7% que justificaría pausa; no hay halts, depegs ni deslistados."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-07T03:17:38+00:00",
-  "valido_hasta": "2026-12-07T06:17:38+00:00",
+  "generado": "2026-12-07T15:00:48+00:00",
+  "valido_hasta": "2026-12-07T18:00:48+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 6,
-    "cambio_mercado_24h": 2.46,
-    "noticias_analizadas": 14,
-    "articulos_leidos": 5,
+    "cambio_mercado_24h": -2.4,
+    "noticias_analizadas": 31,
+    "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
@@ -31,45 +30,45 @@
   },
   "titulares": [
     {
-      "titulo": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+      "titulo": "Live updates: Modest bounce for bitcoin as markets brace for Fed rate hike",
       "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
+      "link": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
     },
     {
-      "titulo": "Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/"
+      "titulo": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead"
     },
     {
-      "titulo": "Saylor Signals Another Bitcoin Buy and Clarifies Coin Freeze Stance",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/crypto-news/saylor-signals-another-bitcoin-buy-and-clarifies-coin-freeze-stance/"
+      "titulo": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
+      "titulo": "Bitcoin Options Still Favor Downside Protection Near $47,000",
       "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/altcoin-news/will-xrp-recover-maple-loans/"
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-options-downside-protection/"
     },
     {
-      "titulo": "This Week in Crypto Law (December 6, 2026)",
+      "titulo": "Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/this-week-in-crypto-law-december-6-2026/"
+      "link": "https://news.bitcoin.com/finance/trump-demands-giant-rate-cut-as-cme-fedwatch-signals-100-hike-odds/"
     },
     {
-      "titulo": "Bitcoin’s Mayer Multiple Revisits 2022 Terra-Luna Crisis Levels",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/bitcoins-mayer-multiple-revisits-2022-terra-luna-crisis-levels/"
+      "titulo": "Here’s what happened in crypto today",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5514,
+    "input_tokens": 8204,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 674,
+    "output_tokens": 663,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
