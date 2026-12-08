@@ -1,29 +1,29 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 7) tras una fuerte caída de la semana pasada: BTC llegó a ~40.952 USD y la capitalización total bajó un 3,32% en 24 h, con liquidaciones récord. Existe un rebote parcial y no hay eventos macro de alto impacto en las próximas 24 h, pero la incertidumbre por el riesgo cuántico/criptográfico y la volatilidad siguen elevadas. Se elige cautela global (compras a mitad de tamaño) y no pausa, porque no hay un hackeo confirmado de la red ni una acción regulatoria grave contra una moneda concreta.",
+  "resumen": "El mercado está en miedo extremo (índice 7) tras una fuerte caída semanal (BTC -24% en 7 días) y una capitalización total que cayó -5.08% en 24 h, aunque BTC ya rebotó cerca de 17% desde su mínimo. Hay una decisión de la Fed (subida de tasas ya descontada) en las próximas horas, un evento macro de alto impacto que cae dentro de la ventana de 24 h. No hay señales de hackeo o problema de seguridad que afecte a las monedas operadas, ni halt, depeg o delist, así que no se justifica pausa general.",
   "motivos": [
-    "Índice Miedo/Codicia en 7 (Extreme Fear), con valores de 6 a 13 en los últimos 7 días.",
-    "Capitalización total -3,32% en 24 h tras liquidaciones de 5.600 M$ el fin de semana y caída de BTC desde ~60.000 a ~41.000 USD en pocos días.",
-    "Preocupación por riesgo criptográfico (IA/cuántica) que afecta a BTC y ETH (advertencias sobre Tornado Cash y BN254/BLS12-381), pero sin brecha confirmada en ninguna red del bot.",
-    "Sin eventos económicos USD de alto impacto en 24 h; el FOMC mencionado en noticias no figura como evento dentro de ese plazo en los datos.",
-    "Ninguna moneda muestra halt, depeg ni delist; no hay motivo para medidas específicas por moneda."
+    "Índice Miedo/Codicia en 7 (Extreme Fear) con caídas de 7 días de -14% a -24% en todas las monedas operadas.",
+    "Capitalización total -5.08% en 24 h y reunión de la Fed en curso con posible subida de tasas (evento macro importante dentro de 24 h).",
+    "Liquidaciones largas récord en Binance y pérdidas realizadas elevadas: volatilidad y riesgo de nuevas caídas, pero sin caída brusca de -7% que justifique pausa.",
+    "Noticias negativas (sanciones UE contra KuCoin, debate sobre computación cuántica) relevantes pero no graves y sin afectar a las monedas del bot directamente.",
+    "No hay halt, depeg, delist ni exploit que afecte a las monedas operadas; la estrategia ya tiene stop a 3 ATR."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-08T04:13:57+00:00",
-  "valido_hasta": "2026-12-08T07:13:57+00:00",
+  "generado": "2026-12-08T16:33:01+00:00",
+  "valido_hasta": "2026-12-08T19:33:01+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 7,
-    "cambio_mercado_24h": -3.32,
-    "noticias_analizadas": 42,
+    "cambio_mercado_24h": -5.08,
+    "noticias_analizadas": 48,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 36,
+      "Decrypt": 0,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -31,45 +31,45 @@
   },
   "titulares": [
     {
-      "titulo": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each"
-    },
-    {
-      "titulo": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero"
-    },
-    {
-      "titulo": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records"
-    },
-    {
-      "titulo": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets"
-    },
-    {
-      "titulo": "The Stupidest Bitcoin Sell-Off Is a Dire Warning to the Whole World",
+      "titulo": "Bitcoin Price Rebounds 17% as Traders Brace for Fed Decision and Inflation Data",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/opinion-and-analysis/stupidest-bitcoin-sell-off-dire-warning-whole-world/"
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-rebounds-17-as-traders-brace-for-fed-decision-and-inflation-data/"
+    },
+    {
+      "titulo": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions"
+    },
+    {
+      "titulo": "Live updates: Bitcoin slips as quantum upgrade debated, markets brace for Fed rate hike",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
+    },
+    {
+      "titulo": "KuCoin Faces Potential EU Wide Ban Under New Russia Sanctions",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/crypto-news/kucoin-eu-sanctions/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9310,
+    "input_tokens": 9235,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 658,
+    "output_tokens": 635,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
