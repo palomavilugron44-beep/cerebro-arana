@@ -1,28 +1,29 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 6) tras una caída de aproximadamente 22% semanal en BTC y ETFs con salidas récord, con el BTC cerca de mínimos de casi tres años por el pánico sobre la seguridad cuántica y de IA. Hoy la capitalización cae un 2.4% en 24 h, pero el precio rebota y no hay señal de colapso en curso ni hackeo confirmado de una red o exchange. Hay evento macro de alto impacto (decisión de la Fed el 8-9 de diciembre con IPC), que está dentro de las próximas 24 h, por lo que procede cautela general, no pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 7) tras una fuerte caída de la semana pasada: BTC llegó a ~40.952 USD y la capitalización total bajó un 3,32% en 24 h, con liquidaciones récord. Existe un rebote parcial y no hay eventos macro de alto impacto en las próximas 24 h, pero la incertidumbre por el riesgo cuántico/criptográfico y la volatilidad siguen elevadas. Se elige cautela global (compras a mitad de tamaño) y no pausa, porque no hay un hackeo confirmado de la red ni una acción regulatoria grave contra una moneda concreta.",
   "motivos": [
-    "Índice Miedo/Codicia en 6 (Extreme Fear), con caída de BTC cercana a -21% en 7 días y salidas récord de ETFs de BTC (1.8 mil millones de dólares en una semana).",
-    "Decisión de tipos de la Fed y datos de IPC de EE. UU. previstos para el 8-9 de diciembre, dentro de las próximas 24 h (evento macro importante, no de los de pausa por estar fuera de la ventana de 2-3 h).",
-    "Incertidumbre por el pánico sobre amenazas cuánticas y de IA a la criptografía, con ventas de tesorerías de BTC, aunque sin hackeo confirmado ni anomalía en ninguna moneda.",
-    "La capitalización cae un 2.4% en 24 h, sin llegar al umbral de -7% que justificaría pausa; no hay halts, depegs ni deslistados."
+    "Índice Miedo/Codicia en 7 (Extreme Fear), con valores de 6 a 13 en los últimos 7 días.",
+    "Capitalización total -3,32% en 24 h tras liquidaciones de 5.600 M$ el fin de semana y caída de BTC desde ~60.000 a ~41.000 USD en pocos días.",
+    "Preocupación por riesgo criptográfico (IA/cuántica) que afecta a BTC y ETH (advertencias sobre Tornado Cash y BN254/BLS12-381), pero sin brecha confirmada en ninguna red del bot.",
+    "Sin eventos económicos USD de alto impacto en 24 h; el FOMC mencionado en noticias no figura como evento dentro de ese plazo en los datos.",
+    "Ninguna moneda muestra halt, depeg ni delist; no hay motivo para medidas específicas por moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-07T15:00:48+00:00",
-  "valido_hasta": "2026-12-07T18:00:48+00:00",
+  "generado": "2026-12-08T04:13:57+00:00",
+  "valido_hasta": "2026-12-08T07:13:57+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 6,
-    "cambio_mercado_24h": -2.4,
-    "noticias_analizadas": 31,
+    "miedo_codicia": 7,
+    "cambio_mercado_24h": -3.32,
+    "noticias_analizadas": 42,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 37,
+      "Decrypt": 36,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -30,45 +31,45 @@
   },
   "titulares": [
     {
-      "titulo": "Live updates: Modest bounce for bitcoin as markets brace for Fed rate hike",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
-    },
-    {
-      "titulo": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead"
-    },
-    {
-      "titulo": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+      "titulo": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin Options Still Favor Downside Protection Near $47,000",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-options-downside-protection/"
+      "titulo": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each"
     },
     {
-      "titulo": "Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds",
+      "titulo": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero"
+    },
+    {
+      "titulo": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records"
+    },
+    {
+      "titulo": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets"
+    },
+    {
+      "titulo": "The Stupidest Bitcoin Sell-Off Is a Dire Warning to the Whole World",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/finance/trump-demands-giant-rate-cut-as-cme-fedwatch-signals-100-hike-odds/"
-    },
-    {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://news.bitcoin.com/opinion-and-analysis/stupidest-bitcoin-sell-off-dire-warning-whole-world/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8204,
+    "input_tokens": 9310,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 663,
+    "output_tokens": 658,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
