@@ -1,75 +1,74 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 7) tras una fuerte caída semanal (BTC -24% en 7 días) y una capitalización total que cayó -5.08% en 24 h, aunque BTC ya rebotó cerca de 17% desde su mínimo. Hay una decisión de la Fed (subida de tasas ya descontada) en las próximas horas, un evento macro de alto impacto que cae dentro de la ventana de 24 h. No hay señales de hackeo o problema de seguridad que afecte a las monedas operadas, ni halt, depeg o delist, así que no se justifica pausa general.",
+  "resumen": "El mercado está en miedo extremo (índice 5) tras una fuerte caída de BTC (-20% en 7 días) hasta mínimos desde enero de 2024, con la capitalización total en -2.06% en 24 h. Hay un evento macro de alto impacto en menos de 24 h (FOMC con subida de tipos prevista al 4.25%, a las 19:00 UTC), lo que justifica cautela pero no pausa, ya que no hay un hackeo, una acción regulatoria grave ni una caída de -7% en 24 h. Las noticias de criptografía cuántica y de IA son preocupantes pero no concretas ni inmediatas.",
   "motivos": [
-    "Índice Miedo/Codicia en 7 (Extreme Fear) con caídas de 7 días de -14% a -24% en todas las monedas operadas.",
-    "Capitalización total -5.08% en 24 h y reunión de la Fed en curso con posible subida de tasas (evento macro importante dentro de 24 h).",
-    "Liquidaciones largas récord en Binance y pérdidas realizadas elevadas: volatilidad y riesgo de nuevas caídas, pero sin caída brusca de -7% que justifique pausa.",
-    "Noticias negativas (sanciones UE contra KuCoin, debate sobre computación cuántica) relevantes pero no graves y sin afectar a las monedas del bot directamente.",
-    "No hay halt, depeg, delist ni exploit que afecte a las monedas operadas; la estrategia ya tiene stop a 3 ATR."
+    "Índice Miedo/Codicia en 5 (Extreme Fear) y BTC en -20% en 7 días, con mínimos desde enero de 2024.",
+    "FOMC con subida de tipos esperada (95% de probabilidad según CME FedWatch) a las 19:00 UTC, dentro de las próximas 24 h pero no en las próximas 2-3 h.",
+    "La capitalización total cae -2.06% en 24 h, por debajo del umbral de -7% que justificaría pausa.",
+    "No hay hackeo, halt, depeg, delist ni acción regulatoria grave contra una moneda concreta; las noticias de riesgo cuántico y de IA son inciertas y no inmediatas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-08T16:33:01+00:00",
-  "valido_hasta": "2026-12-08T19:33:01+00:00",
+  "generado": "2026-12-09T02:28:12+00:00",
+  "valido_hasta": "2026-12-09T05:28:12+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 7,
-    "cambio_mercado_24h": -5.08,
-    "noticias_analizadas": 48,
+    "miedo_codicia": 5,
+    "cambio_mercado_24h": -2.06,
+    "noticias_analizadas": 38,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 0,
+      "Decrypt": 37,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
-    "eventos_usd_24h": 0
+    "eventos_usd_24h": 4
   },
   "titulares": [
     {
-      "titulo": "Bitcoin Price Rebounds 17% as Traders Brace for Fed Decision and Inflation Data",
+      "titulo": "Bitcoin Price Battles $48K Resistance as Quantum Fears Give Way to Fed Jitters",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-rebounds-17-as-traders-brace-for-fed-decision-and-inflation-data/"
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-battles-48k-resistance-as-quantum-fears-give-way-to-fed-jitters/"
     },
     {
-      "titulo": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+      "titulo": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+      "titulo": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect"
+    },
+    {
+      "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+      "titulo": "Bitrue Calls Bitcoin Price Bottom at $40.8K, Sees $55K by March 2027",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/price-predictions/bitrue-calls-bitcoin-price-bottom-40-8k-sees-55k-march-2027/"
+    },
+    {
+      "titulo": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
       "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions"
-    },
-    {
-      "titulo": "Live updates: Bitcoin slips as quantum upgrade debated, markets brace for Fed rate hike",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
-    },
-    {
-      "titulo": "KuCoin Faces Potential EU Wide Ban Under New Russia Sanctions",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/crypto-news/kucoin-eu-sanctions/"
+      "link": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9235,
+    "input_tokens": 9187,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 635,
+    "output_tokens": 591,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
