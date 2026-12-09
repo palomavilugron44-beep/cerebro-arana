@@ -1,23 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 5) tras una fuerte caída de BTC (-20% en 7 días) hasta mínimos desde enero de 2024, con la capitalización total en -2.06% en 24 h. Hay un evento macro de alto impacto en menos de 24 h (FOMC con subida de tipos prevista al 4.25%, a las 19:00 UTC), lo que justifica cautela pero no pausa, ya que no hay un hackeo, una acción regulatoria grave ni una caída de -7% en 24 h. Las noticias de criptografía cuántica y de IA son preocupantes pero no concretas ni inmediatas.",
+  "resumen": "El mercado está en miedo extremo (índice 5) tras una caída semanal fuerte: BTC -15% y el resto de monedas entre -9% y -18% en 7 días, aunque hoy hay rebote (+3.5% en capitalización total). Hay un evento macro de alto impacto en menos de 3 horas (decisión de tipos de la Fed a las 19:00 UTC, con subida de 25 pb ampliamente descontada) y el IPC de EE. UU. mañana a las 13:30 UTC, lo que justifica prudencia sin llegar a pausa. No hay señales de hackeo ni de anomalía en una moneda concreta.",
   "motivos": [
-    "Índice Miedo/Codicia en 5 (Extreme Fear) y BTC en -20% en 7 días, con mínimos desde enero de 2024.",
-    "FOMC con subida de tipos esperada (95% de probabilidad según CME FedWatch) a las 19:00 UTC, dentro de las próximas 24 h pero no en las próximas 2-3 h.",
-    "La capitalización total cae -2.06% en 24 h, por debajo del umbral de -7% que justificaría pausa.",
-    "No hay hackeo, halt, depeg, delist ni acción regulatoria grave contra una moneda concreta; las noticias de riesgo cuántico y de IA son inciertas y no inmediatas."
+    "Índice Miedo/Codicia en 5 (Extreme Fear), con caída de 7 días en todas las monedas operadas.",
+    "Decisión de tipos de la Fed a las 19:00 UTC (subida de 25 pb esperada) y dato de IPC de EE. UU. al día siguiente: evento macro importante en menos de 24 h.",
+    "Volatilidad elevada (rebotes de +4-9% en 24 h tras caídas semanales), con incertidumbre sobre si hay un suelo.",
+    "No hay riesgo grave y concreto (ni hackeo, ni halt/depeg, ni acción regulatoria fuerte, ni caída de -7% en 24 h): no justifica pausa.",
+    "Las noticias sobre computación cuántica y flujos a Binance son preocupaciones relevantes pero no graves a día de hoy."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-09T02:28:12+00:00",
-  "valido_hasta": "2026-12-09T05:28:12+00:00",
+  "generado": "2026-12-09T16:23:18+00:00",
+  "valido_hasta": "2026-12-09T19:23:18+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 5,
-    "cambio_mercado_24h": -2.06,
-    "noticias_analizadas": 38,
+    "cambio_mercado_24h": 3.56,
+    "noticias_analizadas": 48,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -26,49 +27,49 @@
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
-    "eventos_usd_24h": 4
+    "eventos_usd_24h": 8
   },
   "titulares": [
     {
-      "titulo": "Bitcoin Price Battles $48K Resistance as Quantum Fears Give Way to Fed Jitters",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-battles-48k-resistance-as-quantum-fears-give-way-to-fed-jitters/"
-    },
-    {
-      "titulo": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect"
-    },
-    {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Bitrue Calls Bitcoin Price Bottom at $40.8K, Sees $55K by March 2027",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/price-predictions/bitrue-calls-bitcoin-price-bottom-40-8k-sees-55k-march-2027/"
-    },
-    {
-      "titulo": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
+      "titulo": "Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert",
       "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027"
+      "link": "https://www.coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert"
+    },
+    {
+      "titulo": "Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-fed-rate-hikes-2027/"
+    },
+    {
+      "titulo": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook"
+    },
+    {
+      "titulo": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Bitcoin Price Holds $47K as Trump Aide Emails Fed Before Rate Hike",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-trump-aide-harp-emails-fed-rate-hike/"
+    },
+    {
+      "titulo": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9187,
+    "input_tokens": 9621,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 591,
+    "output_tokens": 640,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
