@@ -2,7 +2,9 @@
   "ultimo_resumen": "2026-12-09",
   "huella": {
     "modo": "cautela",
-    "monedas": {},
+    "monedas": {
+      "SOLUSDT": "pausa"
+    },
     "alerta": ""
   }
 }

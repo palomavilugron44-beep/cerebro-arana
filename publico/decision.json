@@ -1,74 +1,81 @@
 {
   "modo": "cautela",
-  "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 5) tras la subida de tipos de 25 pb de la Fed, que el BTC no logró sostener por encima de 50.000 USD, con liquidaciones de 471 M USD en 24 h. Hay un dato de IPC de alto impacto a las 13:30 UTC de hoy, dentro de las próximas 2-3 horas, lo que justifica cautela general. La capitalización total cae solo -0.7% en 24 h, así que no se cumple el umbral de pausa; no se detectan hackeos, halts ni acciones regulatorias graves contra las monedas operadas.",
+  "monedas": {
+    "SOLUSDT": {
+      "modo": "pausa",
+      "motivo": "Caída de -7.34% en 24 h y -16.11% en 7 d; situación de mercado bajista acusada, sin nuevas compras hasta que se estabilice.",
+      "multiplicador_riesgo": 0.0
+    }
+  },
+  "resumen": "El mercado está en miedo extremo (índice 5) tras una caída de la capitalización total del -7.42% en 24 h, provocada por un IPC de EE. UU. del 3.7% y una subida de tipos de 25 pb de la Fed con perspectiva más restrictiva para 2027, con unos 528 M$ en liquidaciones. Eso encaja con el criterio de cautela (miedo extremo, volatilidad fuerte y evento macro ya ocurrido), pero no con pausa, porque no hay evento macro inminente en las próximas horas ni una situación anómala de la moneda. SOL cae más que el resto (-7.34% en 24 h y -16.11% en 7 d), así que la mantengo en pausa para evitar compras en su caída.",
   "motivos": [
-    "Índice Miedo/Codicia en 5 (Extreme Fear) y sostenido en niveles bajos durante la última semana.",
-    "Publicación de IPC de EE. UU. a las 13:30 UTC (core m/m previsto 0.2% vs 0.3% anterior), dato macro de alto impacto en las próximas horas.",
-    "Tras la subida de tipos de la Fed el BTC cayó por debajo de 50.000 USD con liquidaciones de 471 M USD; BNB, BTC y SOL acumulan caídas de 7 días entre -13% y -20%.",
-    "Capitalización total -0.7% en 24 h: caída no suficiente para pausa; no hay hackeo, halt, depeg ni acción regulatoria grave identificada en las noticias."
+    "Índice Miedo/Codicia en 5 (miedo extremo) y capitalización total -7.42% en 24 h.",
+    "Subida de tipos de 25 pb de la Fed e IPC de 3.7% ya publicados; no hay eventos macro de alto impacto en las próximas 24 h.",
+    "Noticias sobre hackeos (Nestlé, Binance) y riesgo cuántico, sin afectar directamente a las monedas operadas ni a su liquidez.",
+    "SOL con la peor caída de la lista (-7.34% en 24 h, -16.11% en 7 d); se pausan compras nuevas en esa moneda.",
+    "Los riesgos concretos graves (hackeo a exchange, moneda anómala o evento macro inminente) no se confirman en los datos."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-10T06:45:40+00:00",
-  "valido_hasta": "2026-12-10T09:45:40+00:00",
+  "generado": "2026-12-10T23:58:31+00:00",
+  "valido_hasta": "2026-12-11T02:58:31+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 5,
-    "cambio_mercado_24h": -0.7,
-    "noticias_analizadas": 27,
+    "cambio_mercado_24h": -7.42,
+    "noticias_analizadas": 51,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 0,
+      "Decrypt": 37,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
-    "eventos_usd_24h": 4
+    "eventos_usd_24h": 0
   },
   "titulares": [
     {
-      "titulo": "Bitcoin Price Slips Below $50K After Fed Rate Hike as Crypto Liquidations Top $471M",
+      "titulo": "Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/"
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/"
     },
     {
-      "titulo": "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report"
-    },
-    {
-      "titulo": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+      "titulo": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Fed raises rates by 25 basis points, projects further hikes in 2027",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Washington Only Wants to Regulate the Crypto It Can Freeze",
+      "titulo": "Food and Beverage Giant Nestle Confirms Data Breach as Hackers Demand $80M in Crypto",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/opinion-and-analysis/washington-only-wants-to-regulate-the-crypto-it-can-freeze/"
+      "link": "https://news.bitcoin.com/security/nestle-confirms-data-breach-hackers-demand-80m-crypto/"
     },
     {
-      "titulo": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork"
+      "titulo": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
+    },
+    {
+      "titulo": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7948,
+    "input_tokens": 9366,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 605,
+    "output_tokens": 735,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
