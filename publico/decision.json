@@ -1,75 +1,74 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 5) tras una caída semanal fuerte: BTC -15% y el resto de monedas entre -9% y -18% en 7 días, aunque hoy hay rebote (+3.5% en capitalización total). Hay un evento macro de alto impacto en menos de 3 horas (decisión de tipos de la Fed a las 19:00 UTC, con subida de 25 pb ampliamente descontada) y el IPC de EE. UU. mañana a las 13:30 UTC, lo que justifica prudencia sin llegar a pausa. No hay señales de hackeo ni de anomalía en una moneda concreta.",
+  "resumen": "El mercado está en miedo extremo (índice 5) tras la subida de tipos de 25 pb de la Fed, que el BTC no logró sostener por encima de 50.000 USD, con liquidaciones de 471 M USD en 24 h. Hay un dato de IPC de alto impacto a las 13:30 UTC de hoy, dentro de las próximas 2-3 horas, lo que justifica cautela general. La capitalización total cae solo -0.7% en 24 h, así que no se cumple el umbral de pausa; no se detectan hackeos, halts ni acciones regulatorias graves contra las monedas operadas.",
   "motivos": [
-    "Índice Miedo/Codicia en 5 (Extreme Fear), con caída de 7 días en todas las monedas operadas.",
-    "Decisión de tipos de la Fed a las 19:00 UTC (subida de 25 pb esperada) y dato de IPC de EE. UU. al día siguiente: evento macro importante en menos de 24 h.",
-    "Volatilidad elevada (rebotes de +4-9% en 24 h tras caídas semanales), con incertidumbre sobre si hay un suelo.",
-    "No hay riesgo grave y concreto (ni hackeo, ni halt/depeg, ni acción regulatoria fuerte, ni caída de -7% en 24 h): no justifica pausa.",
-    "Las noticias sobre computación cuántica y flujos a Binance son preocupaciones relevantes pero no graves a día de hoy."
+    "Índice Miedo/Codicia en 5 (Extreme Fear) y sostenido en niveles bajos durante la última semana.",
+    "Publicación de IPC de EE. UU. a las 13:30 UTC (core m/m previsto 0.2% vs 0.3% anterior), dato macro de alto impacto en las próximas horas.",
+    "Tras la subida de tipos de la Fed el BTC cayó por debajo de 50.000 USD con liquidaciones de 471 M USD; BNB, BTC y SOL acumulan caídas de 7 días entre -13% y -20%.",
+    "Capitalización total -0.7% en 24 h: caída no suficiente para pausa; no hay hackeo, halt, depeg ni acción regulatoria grave identificada en las noticias."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-09T16:23:18+00:00",
-  "valido_hasta": "2026-12-09T19:23:18+00:00",
+  "generado": "2026-12-10T06:45:40+00:00",
+  "valido_hasta": "2026-12-10T09:45:40+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 5,
-    "cambio_mercado_24h": 3.56,
-    "noticias_analizadas": 48,
+    "cambio_mercado_24h": -0.7,
+    "noticias_analizadas": 27,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 37,
+      "Decrypt": 0,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
-    "eventos_usd_24h": 8
+    "eventos_usd_24h": 4
   },
   "titulares": [
     {
-      "titulo": "Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert"
-    },
-    {
-      "titulo": "Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-fed-rate-hikes-2027/"
-    },
-    {
-      "titulo": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook"
-    },
-    {
-      "titulo": "Bitcoin’s realized price fell for a month before crash to $40.8K",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Bitcoin Price Holds $47K as Trump Aide Emails Fed Before Rate Hike",
+      "titulo": "Bitcoin Price Slips Below $50K After Fed Rate Hike as Crypto Liquidations Top $471M",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-trump-aide-harp-emails-fed-rate-hike/"
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/"
     },
     {
-      "titulo": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k"
+      "titulo": "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report"
+    },
+    {
+      "titulo": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Washington Only Wants to Regulate the Crypto It Can Freeze",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/opinion-and-analysis/washington-only-wants-to-regulate-the-crypto-it-can-freeze/"
+    },
+    {
+      "titulo": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9621,
+    "input_tokens": 7948,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 640,
+    "output_tokens": 605,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
