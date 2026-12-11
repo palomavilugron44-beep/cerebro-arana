@@ -1,30 +1,24 @@
 {
   "modo": "cautela",
-  "monedas": {
-    "SOLUSDT": {
-      "modo": "pausa",
-      "motivo": "Caída de -7.34% en 24 h y -16.11% en 7 d; situación de mercado bajista acusada, sin nuevas compras hasta que se estabilice.",
-      "multiplicador_riesgo": 0.0
-    }
-  },
-  "resumen": "El mercado está en miedo extremo (índice 5) tras una caída de la capitalización total del -7.42% en 24 h, provocada por un IPC de EE. UU. del 3.7% y una subida de tipos de 25 pb de la Fed con perspectiva más restrictiva para 2027, con unos 528 M$ en liquidaciones. Eso encaja con el criterio de cautela (miedo extremo, volatilidad fuerte y evento macro ya ocurrido), pero no con pausa, porque no hay evento macro inminente en las próximas horas ni una situación anómala de la moneda. SOL cae más que el resto (-7.34% en 24 h y -16.11% en 7 d), así que la mantengo en pausa para evitar compras en su caída.",
+  "monedas": {},
+  "resumen": "El mercado está en caída con miedo extremo (índice 5) y la capitalización total cae -6.19% en 24 h, tras la subida de tipos de la Fed y un fuerte sell-off bursátil. No hay un evento macro de alto impacto en las próximas 24 h ni un hackeo o problema de exchange que justifique una pausa, aunque sí hay un riesgo de seguridad en wallets Ledger (Taproot) que afecta a BTC en particular. Se recomienda cautela general, sin pausa, dejando que el stop de la estrategia gestione el riesgo.",
   "motivos": [
-    "Índice Miedo/Codicia en 5 (miedo extremo) y capitalización total -7.42% en 24 h.",
-    "Subida de tipos de 25 pb de la Fed e IPC de 3.7% ya publicados; no hay eventos macro de alto impacto en las próximas 24 h.",
-    "Noticias sobre hackeos (Nestlé, Binance) y riesgo cuántico, sin afectar directamente a las monedas operadas ni a su liquidez.",
-    "SOL con la peor caída de la lista (-7.34% en 24 h, -16.11% en 7 d); se pausan compras nuevas en esa moneda.",
-    "Los riesgos concretos graves (hackeo a exchange, moneda anómala o evento macro inminente) no se confirman en los datos."
+    "Miedo extremo (índice 5) con capitalización total -6.19% en 24 h y BTC cerca de un récord de pérdidas semanales consecutivas.",
+    "Subida de tipos de la Fed (4%-4.25%) y caída bursátil de 2.3 billones de dólares generan volatilidad y presión sobre cripto.",
+    "Sin eventos macro USD de alto impacto en las próximas 24 h, por lo que no se activa pausa.",
+    "Vulnerabilidad Taproot en wallets Ledger antiguas: riesgo de seguridad para BTC en custodia propia, pero no de la red ni de Binance, y no justifica pausar el bot.",
+    "Caídas de 6-17% en 7 días en la mayoría de monedas, con LTC como excepción positiva; se aplica cautela global, sin reglas específicas por moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-10T23:58:31+00:00",
-  "valido_hasta": "2026-12-11T02:58:31+00:00",
+  "generado": "2026-12-11T14:51:32+00:00",
+  "valido_hasta": "2026-12-11T17:51:32+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 5,
-    "cambio_mercado_24h": -7.42,
-    "noticias_analizadas": 51,
+    "cambio_mercado_24h": -6.19,
+    "noticias_analizadas": 39,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -37,45 +31,45 @@
   },
   "titulares": [
     {
-      "titulo": "Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/"
-    },
-    {
-      "titulo": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Food and Beverage Giant Nestle Confirms Data Breach as Hackers Demand $80M in Crypto",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/security/nestle-confirms-data-breach-hackers-demand-80m-crypto/"
-    },
-    {
-      "titulo": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+      "titulo": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
       "fuente": "Decrypt",
-      "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
+      "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads"
     },
     {
-      "titulo": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance"
+      "titulo": "Quidax Becomes Nigeria’s First Fully Registered Digital Assets Exchange",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/press-releases/quidax-becomes-nigerias-first-fully-registered-digital-assets-exchange/"
+    },
+    {
+      "titulo": "Here’s what happened in crypto today",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Bitcoin Price Slides to $46K as Trump Says Fed Is ‘Killing the Market’",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-46k-trump-fed-killing-the-market-dow-1587/"
+    },
+    {
+      "titulo": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"
+    },
+    {
+      "titulo": "Ledger says Bitcoin Taproot flaw was patched in November",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9366,
+    "input_tokens": 9060,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 735,
+    "output_tokens": 619,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
