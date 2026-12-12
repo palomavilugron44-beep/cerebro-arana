@@ -1,25 +1,26 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en caída con miedo extremo (índice 5) y la capitalización total cae -6.19% en 24 h, tras la subida de tipos de la Fed y un fuerte sell-off bursátil. No hay un evento macro de alto impacto en las próximas 24 h ni un hackeo o problema de exchange que justifique una pausa, aunque sí hay un riesgo de seguridad en wallets Ledger (Taproot) que afecta a BTC en particular. Se recomienda cautela general, sin pausa, dejando que el stop de la estrategia gestione el riesgo.",
+  "resumen": "El mercado está en miedo extremo (índice 7) con la capitalización total cayendo un -1.72% en 24 h y BTC habiendo tocado mínimos de casi dos años tras una subida de tipos de la Fed. Las noticias son negativas pero no graves: un fallo de clave en Taproot que afecta a wallets de Ledger y una demanda contra cajeros de Bitcoin en Baltimore, sin hackeo de exchange ni acción regulatoria fuerte contra una moneda concreta. Por la incertidumbre elevada conviene reducir a la mitad el tamaño de las nuevas compras, sin pausar el bot.",
   "motivos": [
-    "Miedo extremo (índice 5) con capitalización total -6.19% en 24 h y BTC cerca de un récord de pérdidas semanales consecutivas.",
-    "Subida de tipos de la Fed (4%-4.25%) y caída bursátil de 2.3 billones de dólares generan volatilidad y presión sobre cripto.",
-    "Sin eventos macro USD de alto impacto en las próximas 24 h, por lo que no se activa pausa.",
-    "Vulnerabilidad Taproot en wallets Ledger antiguas: riesgo de seguridad para BTC en custodia propia, pero no de la red ni de Binance, y no justifica pausar el bot.",
-    "Caídas de 6-17% en 7 días en la mayoría de monedas, con LTC como excepción positiva; se aplica cautela global, sin reglas específicas por moneda."
+    "Índice Miedo/Codicia en 7 (Extreme Fear) y en zona de miedo durante toda la última semana.",
+    "BTC cayó de 61.500 a 40.832 USD desde el 30 de nov. y tras la subida de tipos de la Fed el 10 de dic. cayó un 7%; el rebote actual es frágil.",
+    "Capitalización total -1.72% en 24 h, sin llegar al umbral de -7% que justificaría pausa.",
+    "Vulnerabilidad de clave privada en Taproot que afecta a wallets de Ledger (riesgo de seguridad, no de exchange ni de una moneda del bot).",
+    "Demanda de Baltimore contra operadores de cajeros de Bitcoin: noticia negativa relevante pero no grave para las monedas operadas.",
+    "Sin eventos macro de alto impacto en las próximas 24 h."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-11T14:51:32+00:00",
-  "valido_hasta": "2026-12-11T17:51:32+00:00",
+  "generado": "2026-12-12T07:36:00+00:00",
+  "valido_hasta": "2026-12-12T10:36:00+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 5,
-    "cambio_mercado_24h": -6.19,
-    "noticias_analizadas": 39,
-    "articulos_leidos": 8,
+    "miedo_codicia": 7,
+    "cambio_mercado_24h": -1.72,
+    "noticias_analizadas": 14,
+    "articulos_leidos": 6,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
@@ -31,45 +32,45 @@
   },
   "titulares": [
     {
-      "titulo": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads"
-    },
-    {
-      "titulo": "Quidax Becomes Nigeria’s First Fully Registered Digital Assets Exchange",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/press-releases/quidax-becomes-nigerias-first-fully-registered-digital-assets-exchange/"
-    },
-    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin Price Slides to $46K as Trump Says Fed Is ‘Killing the Market’",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-46k-trump-fed-killing-the-market-dow-1587/"
-    },
-    {
-      "titulo": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"
-    },
-    {
-      "titulo": "Ledger says Bitcoin Taproot flaw was patched in November",
+      "titulo": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Baltimore Sues Bitcoin ATM Operators Bitstop and Express BTM Over Alleged Scam Profits",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/regulation-and-legal/baltimore-sues-bitcoin-atm-operators-bitstop-express-btm-alleged-scam-profits/"
+    },
+    {
+      "titulo": "Bitcoin Mining Revenue Hits Historic Low, Raising Fears of Fresh BTC Sell-Off",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/mining/bitcoin-mining-revenue-hits-historic-low-raising-fears-fresh-btc-sell-off/"
+    },
+    {
+      "titulo": "Coinbase Scores Major Legal Victory as Washington Judge Rejects $4M Staking Fine",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/regulation-and-legal/coinbase-scores-major-legal-victory-washington-judge-rejects-4m-staking-fine/"
+    },
+    {
+      "titulo": "Bitcoin Reclaims $47K: Scaramucci Sees $30Ks, TD Cowen Cuts Target 34%",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-47k-scaramucci-low-30000s-td-cowen-104k/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9060,
+    "input_tokens": 5635,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 619,
+    "output_tokens": 649,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
