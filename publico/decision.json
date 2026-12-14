@@ -1,75 +1,74 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 6) tras una caída fuerte de BTC la semana anterior (-22.5% entre el 30 de noviembre y el 6 de diciembre) y una capitalización total que cae un 5.17% en 24 h. Hoy no hay eventos macro de alto impacto en 24 h, y el BTC se ha recuperado algo hasta unos 47-48k USD. El riesgo es elevado pero no hay hackeo, acción regulatoria grave ni anomalía de moneda, así que se recomienda cautela global (compras a mitad de tamaño) y no una pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 6) con la capitalización total cayendo -3.81% en 24 h y BTC bajo 47K tras nueve semanas perdedoras, con liquidaciones de unos 177 M$. Hay un dato macro de impacto alto (PPI de EE. UU.) previsto para mañana 13:30 UTC, dentro de las próximas 24 h, lo que justifica cautela general. No hay un hackeo que afecte directamente a estas redes ni una medida regulatoria grave contra las monedas operadas, así que no se justifica pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 6 (Extreme Fear) y en zona de miedo casi todos los días de la última semana.",
-    "Capitalización total cripto -5.17% en 24 h; BTC sufrió un desplome semanal de -22.5% y las pérdidas realizadas están en máximos.",
-    "Preocupación por computación cuántica y riesgo de seguridad (incidentes de Ledger y 'lost bitcoin' movidos), pero sin hackeo confirmado a una red o exchange de los que opera el bot.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no hay motivo para pausa macro.",
-    "Ninguna moneda muestra situación anómala (halt, depeg o delist); SOL y BNB tienen caídas semanales moderadas, sin caída extrema que justifique un trato específico."
+    "Índice Miedo/Codicia en 6 (Extreme Fear) y capitalización total -3.81% en 24 h con liquidaciones cercanas a 177 M$.",
+    "Publicación del PPI (Core PPI y PPI m/m) el 15 de diciembre a las 13:30 UTC, evento macro importante dentro de las próximas 24 h.",
+    "Brecha de seguridad de Microsoft IIS (NemesIIS/IIS2Bleed) que afectó a Etherscan; es un incidente de terceros sin impacto directo documentado en ETH ni en el resto de monedas operadas.",
+    "Ninguna moneda muestra anomalía (halt, depeg o delist); el caso de BitMart y las noticias regulatorias de stablecoins no son riesgos graves para los pares operados."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-14T04:57:35+00:00",
-  "valido_hasta": "2026-12-14T07:57:35+00:00",
+  "generado": "2026-12-14T22:16:48+00:00",
+  "valido_hasta": "2026-12-15T01:16:48+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 6,
-    "cambio_mercado_24h": -5.17,
-    "noticias_analizadas": 17,
-    "articulos_leidos": 7,
+    "cambio_mercado_24h": -3.81,
+    "noticias_analizadas": 44,
+    "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 37,
+      "Decrypt": 38,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
-    "eventos_usd_24h": 0
+    "eventos_usd_24h": 2
   },
   "titulares": [
     {
-      "titulo": "Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally",
+      "titulo": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government"
+    },
+    {
+      "titulo": "Morning Minute: Washington Turns AI on the Hackers",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers"
+    },
+    {
+      "titulo": "Bitcoin Price Slides Below $47K as Analyst Identifies $40K as Potential Support",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-gains-2-6-in-turbulent-week-as-zcash-reverses-quantum-scare-rally/"
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-slides-below-47k-analyst-identifies-40k-potential-support/"
     },
     {
-      "titulo": "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-spot-volume/"
+      "titulo": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators"
     },
     {
-      "titulo": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-ftx-collapse/"
-    },
-    {
-      "titulo": "Bitcoin Creator Satoshi May Be Ripple’s Schwartz, Cardano’s Hoskinson Says",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/bitcoin-creator-satoshi-may-be-ripples-schwartz-cardanos-hoskinson-says/"
-    },
-    {
-      "titulo": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-sopr-bear-market-losses/"
-    },
-    {
-      "titulo": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+      "titulo": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6560,
+    "input_tokens": 9410,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 634,
+    "output_tokens": 604,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
