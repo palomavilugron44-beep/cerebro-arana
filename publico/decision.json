@@ -1,25 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 7) con la capitalización total cayendo un 2.58% en 24 h y BTC cerca de 47.700 USD tras una semana muy dura, aunque la caída de hoy no alcanza el umbral de pausa. No hay eventos macro de alto impacto en las próximas 24 h. Se recomienda cautela global; no hay riesgo concreto y grave que justifique pausar.",
+  "resumen": "El mercado está en miedo extremo (índice 6) tras una caída fuerte de BTC la semana anterior (-22.5% entre el 30 de noviembre y el 6 de diciembre) y una capitalización total que cae un 5.17% en 24 h. Hoy no hay eventos macro de alto impacto en 24 h, y el BTC se ha recuperado algo hasta unos 47-48k USD. El riesgo es elevado pero no hay hackeo, acción regulatoria grave ni anomalía de moneda, así que se recomienda cautela global (compras a mitad de tamaño) y no una pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 7 (Extreme Fear), con lecturas de 5-7 durante la última semana.",
-    "Capitalización total -2.58% en 24 h, por debajo del umbral de -7% para pausa.",
-    "Flujos negativos en ETFs de BTC y aumento de posiciones cortas de hedge funds en CME, indicando incertidumbre.",
-    "Hackeo de Hylo en Solana (~9.86M USD) afecta a un protocolo DeFi concreto, no a la red SOL ni a la moneda SOLUSDT en sí; se evalúa como riesgo no grave para el par.",
-    "Sin eventos macro de alto impacto en las próximas 24 h."
+    "Índice Miedo/Codicia en 6 (Extreme Fear) y en zona de miedo casi todos los días de la última semana.",
+    "Capitalización total cripto -5.17% en 24 h; BTC sufrió un desplome semanal de -22.5% y las pérdidas realizadas están en máximos.",
+    "Preocupación por computación cuántica y riesgo de seguridad (incidentes de Ledger y 'lost bitcoin' movidos), pero sin hackeo confirmado a una red o exchange de los que opera el bot.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no hay motivo para pausa macro.",
+    "Ninguna moneda muestra situación anómala (halt, depeg o delist); SOL y BNB tienen caídas semanales moderadas, sin caída extrema que justifique un trato específico."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-13T13:08:54+00:00",
-  "valido_hasta": "2026-12-13T16:08:54+00:00",
+  "generado": "2026-12-14T04:57:35+00:00",
+  "valido_hasta": "2026-12-14T07:57:35+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 7,
-    "cambio_mercado_24h": -2.58,
-    "noticias_analizadas": 15,
-    "articulos_leidos": 8,
+    "miedo_codicia": 6,
+    "cambio_mercado_24h": -5.17,
+    "noticias_analizadas": 17,
+    "articulos_leidos": 7,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
@@ -31,45 +31,45 @@
   },
   "titulares": [
     {
-      "titulo": "Bitcoin’s Quantum Defense, Polymarket Sues Utah, and More – Weekly Recap",
+      "titulo": "Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/bitcoins-quantum-defense-polymarket-sues-utah-and-more-weekly-recap/"
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-gains-2-6-in-turbulent-week-as-zcash-reverses-quantum-scare-rally/"
     },
     {
-      "titulo": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying?",
+      "titulo": "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means",
       "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-below-50000/"
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-spot-volume/"
     },
     {
-      "titulo": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "titulo": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-ftx-collapse/"
+    },
+    {
+      "titulo": "Bitcoin Creator Satoshi May Be Ripple’s Schwartz, Cardano’s Hoskinson Says",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/bitcoin-creator-satoshi-may-be-ripples-schwartz-cardanos-hoskinson-says/"
+    },
+    {
+      "titulo": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-sopr-bear-market-losses/"
+    },
+    {
+      "titulo": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Bitcoin Selling Pressure Eases? Short Term Holder Inflows Drop 77%",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-short-term-holders/"
-    },
-    {
-      "titulo": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/"
-    },
-    {
-      "titulo": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6324,
+    "input_tokens": 6560,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 516,
+    "output_tokens": 634,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
