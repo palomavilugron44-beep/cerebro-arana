@@ -1,28 +1,29 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 6) con la capitalización total cayendo -3.81% en 24 h y BTC bajo 47K tras nueve semanas perdedoras, con liquidaciones de unos 177 M$. Hay un dato macro de impacto alto (PPI de EE. UU.) previsto para mañana 13:30 UTC, dentro de las próximas 24 h, lo que justifica cautela general. No hay un hackeo que afecte directamente a estas redes ni una medida regulatoria grave contra las monedas operadas, así que no se justifica pausa.",
+  "resumen": "El mercado cripto cae con fuerza (capitalización -6.41% en 24 h) y el índice Miedo/Codicia está en Extreme Fear (5), con BTC perdiendo los 45.000 USD tras un endurecimiento de la Fed y un dólar fuerte. Hay además un evento macro de alto impacto (ventas minoristas de EE. UU.) en menos de 24 h, lo que justifica prudencia, aunque no hay un riesgo grave e inmediato como un hackeo de una red o una caída de más del 7% con liquidaciones en curso. Por ello se recomienda modo cautela global, sin pausa ni alerta sobre posiciones.",
   "motivos": [
-    "Índice Miedo/Codicia en 6 (Extreme Fear) y capitalización total -3.81% en 24 h con liquidaciones cercanas a 177 M$.",
-    "Publicación del PPI (Core PPI y PPI m/m) el 15 de diciembre a las 13:30 UTC, evento macro importante dentro de las próximas 24 h.",
-    "Brecha de seguridad de Microsoft IIS (NemesIIS/IIS2Bleed) que afectó a Etherscan; es un incidente de terceros sin impacto directo documentado en ETH ni en el resto de monedas operadas.",
-    "Ninguna moneda muestra anomalía (halt, depeg o delist); el caso de BitMart y las noticias regulatorias de stablecoins no son riesgos graves para los pares operados."
+    "Miedo extremo (índice 5) con caída de la capitalización total de -6.41% en 24 h, por debajo del umbral de pausa de -7%.",
+    "Evento macro de alto impacto (Core Retail Sales y Retail Sales m/m de EE. UU.) el 16 de diciembre a las 13:30 UTC, dentro de las próximas 24 h pero fuera de la ventana de 2-3 h de pausa.",
+    "Contexto de presión bajista: Fed con sesgo hawkish, dólar fuerte y salidas de ETF de bitcoin, con BTC bajo 45.000 USD.",
+    "Los hackeos de 2026 (récord de 9.6B USD) y el problema de claves de Ledger no afectan directamente a las monedas operadas ni a una red concreta, por lo que no justifican pausa.",
+    "Las monedas muestran caídas similares (-1% a -5.6% en 24 h) sin anomalías individuales como halt, depeg o delist, por lo que no se requieren restricciones por moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-14T22:16:48+00:00",
-  "valido_hasta": "2026-12-15T01:16:48+00:00",
+  "generado": "2026-12-15T16:39:38+00:00",
+  "valido_hasta": "2026-12-15T19:39:38+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 6,
-    "cambio_mercado_24h": -3.81,
-    "noticias_analizadas": 44,
+    "miedo_codicia": 5,
+    "cambio_mercado_24h": -6.41,
+    "noticias_analizadas": 39,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
       "Cointelegraph": 30,
-      "Decrypt": 38,
+      "Decrypt": 37,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -30,45 +31,45 @@
   },
   "titulares": [
     {
-      "titulo": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
+      "titulo": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
       "fuente": "Decrypt",
-      "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government"
+      "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto"
     },
     {
-      "titulo": "Morning Minute: Washington Turns AI on the Hackers",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers"
-    },
-    {
-      "titulo": "Bitcoin Price Slides Below $47K as Analyst Identifies $40K as Potential Support",
+      "titulo": "Bitcoin Price Sinks Below $44K as $145M in Bets Vanish Within Minutes",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-slides-below-47k-analyst-identifies-40k-potential-support/"
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-below-45k-as-145m-wipeout-puts-40-832-low-in-play/"
     },
     {
-      "titulo": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators"
+      "titulo": "Chainlink Takes $30 Trillion in NYSE Market Data Onchain",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/blockchain/chainlink-takes-30-trillion-nyse-market-data-onchain/"
     },
     {
-      "titulo": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+      "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+      "titulo": "XRP Price Sinks to $0.73 as Whale Shifts $41.8M to a Fresh Wallet",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/finance/xrp-price-sinks-to-0-73-as-whale-shifts-41-8m-to-a-fresh-wallet/"
+    },
+    {
+      "titulo": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9410,
+    "input_tokens": 9161,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 604,
+    "output_tokens": 712,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
