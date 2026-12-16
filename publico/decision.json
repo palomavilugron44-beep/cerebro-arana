@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 6 (Extreme Fear) y la capitalización total cae un 1.45% en 24 h, con BTC por debajo de 45.000 USD tras perder gran parte del rebote de diciembre. Hay un evento macro de impacto alto (Retail Sales de EE. UU.) a las 13:30 UTC, dentro de las próximas 24 h pero no en las próximas 2-3 horas, así que no justifica pausa. No hay hackeo, acción regulatoria grave ni caída brusca del mercado, por lo que se opta por cautela global, no pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 6) tras una caída de la capitalización total del -6.2% en 24 h, con BTC cerca de 42.700 USD y salidas de ETFs de unos 782 M USD en cuatro sesiones. Hay expectativas de subidas de tipos (Fed, UK, Japón) y no hay eventos macro de alto impacto en USD en las próximas 24 h. No hay hackeo, regulación ni anomalía de moneda que justifique pausa, pero la volatilidad y el riesgo bajista son lo bastante elevados para reducir el tamaño de las compras nuevas.",
   "motivos": [
-    "Miedo extremo (índice 6) con racha de miedo durante la última semana.",
-    "BTC por debajo de 45.000 USD y retesteando mínimos recientes; caída de la cap total de -1.45% en 24 h sin noticias de liquidaciones masivas.",
-    "Evento macro de alto impacto (Core Retail Sales y Retail Sales m/m) a las 13:30 UTC, dentro de 24 h pero fuera de la ventana de 2-3 h que justificaría pausa.",
-    "Noticias recientes negativas pero no graves (salidas de BTC por holders de corto plazo, caída del volumen de futuros de ETH); los incidentes de seguridad mencionados (Binance hack de 2026) son hechos pasados, no nuevos.",
-    "No hay anomalías de moneda (halt, depeg, delist) ni acciones regulatorias fuertes contra monedas operadas."
+    "Miedo extremo (índice 6) y capitalización total -6.2% en 24 h con caída de BTC por debajo de 43.000 USD.",
+    "Salidas netas de ETFs de BTC cercanas a 782 M USD en cuatro sesiones y expectativas de subidas de tipos en varios países.",
+    "Noticias de hackeos (Binance, Corea del Norte) son antiguas o no afectan directamente a las monedas operadas; no hay halt, depeg ni delist.",
+    "Sin eventos macro USD de alto impacto en 24 h, por lo que no se justifica pausa.",
+    "LTC se mantiene en positivo; no requiere tratamiento distinto al global."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-16T07:57:40+00:00",
-  "valido_hasta": "2026-12-16T10:57:40+00:00",
+  "generado": "2026-12-16T18:50:28+00:00",
+  "valido_hasta": "2026-12-16T21:50:28+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 6,
-    "cambio_mercado_24h": -1.45,
-    "noticias_analizadas": 25,
+    "cambio_mercado_24h": -6.2,
+    "noticias_analizadas": 38,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -27,49 +27,49 @@
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
-    "eventos_usd_24h": 2
+    "eventos_usd_24h": 0
   },
   "titulares": [
     {
-      "titulo": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "SEC Staff Opens Door to $16T ETF Market Moving Onchain With WisdomTree Letter",
+      "titulo": "Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/sec-staff-opens-door-16t-etf-market-moving-onchain-wisdomtree-letter/"
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-etfs-lose-782m-in-4-days-as-bitcoin-price-slips-below-44k/"
     },
     {
-      "titulo": "Here’s what happened in crypto today",
+      "titulo": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
+    },
+    {
+      "titulo": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide"
+    },
+    {
+      "titulo": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin Lows From $170 to $15,500 Back Scaramucci’s Case for Holding",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/bitcoin-lows-from-170-to-15-500-back-scaramuccis-case-for-holding/"
+      "titulo": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
     },
     {
-      "titulo": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/"
+      "titulo": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7696,
+    "input_tokens": 9046,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 643,
+    "output_tokens": 576,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
