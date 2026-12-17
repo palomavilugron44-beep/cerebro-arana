@@ -1,24 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 6) tras una caída de la capitalización total del -6.2% en 24 h, con BTC cerca de 42.700 USD y salidas de ETFs de unos 782 M USD en cuatro sesiones. Hay expectativas de subidas de tipos (Fed, UK, Japón) y no hay eventos macro de alto impacto en USD en las próximas 24 h. No hay hackeo, regulación ni anomalía de moneda que justifique pausa, pero la volatilidad y el riesgo bajista son lo bastante elevados para reducir el tamaño de las compras nuevas.",
+  "resumen": "El mercado está en miedo extremo (índice 8) con la capitalización total cayendo -2.73% en 24 h, BTC cerca de 42-43 mil dólares tras salidas de ETFs de unos 780 millones y expectativas de subidas de tipos. No hay eventos macro de alto impacto USD en las próximas 24 h, y el exploit de Initia (3.5 M USDC) afecta a una red concreta que no está entre las monedas que opera el bot. Dado el contexto de volatilidad e incertidumbre elevada, se recomienda cautela general sin pausa.",
   "motivos": [
-    "Miedo extremo (índice 6) y capitalización total -6.2% en 24 h con caída de BTC por debajo de 43.000 USD.",
-    "Salidas netas de ETFs de BTC cercanas a 782 M USD en cuatro sesiones y expectativas de subidas de tipos en varios países.",
-    "Noticias de hackeos (Binance, Corea del Norte) son antiguas o no afectan directamente a las monedas operadas; no hay halt, depeg ni delist.",
-    "Sin eventos macro USD de alto impacto en 24 h, por lo que no se justifica pausa.",
-    "LTC se mantiene en positivo; no requiere tratamiento distinto al global."
+    "Índice Miedo/Codicia en 8 (Extreme Fear) y en tendencia bajista durante la última semana.",
+    "Capitalización total -2.73% en 24 h y BTC en mínimos desde febrero de 2024 (-12.6% en 7 días según los datos).",
+    "Salidas de unos 780 M USD de ETFs spot de BTC y expectativas de subidas de tipos en UK y Japón esta semana.",
+    "Exploit de Initia (3.5 M USDC) es un incidente de una red ajena a las monedas operadas; no justifica pausa.",
+    "Sin eventos macro USD de alto impacto en las próximas 24 h, por lo que no se activa pausa por macro.",
+    "Las monedas operadas no muestran anomalías (halt, depeg o delist) en los datos disponibles."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-16T18:50:28+00:00",
-  "valido_hasta": "2026-12-16T21:50:28+00:00",
+  "generado": "2026-12-17T00:51:55+00:00",
+  "valido_hasta": "2026-12-17T03:51:55+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 6,
-    "cambio_mercado_24h": -6.2,
-    "noticias_analizadas": 38,
+    "miedo_codicia": 8,
+    "cambio_mercado_24h": -2.73,
+    "noticias_analizadas": 39,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -31,9 +32,9 @@
   },
   "titulares": [
     {
-      "titulo": "Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K",
+      "titulo": "Initia Halts Blockchain After $3.5M Exploit, Its Third Major Breach in 2 Months",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-etfs-lose-782m-in-4-days-as-bitcoin-price-slips-below-44k/"
+      "link": "https://news.bitcoin.com/security/initia-halts-blockchain-after-3-5m-exploit-third-major-breach-two-months/"
     },
     {
       "titulo": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
@@ -41,35 +42,35 @@
       "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
     },
     {
-      "titulo": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide"
-    },
-    {
       "titulo": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
+      "titulo": "Here’s what happened in crypto today",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
       "titulo": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
       "fuente": "Decrypt",
       "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
-    },
-    {
-      "titulo": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9046,
+    "input_tokens": 9182,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 576,
+    "output_tokens": 604,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
