@@ -1,25 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 8) con la capitalización total cayendo -2.73% en 24 h, BTC cerca de 42-43 mil dólares tras salidas de ETFs de unos 780 millones y expectativas de subidas de tipos. No hay eventos macro de alto impacto USD en las próximas 24 h, y el exploit de Initia (3.5 M USDC) afecta a una red concreta que no está entre las monedas que opera el bot. Dado el contexto de volatilidad e incertidumbre elevada, se recomienda cautela general sin pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 8) tras una semana bajista, con la capitalización total cayendo un 2.17% en 24 h y salidas de unos 780 M$ de ETFs de bitcoin, que ha bajado de 43K$. No hay evento macro de alto impacto en las próximas 24 h ni una caída brusca de -7% que justifique pausar. Por ello se recomienda cautela general (mitad de tamaño en compras nuevas) y no pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 8 (Extreme Fear) y en tendencia bajista durante la última semana.",
-    "Capitalización total -2.73% en 24 h y BTC en mínimos desde febrero de 2024 (-12.6% en 7 días según los datos).",
-    "Salidas de unos 780 M USD de ETFs spot de BTC y expectativas de subidas de tipos en UK y Japón esta semana.",
-    "Exploit de Initia (3.5 M USDC) es un incidente de una red ajena a las monedas operadas; no justifica pausa.",
-    "Sin eventos macro USD de alto impacto en las próximas 24 h, por lo que no se activa pausa por macro.",
-    "Las monedas operadas no muestran anomalías (halt, depeg o delist) en los datos disponibles."
+    "Índice Miedo/Codicia en 8 (Extreme Fear) y en niveles bajos de forma sostenida durante la última semana.",
+    "Capitalización total -2.17% en 24 h y BTC por debajo de 43K$ con salidas de ~780 M$ de ETFs spot en cuatro sesiones: incertidumbre elevada.",
+    "Exploit de 3.5 M$ en la red Initia (Initia Halts Blockchain): incidente de seguridad de una red concreta, no de las monedas operadas.",
+    "Sin eventos macro USD de alto impacto en 24 h, y sin caída de mercado de -7% o peor, por lo que no procede pausa.",
+    "Las noticias de hackeos de Drift y Initia no afectan directamente a las 10 monedas que opera el bot; no se aplican restricciones por moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-17T00:51:55+00:00",
-  "valido_hasta": "2026-12-17T03:51:55+00:00",
+  "generado": "2026-12-17T07:03:34+00:00",
+  "valido_hasta": "2026-12-17T10:03:34+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 8,
-    "cambio_mercado_24h": -2.73,
-    "noticias_analizadas": 39,
+    "cambio_mercado_24h": -2.17,
+    "noticias_analizadas": 23,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 25,
@@ -37,14 +36,9 @@
       "link": "https://news.bitcoin.com/security/initia-halts-blockchain-after-3-5m-exploit-third-major-breach-two-months/"
     },
     {
-      "titulo": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
-    },
-    {
-      "titulo": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Bitcoin Could Crash to $25K Within Weeks, Peter Schiff Warns of ‘Real Risk’",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-could-crash-to-25k-within-weeks-peter-schiff-warns-of-real-risk/"
     },
     {
       "titulo": "Here’s what happened in crypto today",
@@ -57,20 +51,25 @@
       "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
+      "titulo": "Robert Kiyosaki Warns Crash and Depression Could Wipe Out the Unprepared",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/robert-kiyosaki-warns-crash-and-depression-could-wipe-out-the-unprepared/"
+    },
+    {
+      "titulo": "SEC staff says certain DeFi lending activities don’t require registration",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9182,
+    "input_tokens": 7269,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 604,
+    "output_tokens": 581,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
