@@ -1,29 +1,29 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 8) tras una semana bajista, con la capitalización total cayendo un 2.17% en 24 h y salidas de unos 780 M$ de ETFs de bitcoin, que ha bajado de 43K$. No hay evento macro de alto impacto en las próximas 24 h ni una caída brusca de -7% que justifique pausar. Por ello se recomienda cautela general (mitad de tamaño en compras nuevas) y no pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 8) tras una fuerte caída de BTC (-65% desde máximos de octubre de 2025), con salidas de ETF de unos 780 M$ en cuatro sesiones y un dólar en máximos de 21 meses. El rebote reciente hasta ~45.000 $ viene de noticias de semiconductores, sin señales de caída brusca del mercado en curso ni eventos macro de alto impacto en 24 h. Los riesgos de seguridad (récord de robos por 10.000 M$ en 2026) son sistémicos pero no un exploit concreto contra las monedas que opera el bot, así que se aplica cautela global, no pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 8 (Extreme Fear) y en niveles bajos de forma sostenida durante la última semana.",
-    "Capitalización total -2.17% en 24 h y BTC por debajo de 43K$ con salidas de ~780 M$ de ETFs spot en cuatro sesiones: incertidumbre elevada.",
-    "Exploit de 3.5 M$ en la red Initia (Initia Halts Blockchain): incidente de seguridad de una red concreta, no de las monedas operadas.",
-    "Sin eventos macro USD de alto impacto en 24 h, y sin caída de mercado de -7% o peor, por lo que no procede pausa.",
-    "Las noticias de hackeos de Drift y Initia no afectan directamente a las 10 monedas que opera el bot; no se aplican restricciones por moneda."
+    "Índice Miedo/Codicia en 8 (Extreme Fear), con lectura de 5-8 durante la última semana: incertidumbre elevada.",
+    "BTC cerca de 43.000-45.000 $ tras caer ~65% desde máximos; ETF de BTC con ~7.500 M$ de salidas netas en el año y ~780 M$ en las últimas cuatro sesiones.",
+    "Dólar en máximo de 21 meses presionando a las criptos; sin evento macro de alto impacto en las próximas 24 h.",
+    "Chainalysis reporta robos cripto récord (10.000 M$ en 2026), pero no hay un exploit concreto que afecte a las 10 monedas operadas.",
+    "Sin señal de caída brusca en curso: el mercado subió ~2% en las últimas 24 h y no hay liquidaciones masivas reportadas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-17T07:03:34+00:00",
-  "valido_hasta": "2026-12-17T10:03:34+00:00",
+  "generado": "2026-12-17T14:11:14+00:00",
+  "valido_hasta": "2026-12-17T17:11:14+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 8,
-    "cambio_mercado_24h": -2.17,
-    "noticias_analizadas": 23,
+    "cambio_mercado_24h": null,
+    "noticias_analizadas": 28,
     "articulos_leidos": 8,
     "fuentes": {
-      "CoinDesk": 25,
+      "CoinDesk": 15,
       "Cointelegraph": 30,
-      "Decrypt": 37,
+      "Decrypt": 36,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -31,9 +31,9 @@
   },
   "titulares": [
     {
-      "titulo": "Initia Halts Blockchain After $3.5M Exploit, Its Third Major Breach in 2 Months",
+      "titulo": "Santiment: Bitcoin Could Bottom Before the Fed Starts Cutting Rates",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/security/initia-halts-blockchain-after-3-5m-exploit-third-major-breach-two-months/"
+      "link": "https://news.bitcoin.com/featured/santiment-bitcoin-could-bottom-before-the-fed-starts-cutting-rates/"
     },
     {
       "titulo": "Bitcoin Could Crash to $25K Within Weeks, Peter Schiff Warns of ‘Real Risk’",
@@ -41,35 +41,35 @@
       "link": "https://news.bitcoin.com/market-updates/bitcoin-could-crash-to-25k-within-weeks-peter-schiff-warns-of-real-risk/"
     },
     {
+      "titulo": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+      "titulo": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Robert Kiyosaki Warns Crash and Depression Could Wipe Out the Unprepared",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/robert-kiyosaki-warns-crash-and-depression-could-wipe-out-the-unprepared/"
-    },
-    {
-      "titulo": "SEC staff says certain DeFi lending activities don’t require registration",
+      "titulo": "EU adopts 22nd Russia sanctions package targeting crypto firms",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7269,
+    "input_tokens": 7428,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 581,
+    "output_tokens": 660,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
