@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 8, con lecturas bajas durante toda la semana) y BTC ronda los 45.000 USD tras caer cerca de 65% desde su máximo de octubre de 2025, con salidas de ETF de unos 1.060 M USD en cinco sesiones. Hay además noticias de seguridad relevantes: el informe de Chainalysis sobre robos récord de 10.000 M USD en 2026 y las advertencias de Justin Drake sobre un ataque criptográfico no publicado, aunque no hay un hackeo activo ni una anomalía confirmada en una moneda concreta. No hay eventos macro de alto impacto en 24 h, así que no justifica pausa; la volatilidad y la incertidumbre elevadas aconsejan cautela general.",
+  "resumen": "El índice Miedo/Codicia está en 8 (miedo extremo) y las salidas de ETFs de bitcoin superan 1.000 M$ en cinco sesiones, con BTC cerca de 45.000 USD tras una caída de ~65% desde máximos. La capitalización total apenas varía (-0.01% en 24 h), no hay caída brusca del mercado ni evento macro de alto impacto en las próximas 24 h. Se aplica cautela general por el miedo extremo y la volatilidad, sin señales de riesgo grave que justifiquen pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 8 (Extreme Fear), con la misma zona de miedo extremo en los últimos 7 días.",
-    "BTC cayó cerca de un 65% desde su máximo y las salidas de ETF de BTC suman unos 1.060 M USD en cinco sesiones.",
-    "Movimientos de 24 h muy volátiles (rebote de ~9% desde 42.456 USD y cambios de +5% a +11% en varias monedas) en un mercado bajista.",
-    "Riesgo de seguridad criptográfica y récord de robos (Chainalysis: 10.000 M USD en 2026), sin hackeo activo confirmado en las monedas operadas.",
-    "No hay eventos macro de alto impacto en las próximas 24 h, por lo que no se justifica pausa."
+    "Miedo extremo (índice 8) con serie de 7 días entre 5 y 8.",
+    "Salidas netas de ETFs spot de BTC por más de 1.060 M$ en cinco sesiones consecutivas.",
+    "BTC en torno a 45.000 USD tras rebotes de ~9% y retrocesos el mismo día: volatilidad elevada.",
+    "Sin eventos macro USD de alto impacto en las próximas 24 h; capitalización total estable (-0.01%).",
+    "Noticias de hackeos (récord de 10.000 M$ en 2026) y la sanción de Block por AML son negativas pero no afectan directamente a las monedas operadas ni son un riesgo grave inmediato."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-17T19:39:50+00:00",
-  "valido_hasta": "2026-12-17T22:39:50+00:00",
+  "generado": "2026-12-17T23:30:42+00:00",
+  "valido_hasta": "2026-12-18T02:30:42+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 8,
-    "cambio_mercado_24h": 2.15,
-    "noticias_analizadas": 36,
+    "cambio_mercado_24h": -0.01,
+    "noticias_analizadas": 42,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -46,30 +46,30 @@
       "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Russia, Brazil move to close gaps in crypto regulation",
+      "titulo": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin Price Rebounds Above $46K, but Analysts Warn of Another Potential Sell-Off",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-rebounds-above-46k-analysts-warns-another-sell-off/"
+      "titulo": "Here’s what happened in crypto today",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package"
+      "titulo": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8667,
+    "input_tokens": 9260,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 676,
+    "output_tokens": 565,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
