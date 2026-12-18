@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 8 (miedo extremo) y las salidas de ETFs de bitcoin superan 1.000 M$ en cinco sesiones, con BTC cerca de 45.000 USD tras una caída de ~65% desde máximos. La capitalización total apenas varía (-0.01% en 24 h), no hay caída brusca del mercado ni evento macro de alto impacto en las próximas 24 h. Se aplica cautela general por el miedo extremo y la volatilidad, sin señales de riesgo grave que justifiquen pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 8) con la capitalización total cayendo un 3% en 24 h y salidas de ETF de bitcoin por encima de $1.06B en cinco sesiones. Pese al rebote reciente de BTC, la incertidumbre es elevada, pero no hay un evento grave concreto: no hay hackeos activos de exchanges ni acciones regulatorias fuertes contra las monedas operadas, ni datos macro de alto impacto en 24 h. Se opta por cautela global, sin pausa ni restricciones específicas por moneda.",
   "motivos": [
-    "Miedo extremo (índice 8) con serie de 7 días entre 5 y 8.",
-    "Salidas netas de ETFs spot de BTC por más de 1.060 M$ en cinco sesiones consecutivas.",
-    "BTC en torno a 45.000 USD tras rebotes de ~9% y retrocesos el mismo día: volatilidad elevada.",
-    "Sin eventos macro USD de alto impacto en las próximas 24 h; capitalización total estable (-0.01%).",
-    "Noticias de hackeos (récord de 10.000 M$ en 2026) y la sanción de Block por AML son negativas pero no afectan directamente a las monedas operadas ni son un riesgo grave inmediato."
+    "Índice Miedo/Codicia en 8 (Extreme Fear) y capitalización total -3.01% en 24 h.",
+    "Salidas netas de ETF spot de bitcoin por unos $1.06B en cinco sesiones, con BTC en mínimos de 19 meses de tenencias.",
+    "Multa de $964M a Block (Cash App) por fallos AML: noticia negativa relevante pero no grave para las monedas operadas.",
+    "Sin eventos macro USD de alto impacto en las próximas 24 h, por lo que no se justifica pausa.",
+    "Los hackeos mencionados (estadística anual de Chainalysis) son históricos y no afectan a un exchange o red concreta en curso."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-17T23:30:42+00:00",
-  "valido_hasta": "2026-12-18T02:30:42+00:00",
+  "generado": "2026-12-18T05:01:38+00:00",
+  "valido_hasta": "2026-12-18T08:01:38+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 8,
-    "cambio_mercado_24h": -0.01,
-    "noticias_analizadas": 42,
+    "cambio_mercado_24h": -3.01,
+    "noticias_analizadas": 32,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -30,11 +30,6 @@
     "eventos_usd_24h": 0
   },
   "titulares": [
-    {
-      "titulo": "Santiment: Bitcoin Could Bottom Before the Fed Starts Cutting Rates",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/santiment-bitcoin-could-bottom-before-the-fed-starts-cutting-rates/"
-    },
     {
       "titulo": "Bitcoin ETF Outflows Hit $1.06B as Holdings Sink to 19-Month Low",
       "fuente": "Bitcoin.com",
@@ -59,17 +54,22 @@
       "titulo": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
       "fuente": "Decrypt",
       "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack"
+    },
+    {
+      "titulo": "Russia, Brazil move to close gaps in crypto regulation",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9260,
+    "input_tokens": 8368,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 565,
+    "output_tokens": 566,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
