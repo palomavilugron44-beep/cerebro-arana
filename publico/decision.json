@@ -1,34 +1,39 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 10 (miedo extremo) y la capitalización total cae un 3.47% en 24 h, con BTC cerca de 45.000 USD tras liquidaciones de más de 500 M USD. No hay eventos macro de alto impacto en las próximas 24 h ni un riesgo grave e inmediato, así que se recomienda cautela general, no pausa. Las noticias negativas (sanciones UE a Kirguistán y redes de elusión, robos de hackers norcoreanos) son relevantes pero no afectan directamente a las monedas operadas.",
+  "resumen": "El mercado está en miedo extremo (índice 10) tras una caída de la capitalización total del -3.55% en 24 h, con BTC cerca de 45.000 USD tras perder casi un tercio de su valor en el último mes y salidas de ETF por 1.150 M USD. No hay eventos macro de alto impacto en las próximas 24 h, y las noticias de seguridad (robos récord, brecha en Coinbase vía proveedor) no afectan directamente a las monedas operadas. Se elige cautela general por volatilidad y miedo extremo, sin llegar a pausa porque no hay una caída brusca confirmada ni un riesgo grave concreto sobre estas monedas.",
   "motivos": [
-    "Miedo extremo (índice 10) con tendencia a la baja durante la última semana (de 10 a 5 y de vuelta a 7).",
-    "Capitalización total -3.47% en 24 h y liquidaciones superiores a 500 M USD, con BTC por debajo de 46.000 USD tras no superar esa resistencia.",
-    "Subida del tipo de interés del Banco de Japón y tensión monetaria global como vientos en contra para cripto.",
-    "Sin eventos económicos de alto impacto en EE. UU. en las próximas 24 h; noticias negativas (sanciones, hackeos) no afectan de forma directa a las monedas operadas."
+    "Índice Miedo/Codicia en 10 (Extreme Fear), con tendencia bajista en la última semana.",
+    "Capitalización total -3.55% en 24 h y BTC casi -30% en el último mes, con salidas netas de ETF de BTC por 1.150 M USD en seis sesiones.",
+    "Fed con sesgo hawkish (posibles subidas en 2027) y tensión por inflación, aunque sin dato macro de alto impacto en 24 h.",
+    "Robos cripto récord (10.000 M USD en 2026) y brecha de datos en Coinbase: riesgo de seguridad sectorial, sin afectar directamente a las monedas operadas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-18T17:38:32+00:00",
-  "valido_hasta": "2026-12-18T20:38:32+00:00",
+  "generado": "2026-12-18T21:50:41+00:00",
+  "valido_hasta": "2026-12-19T00:50:41+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 10,
-    "cambio_mercado_24h": -3.47,
-    "noticias_analizadas": 30,
+    "cambio_mercado_24h": -3.55,
+    "noticias_analizadas": 37,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
-      "Decrypt": 36,
+      "Decrypt": 37,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
     "eventos_usd_24h": 0
   },
   "titulares": [
+    {
+      "titulo": "Fed Officials Signal More 2027 Rate Hikes to Fight Inflation",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/finance/fed-officials-signal-more-2027-rate-hikes-fight-inflation/"
+    },
     {
       "titulo": "EU Hits Kyrgyzstan With First Country-Wide Crypto Ban",
       "fuente": "Bitcoin.com",
@@ -40,14 +45,9 @@
       "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin Bulls Torch $399M in Shorts as Kalshi Bets $100K Beats $25K",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-kalshi-odds-100k-before-25k-shorts-liquidated/"
-    },
-    {
-      "titulo": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
+      "titulo": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "titulo": "Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million",
@@ -61,14 +61,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8286,
+    "input_tokens": 8927,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 553,
+    "output_tokens": 592,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
