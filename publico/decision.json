@@ -1,29 +1,28 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado muestra miedo extremo (índice 10, mínimos de la semana) y una caída de la capitalización total del -5.44% en 24 h, por debajo del umbral de -7% que justificaría pausa. El Banco de Japón subió tipos y la Fed sigue en tono restrictivo, un entorno de tensión macro que no llega a riesgo grave ni inmediato. Por ello se recomienda cautela general, sin pausas por moneda ni alerta sobre posiciones.",
+  "resumen": "El índice Miedo/Codicia está en 10 (miedo extremo) y la capitalización total cae un 3.47% en 24 h, con BTC cerca de 45.000 USD tras liquidaciones de más de 500 M USD. No hay eventos macro de alto impacto en las próximas 24 h ni un riesgo grave e inmediato, así que se recomienda cautela general, no pausa. Las noticias negativas (sanciones UE a Kirguistán y redes de elusión, robos de hackers norcoreanos) son relevantes pero no afectan directamente a las monedas operadas.",
   "motivos": [
-    "Índice Miedo/Codicia en 10 (Extreme Fear), con la lectura de los últimos 7 días siempre en zona de miedo.",
-    "Capitalización total -5.44% en 24 h: fuerte, pero por debajo del umbral de -7% para pausa.",
-    "Entorno de tipos al alza (Fed y Banco de Japón) y volatilidad elevada: incertidumbre que justifica cautela.",
-    "Noticias sobre el bloqueo de Block (964 M$) y el aumento de robos cripto son negativas pero no afectan directamente a las monedas operadas ni son graves para el bot.",
-    "No hay hackeo, halt, depeg, delist ni evento macro de muy alto impacto confirmado en las próximas 2-3 horas."
+    "Miedo extremo (índice 10) con tendencia a la baja durante la última semana (de 10 a 5 y de vuelta a 7).",
+    "Capitalización total -3.47% en 24 h y liquidaciones superiores a 500 M USD, con BTC por debajo de 46.000 USD tras no superar esa resistencia.",
+    "Subida del tipo de interés del Banco de Japón y tensión monetaria global como vientos en contra para cripto.",
+    "Sin eventos económicos de alto impacto en EE. UU. en las próximas 24 h; noticias negativas (sanciones, hackeos) no afectan de forma directa a las monedas operadas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-18T11:07:58+00:00",
-  "valido_hasta": "2026-12-18T14:07:58+00:00",
+  "generado": "2026-12-18T17:38:32+00:00",
+  "valido_hasta": "2026-12-18T20:38:32+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 10,
-    "cambio_mercado_24h": -5.44,
-    "noticias_analizadas": 20,
+    "cambio_mercado_24h": -3.47,
+    "noticias_analizadas": 30,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
-      "Decrypt": 35,
+      "Decrypt": 36,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -31,9 +30,14 @@
   },
   "titulares": [
     {
-      "titulo": "The Fed Is Fighting the Wrong Inflation: Why Bitcoin Enters 2027 Oversold",
+      "titulo": "EU Hits Kyrgyzstan With First Country-Wide Crypto Ban",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/opinion-and-analysis/the-fed-is-fighting-the-wrong-inflation-why-bitcoin-enters-2027-oversold/"
+      "link": "https://news.bitcoin.com/regulation-and-legal/eu-hits-kyrgyzstan-with-first-country-wide-crypto-ban/"
+    },
+    {
+      "titulo": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "titulo": "Bitcoin Bulls Torch $399M in Shorts as Kalshi Bets $100K Beats $25K",
@@ -41,35 +45,30 @@
       "link": "https://news.bitcoin.com/market-updates/bitcoin-price-kalshi-odds-100k-before-25k-shorts-liquidated/"
     },
     {
-      "titulo": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+      "titulo": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
       "fuente": "CoinDesk",
       "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
     },
     {
-      "titulo": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/"
     },
     {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6899,
+    "input_tokens": 8286,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 557,
+    "output_tokens": 553,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
