@@ -1,26 +1,26 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 12, racha récord de miedo de 14 días), aunque BTC y el resto de altcoins rebotan con fuerza tras liquidaciones de cortos (+2,25% de capitalización total en 24 h). No hay eventos macro de alto impacto en 24 h. Se recomienda cautela global por la volatilidad y el miedo extremo, y cautela adicional en ETH por el exploit del puente de Gala en Ethereum; no hay riesgo grave e inmediato que justifique pausa.",
+  "resumen": "El miedo extremo (índice 12, con racha de 14 días de miedo extremo recién terminada) y la volatilidad reciente justifican cautela global, pero no hay una caída de mercado grave en curso: la capitalización total cae solo -1.01% en 24 h y BTC rebota alrededor de 47K tras liquidaciones de cortos. El exploit del puente de Gala (unos 5.8 M USD) afecta a GALA, que no opera el bot, y no hay eventos macro de alto impacto en 24 h. Por ello se elige cautela general, sin pausa ni monedas específicas.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear) tras una racha de miedo extremo récord; volatilidad fuerte con subidas de 6-10% en 24 h.",
-    "Exploit del puente de Gala Games (~5,8 M$ en total, 3,5 mil millones de GALA minteados sin autorización) con fondos enviados a Tornado Cash; afecta a la red Ethereum, pero no es un ataque a ETH en sí.",
-    "Noticias de escrutinio sobre el respaldo de USDT tras apuestas arriesgadas, pero sin acción concreta ni riesgo inmediato de liquidez documentado.",
-    "Movimientos de ballenas BTC dormidas (~343 M$) vinculados a litigio en Nueva York; señal de incertidumbre, no de venta confirmada.",
-    "Sin eventos económicos de USD de alto impacto en las próximas 24 h; sin halts, depegs ni delistings de las monedas operadas.",
-    "Binance restringe transferencias con 16 proveedores bajo sanciones de la UE; impacto indirecto y acotado para las monedas del bot."
+    "Índice Miedo/Codicia en 12 (Extreme Fear) con la serie de 7 días en niveles de 5 a 12: sentimiento de miedo extremo sostenido.",
+    "La capitalización total cae solo -1.01% en 24 h; no hay caída brusca de mercado (umbral de pausa: -7%).",
+    "El exploit del puente de Gala (~5.8 M USD) afecta a GALA, moneda que el bot no opera; no es un riesgo directo para las 10 monedas del bot.",
+    "Ninguna de las 10 monedas muestra situación anómala (halt, depeg o delist) en los datos.",
+    "No hay eventos macro de alto impacto USD en las próximas 24 h.",
+    "Rebote de BTC y ETH con liquidación de cortos; la volatilidad es elevada pero no hay señal de riesgo grave e inmediato."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-19T14:00:22+00:00",
-  "valido_hasta": "2026-12-19T17:00:22+00:00",
+  "generado": "2026-12-19T18:13:50+00:00",
+  "valido_hasta": "2026-12-19T21:13:50+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": 2.25,
-    "noticias_analizadas": 11,
-    "articulos_leidos": 5,
+    "cambio_mercado_24h": -1.01,
+    "noticias_analizadas": 13,
+    "articulos_leidos": 6,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -37,40 +37,40 @@
       "link": "https://news.bitcoin.com/security/gala-games-bridge-exploit-3-5-billion-minted-tornado-cash/"
     },
     {
+      "titulo": "Bitcoin’s Weekend Price Rally Above $47K Masks Mounting Christmas Selling Pressure",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
+    },
+    {
       "titulo": "XRP Price Nears $0.80 Even as ETFs Log Zero Flows on 9 of 13 Trading Days",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/finance/xrp-price-nears-0-80-as-etfs-log-zero-flows-on-9-of-13-days/"
     },
     {
-      "titulo": "Dormant Bitcoin Whale Movements Exceed $343 Million in Roughly 45 Hours",
+      "titulo": "Cobra Sparks Debate Over Fate of Satoshi’s 1.1M Bitcoin",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/dormant-bitcoin-movements-exceed-343-million-in-roughly-45-hours/"
+      "link": "https://news.bitcoin.com/crypto-news/cobra-sparks-debate-over-fate-of-satoshis-1-1m-bitcoin/"
     },
     {
-      "titulo": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "titulo": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
       "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
+      "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million"
     },
     {
-      "titulo": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
-    },
-    {
-      "titulo": "Bitcoin Price Retakes $47K as Record 14-Day Fear Streak Finally Ends",
+      "titulo": "SEC Kills 21-Year-Old Stock Rule, Opening Door for Tokenized Shares",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-record-fear-streak-ends-shorts-liquidated/"
+      "link": "https://news.bitcoin.com/regulation-and-legal/sec-repeals-rule-611-order-protection-tokenized-stocks/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5171,
+    "input_tokens": 5679,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 804,
+    "output_tokens": 631,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
