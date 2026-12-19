@@ -1,23 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 10) tras una caída de la capitalización total del -3.55% en 24 h, con BTC cerca de 45.000 USD tras perder casi un tercio de su valor en el último mes y salidas de ETF por 1.150 M USD. No hay eventos macro de alto impacto en las próximas 24 h, y las noticias de seguridad (robos récord, brecha en Coinbase vía proveedor) no afectan directamente a las monedas operadas. Se elige cautela general por volatilidad y miedo extremo, sin llegar a pausa porque no hay una caída brusca confirmada ni un riesgo grave concreto sobre estas monedas.",
+  "resumen": "El miedo extremo (índice 12, en mínimos de la semana) y la caída de la capitalización total (-0.72% en 24 h) con BTC cerca de 46.000 USD y salidas de ETF por 1.150 M USD apuntan a un mercado frágil. No hay señales de caída brusca (la capitalización no supera -7%), ni exploit grave que afecte a estas monedas, ni evento macro de alto impacto en las próximas 24 h. Por ello se recomienda cautela general, sin pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 10 (Extreme Fear), con tendencia bajista en la última semana.",
-    "Capitalización total -3.55% en 24 h y BTC casi -30% en el último mes, con salidas netas de ETF de BTC por 1.150 M USD en seis sesiones.",
-    "Fed con sesgo hawkish (posibles subidas en 2027) y tensión por inflación, aunque sin dato macro de alto impacto en 24 h.",
-    "Robos cripto récord (10.000 M USD en 2026) y brecha de datos en Coinbase: riesgo de seguridad sectorial, sin afectar directamente a las monedas operadas."
+    "Índice Miedo/Codicia en 12 (Extreme Fear), con tendencia descendente en 7 días (de 12 a 5 y ligera recuperación a 7).",
+    "BTC cayó por debajo de 44.000 USD el 18 de diciembre y lleva casi un tercio de pérdida en el último mes; salidas de ETF spot de BTC de 1.150 M USD en seis sesiones.",
+    "Liquidaciones cripto superiores a 500 M USD, señal de volatilidad elevada.",
+    "Riesgo macro: Fed con tono hawkish (posibles subidas en 2027), aunque sin evento de alto impacto en las próximas 24 h.",
+    "Noticias negativas relevantes pero no graves: robos de cripto récord en 2026 (>10.000 M USD, mayoría atribuidos a Norte Corea), brecha de datos en Coinbase y sanciones UE a KuCoin/Kirguistán. No afectan directamente a las monedas operadas.",
+    "No hay halt, depeg ni delist de ninguna de las 10 monedas; no se justifica pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-18T21:50:41+00:00",
-  "valido_hasta": "2026-12-19T00:50:41+00:00",
+  "generado": "2026-12-19T01:09:50+00:00",
+  "valido_hasta": "2026-12-19T04:09:50+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 10,
-    "cambio_mercado_24h": -3.55,
-    "noticias_analizadas": 37,
+    "miedo_codicia": 12,
+    "cambio_mercado_24h": -0.72,
+    "noticias_analizadas": 29,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -40,9 +42,9 @@
       "link": "https://news.bitcoin.com/regulation-and-legal/eu-hits-kyrgyzstan-with-first-country-wide-crypto-ban/"
     },
     {
-      "titulo": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "titulo": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
@@ -55,20 +57,20 @@
       "link": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/"
     },
     {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/citi-bitcoin-price-target-2027-etf-outlook/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8927,
+    "input_tokens": 8043,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 592,
+    "output_tokens": 682,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
