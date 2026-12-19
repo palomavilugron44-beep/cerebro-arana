@@ -1,26 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El miedo extremo (índice 12, con racha de 14 días de miedo extremo recién terminada) y la volatilidad reciente justifican cautela global, pero no hay una caída de mercado grave en curso: la capitalización total cae solo -1.01% en 24 h y BTC rebota alrededor de 47K tras liquidaciones de cortos. El exploit del puente de Gala (unos 5.8 M USD) afecta a GALA, que no opera el bot, y no hay eventos macro de alto impacto en 24 h. Por ello se elige cautela general, sin pausa ni monedas específicas.",
+  "resumen": "El índice Miedo/Codicia está en 12 (miedo extremo) tras una semana de caídas, aunque hoy el mercado rebota (BTC +2.6% en 24 h, capitalización total -0.21%). No hay eventos macro de alto impacto en las próximas 24 h y no hay caídas bruscas en curso. Se recomienda cautela general por el miedo extremo y, en ETH, por el exploit del puente de Gala, que no es grave para la red Ethereum en sí.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear) con la serie de 7 días en niveles de 5 a 12: sentimiento de miedo extremo sostenido.",
-    "La capitalización total cae solo -1.01% en 24 h; no hay caída brusca de mercado (umbral de pausa: -7%).",
-    "El exploit del puente de Gala (~5.8 M USD) afecta a GALA, moneda que el bot no opera; no es un riesgo directo para las 10 monedas del bot.",
-    "Ninguna de las 10 monedas muestra situación anómala (halt, depeg o delist) en los datos.",
-    "No hay eventos macro de alto impacto USD en las próximas 24 h.",
-    "Rebote de BTC y ETH con liquidación de cortos; la volatilidad es elevada pero no hay señal de riesgo grave e inmediato."
+    "Índice Miedo/Codicia en 12 (Extreme Fear) con tendencia bajista durante la última semana: incertidumbre elevada.",
+    "Exploit del puente de Gala Games (~5.8M USD) con tokens acuñados sin autorización; riesgo de seguridad en un puente que opera sobre Ethereum.",
+    "Sin eventos macro USD de alto impacto en 24 h y la capitalización total apenas varía (-0.21%): no hay motivo para pausa.",
+    "Rebote de precios en 24 h (BTC +2.6%, SOL +3.8%, DOGE +3.9%) sin caída brusca del mercado en curso."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-19T18:13:50+00:00",
-  "valido_hasta": "2026-12-19T21:13:50+00:00",
+  "generado": "2026-12-19T21:59:17+00:00",
+  "valido_hasta": "2026-12-20T00:59:17+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -1.01,
-    "noticias_analizadas": 13,
-    "articulos_leidos": 6,
+    "cambio_mercado_24h": -0.21,
+    "noticias_analizadas": 11,
+    "articulos_leidos": 5,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -42,9 +40,9 @@
       "link": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
     },
     {
-      "titulo": "XRP Price Nears $0.80 Even as ETFs Log Zero Flows on 9 of 13 Trading Days",
+      "titulo": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/finance/xrp-price-nears-0-80-as-etfs-log-zero-flows-on-9-of-13-days/"
+      "link": "https://news.bitcoin.com/price-predictions/mcglone-doubles-down-on-10k-bitcoin-crash-call-for-2027/"
     },
     {
       "titulo": "Cobra Sparks Debate Over Fate of Satoshi’s 1.1M Bitcoin",
@@ -63,14 +61,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5679,
+    "input_tokens": 5129,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 631,
+    "output_tokens": 619,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
