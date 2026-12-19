@@ -1,25 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El miedo extremo (índice 12, en mínimos de la semana) y la caída de la capitalización total (-0.72% en 24 h) con BTC cerca de 46.000 USD y salidas de ETF por 1.150 M USD apuntan a un mercado frágil. No hay señales de caída brusca (la capitalización no supera -7%), ni exploit grave que afecte a estas monedas, ni evento macro de alto impacto en las próximas 24 h. Por ello se recomienda cautela general, sin pausa.",
+  "resumen": "El índice Miedo/Codicia está en 12 (Extreme Fear) y ha caído durante la última semana, aunque el mercado muestra rebote en 24 h (capitalización +1.52%, la mayoría de monedas al alza entre 4% y 10%). No hay eventos macro de alto impacto en 24 h, pero el miedo extremo justifica operar con cautela. Las noticias son mayormente no graves: sanciones de la UE que afectan a Binance con KuCoin, un robo récord de 2026 y movimientos de ballenas dormidas, sin hackeo activo de Binance ni de las monedas operadas.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear), con tendencia descendente en 7 días (de 12 a 5 y ligera recuperación a 7).",
-    "BTC cayó por debajo de 44.000 USD el 18 de diciembre y lleva casi un tercio de pérdida en el último mes; salidas de ETF spot de BTC de 1.150 M USD en seis sesiones.",
-    "Liquidaciones cripto superiores a 500 M USD, señal de volatilidad elevada.",
-    "Riesgo macro: Fed con tono hawkish (posibles subidas en 2027), aunque sin evento de alto impacto en las próximas 24 h.",
-    "Noticias negativas relevantes pero no graves: robos de cripto récord en 2026 (>10.000 M USD, mayoría atribuidos a Norte Corea), brecha de datos en Coinbase y sanciones UE a KuCoin/Kirguistán. No afectan directamente a las monedas operadas.",
-    "No hay halt, depeg ni delist de ninguna de las 10 monedas; no se justifica pausa."
+    "Índice Miedo/Codicia en 12 (Extreme Fear), con tendencia descendente en los últimos 7 días desde 12 hasta 5-7.",
+    "Volatilidad fuerte en 24 h: movimientos de +4% a +10% en casi todas las monedas tras un periodo bajista.",
+    "Binance restringe transferencias con 16 proveedores (incluido KuCoin) por sanciones de la UE: noticia negativa relevante pero no grave para las monedas operadas.",
+    "Movimientos de más de 7.500 BTC de ballenas dormantes vinculados a un litigio en Nueva York: presión vendedora potencial, sin evento confirmado.",
+    "No hay eventos macro USD de alto impacto en 24 h ni caída de capitalización de -7% o peor, por lo que no se justifica pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-19T01:09:50+00:00",
-  "valido_hasta": "2026-12-19T04:09:50+00:00",
+  "generado": "2026-12-19T07:44:13+00:00",
+  "valido_hasta": "2026-12-19T10:44:13+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -0.72,
-    "noticias_analizadas": 29,
+    "cambio_mercado_24h": 1.52,
+    "noticias_analizadas": 18,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -32,16 +31,6 @@
   },
   "titulares": [
     {
-      "titulo": "Fed Officials Signal More 2027 Rate Hikes to Fight Inflation",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/finance/fed-officials-signal-more-2027-rate-hikes-fight-inflation/"
-    },
-    {
-      "titulo": "EU Hits Kyrgyzstan With First Country-Wide Crypto Ban",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/eu-hits-kyrgyzstan-with-first-country-wide-crypto-ban/"
-    },
-    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
@@ -52,25 +41,35 @@
       "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million",
+      "titulo": "Dormant Bitcoin Whale Movements Exceed $343 Million in Roughly 45 Hours",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/"
+      "link": "https://news.bitcoin.com/featured/dormant-bitcoin-movements-exceed-343-million-in-roughly-45-hours/"
     },
     {
-      "titulo": "Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/citi-bitcoin-price-target-2027-etf-outlook/"
+      "titulo": "Aave DAO Considers Proposal to Commit $53 Million to Close Deficit From April Exploit",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/altcoins/aave-dao-could-commit-53-million-close-deficit-april-exploit/"
+    },
+    {
+      "titulo": "Binance Restricts Transfers With 16 Providers Under New EU Sanctions",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/exchanges/binance-restricts-transfers-with-16-providers-under-new-eu-sanctions/"
+    },
+    {
+      "titulo": "Solana Firm Forward Posts $548M Loss, Refinances Debt to Avert Forced SOL Sales",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/finance/solana-firm-forward-548m-loss-refinances-debt-avert-forced-sol-sales/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8043,
+    "input_tokens": 6614,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 682,
+    "output_tokens": 627,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
