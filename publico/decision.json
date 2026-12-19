@@ -1,25 +1,26 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 12 (Extreme Fear) y ha caído durante la última semana, aunque el mercado muestra rebote en 24 h (capitalización +1.52%, la mayoría de monedas al alza entre 4% y 10%). No hay eventos macro de alto impacto en 24 h, pero el miedo extremo justifica operar con cautela. Las noticias son mayormente no graves: sanciones de la UE que afectan a Binance con KuCoin, un robo récord de 2026 y movimientos de ballenas dormidas, sin hackeo activo de Binance ni de las monedas operadas.",
+  "resumen": "El mercado está en miedo extremo (índice 12, racha récord de miedo de 14 días), aunque BTC y el resto de altcoins rebotan con fuerza tras liquidaciones de cortos (+2,25% de capitalización total en 24 h). No hay eventos macro de alto impacto en 24 h. Se recomienda cautela global por la volatilidad y el miedo extremo, y cautela adicional en ETH por el exploit del puente de Gala en Ethereum; no hay riesgo grave e inmediato que justifique pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear), con tendencia descendente en los últimos 7 días desde 12 hasta 5-7.",
-    "Volatilidad fuerte en 24 h: movimientos de +4% a +10% en casi todas las monedas tras un periodo bajista.",
-    "Binance restringe transferencias con 16 proveedores (incluido KuCoin) por sanciones de la UE: noticia negativa relevante pero no grave para las monedas operadas.",
-    "Movimientos de más de 7.500 BTC de ballenas dormantes vinculados a un litigio en Nueva York: presión vendedora potencial, sin evento confirmado.",
-    "No hay eventos macro USD de alto impacto en 24 h ni caída de capitalización de -7% o peor, por lo que no se justifica pausa."
+    "Índice Miedo/Codicia en 12 (Extreme Fear) tras una racha de miedo extremo récord; volatilidad fuerte con subidas de 6-10% en 24 h.",
+    "Exploit del puente de Gala Games (~5,8 M$ en total, 3,5 mil millones de GALA minteados sin autorización) con fondos enviados a Tornado Cash; afecta a la red Ethereum, pero no es un ataque a ETH en sí.",
+    "Noticias de escrutinio sobre el respaldo de USDT tras apuestas arriesgadas, pero sin acción concreta ni riesgo inmediato de liquidez documentado.",
+    "Movimientos de ballenas BTC dormidas (~343 M$) vinculados a litigio en Nueva York; señal de incertidumbre, no de venta confirmada.",
+    "Sin eventos económicos de USD de alto impacto en las próximas 24 h; sin halts, depegs ni delistings de las monedas operadas.",
+    "Binance restringe transferencias con 16 proveedores bajo sanciones de la UE; impacto indirecto y acotado para las monedas del bot."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-19T07:44:13+00:00",
-  "valido_hasta": "2026-12-19T10:44:13+00:00",
+  "generado": "2026-12-19T14:00:22+00:00",
+  "valido_hasta": "2026-12-19T17:00:22+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": 1.52,
-    "noticias_analizadas": 18,
-    "articulos_leidos": 8,
+    "cambio_mercado_24h": 2.25,
+    "noticias_analizadas": 11,
+    "articulos_leidos": 5,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -31,14 +32,14 @@
   },
   "titulares": [
     {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Gala Hacker Mints 3.5B Tokens and Sends $4.6M to Tornado Cash",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/security/gala-games-bridge-exploit-3-5-billion-minted-tornado-cash/"
     },
     {
-      "titulo": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "XRP Price Nears $0.80 Even as ETFs Log Zero Flows on 9 of 13 Trading Days",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/finance/xrp-price-nears-0-80-as-etfs-log-zero-flows-on-9-of-13-days/"
     },
     {
       "titulo": "Dormant Bitcoin Whale Movements Exceed $343 Million in Roughly 45 Hours",
@@ -46,30 +47,30 @@
       "link": "https://news.bitcoin.com/featured/dormant-bitcoin-movements-exceed-343-million-in-roughly-45-hours/"
     },
     {
-      "titulo": "Aave DAO Considers Proposal to Commit $53 Million to Close Deficit From April Exploit",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/altcoins/aave-dao-could-commit-53-million-close-deficit-april-exploit/"
+      "titulo": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
     },
     {
-      "titulo": "Binance Restricts Transfers With 16 Providers Under New EU Sanctions",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/exchanges/binance-restricts-transfers-with-16-providers-under-new-eu-sanctions/"
+      "titulo": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     {
-      "titulo": "Solana Firm Forward Posts $548M Loss, Refinances Debt to Avert Forced SOL Sales",
+      "titulo": "Bitcoin Price Retakes $47K as Record 14-Day Fear Streak Finally Ends",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/finance/solana-firm-forward-548m-loss-refinances-debt-avert-forced-sol-sales/"
+      "link": "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-record-fear-streak-ends-shorts-liquidated/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6614,
+    "input_tokens": 5171,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 627,
+    "output_tokens": 804,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
