@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 13 (miedo extremo) y la capitalización total cae un 5.52% en 24 h, con una tendencia de cinco días a la baja desde niveles ya bajos. Las noticias apuntan a un entorno macro débil y a presión sobre el sector, pero no hay un hackeo, una acción regulatoria grave contra una moneda concreta ni un dato macro de alto impacto en las próximas 24 h. Por ello se recomienda cautela general (compras con la mitad del tamaño) y no una pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 13, con tendencia a la baja en 7 días) y la capitalización total cae un 5.39% en 24 h, con BTC cerca de 46.8k y hundido casi un 50% en el año según las noticias. No hay eventos macro de alto impacto en las próximas 24 h ni riesgo grave o anómalo en una moneda concreta, pero el entorno de volatilidad y debilidad justifica operar con la mitad del tamaño. No se detecta un hackeo de exchange o red activo que requiera pausa ni alerta sobre posiciones.",
   "motivos": [
-    "Miedo extremo (índice 13) con tendencia descendente durante la última semana (de 13 a 5-6 y ligera recuperación a 6).",
-    "Capitalización total cripto -5.52% en 24 h, por debajo del umbral de -7% que justificaría pausa.",
-    "Noticias de debilidad macro (bolsas en mal inicio de diciembre, señales de posible recesión) e incertidumbre elevada, sin evento macro de alto impacto en 24 h.",
-    "Sin hackeos, halts, depegs ni deslistados en las monedas operadas; las noticias sobre quiebra de un exchange y sanciones UE no afectan directamente a las monedas del bot.",
-    "Ninguna moneda muestra una situación anómala que requiera un tratamiento más prudente individual."
+    "Índice Miedo/Codicia en 13 (Extreme Fear) con serie descendente desde 13 hasta 5-6 en la última semana.",
+    "Capitalización total cripto -5.39% en 24 h, con noticias de caída del mercado y derivados apalancados sujetos a expiración de ~12.000 M$ en opciones el 25 de diciembre.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no se justifica pausa macro.",
+    "Las noticias sobre hackeos (Binance, Corea del Norte) son históricas y no describen un incidente activo ni anomalía en las monedas que opera el bot; no se detecta halt, depeg ni delist.",
+    "Sin señales de riesgo grave e inmediato que requieran revisar posiciones abiertas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-20T11:57:52+00:00",
-  "valido_hasta": "2026-12-20T14:57:52+00:00",
+  "generado": "2026-12-20T17:10:00+00:00",
+  "valido_hasta": "2026-12-20T20:10:00+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": -5.52,
-    "noticias_analizadas": 15,
+    "cambio_mercado_24h": -5.39,
+    "noticias_analizadas": 20,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -31,45 +31,45 @@
   },
   "titulares": [
     {
+      "titulo": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months"
+    },
+    {
+      "titulo": "Here’s what happened in crypto today",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
       "titulo": "BNB Price Is More Tied to Binance Flows Than at Any Point Since 2019",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/"
     },
     {
-      "titulo": "EU Bans Transactions With 7 Russian Crypto Firms in New Sweep",
+      "titulo": "Are Memecoins Dead? The Case for a Comeback After an 88% Crash",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/meme-coins/are-memecoins-dead/"
+    },
+    {
+      "titulo": "Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/eu-bans-transactions-with-7-russian-crypto-firms-in-new-sweep/"
+      "link": "https://news.bitcoin.com/finance/top-20-crypto-stocks-plunge-45-as-bitcoin-halves-in-2026/"
     },
     {
       "titulo": "To Freeze or Not to Freeze? — Week in Review",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/opinion-and-analysis/to-freeze-or-not-to-freeze-week-in-review/"
-    },
-    {
-      "titulo": "Ethereum’s Cryptography Warning, Bitcoin’s Upgrade Debate, and More – Weekly Recap",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/ethereums-cryptography-warning-bitcoins-upgrade-debate-and-more-weekly-recap/"
-    },
-    {
-      "titulo": "An Exchange Has Filed for Bankruptcy. How Do You Protect Your Claim?",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/an-exchange-has-filed-for-bankruptcy-how-do-you-protect-your-claim/"
-    },
-    {
-      "titulo": "Dubai Licenses Bitget for Crypto Exchange and Retail Margin Trading",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/dubai-licenses-bitget-for-crypto-exchange-and-retail-margin-trading/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6197,
+    "input_tokens": 6834,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 587,
+    "output_tokens": 611,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
