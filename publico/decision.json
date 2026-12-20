@@ -1,25 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 13, con tendencia descendente en 7 días) y la capitalización total cae un 3.63% en 24 h, sin que haya un evento de liquidaciones confirmado ni un exploit concreto. No hay datos macro de alto impacto en las próximas 24 h. Se elige cautela general por la volatilidad y el sentimiento negativo, sin pausa ni alerta sobre posiciones.",
+  "resumen": "El índice Miedo/Codicia está en 13 (miedo extremo) y la capitalización total cae un 5.52% en 24 h, con una tendencia de cinco días a la baja desde niveles ya bajos. Las noticias apuntan a un entorno macro débil y a presión sobre el sector, pero no hay un hackeo, una acción regulatoria grave contra una moneda concreta ni un dato macro de alto impacto en las próximas 24 h. Por ello se recomienda cautela general (compras con la mitad del tamaño) y no una pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 13 (Extreme Fear) y en mínimos recientes (6-5 en los últimos días).",
-    "Capitalización total cripto -3.63% en 24 h, caída notable pero por debajo del umbral de -7% que justificaría pausa.",
-    "Noticias negativas relevantes pero no graves: sanciones UE a firmas rusas, perspectivas bajistas de analistas (McGlone) y la quiebra de un exchange sin nombre en el extracto; no hay moneda del listado afectada directamente.",
-    "Sin eventos macro de alto impacto USD en 24 h; el alza de tipos de la Fed ya es conocida y no requiere pausa.",
-    "Ninguna moneda muestra situación anómala (halt, depeg o delist)."
+    "Miedo extremo (índice 13) con tendencia descendente durante la última semana (de 13 a 5-6 y ligera recuperación a 6).",
+    "Capitalización total cripto -5.52% en 24 h, por debajo del umbral de -7% que justificaría pausa.",
+    "Noticias de debilidad macro (bolsas en mal inicio de diciembre, señales de posible recesión) e incertidumbre elevada, sin evento macro de alto impacto en 24 h.",
+    "Sin hackeos, halts, depegs ni deslistados en las monedas operadas; las noticias sobre quiebra de un exchange y sanciones UE no afectan directamente a las monedas del bot.",
+    "Ninguna moneda muestra una situación anómala que requiera un tratamiento más prudente individual."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-20T06:03:37+00:00",
-  "valido_hasta": "2026-12-20T09:03:37+00:00",
+  "generado": "2026-12-20T11:57:52+00:00",
+  "valido_hasta": "2026-12-20T14:57:52+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": -3.63,
-    "noticias_analizadas": 9,
-    "articulos_leidos": 7,
+    "cambio_mercado_24h": -5.52,
+    "noticias_analizadas": 15,
+    "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -31,14 +31,24 @@
   },
   "titulares": [
     {
+      "titulo": "BNB Price Is More Tied to Binance Flows Than at Any Point Since 2019",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/"
+    },
+    {
       "titulo": "EU Bans Transactions With 7 Russian Crypto Firms in New Sweep",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/regulation-and-legal/eu-bans-transactions-with-7-russian-crypto-firms-in-new-sweep/"
     },
     {
-      "titulo": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027",
+      "titulo": "To Freeze or Not to Freeze? — Week in Review",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/price-predictions/mcglone-doubles-down-on-10k-bitcoin-crash-call-for-2027/"
+      "link": "https://news.bitcoin.com/opinion-and-analysis/to-freeze-or-not-to-freeze-week-in-review/"
+    },
+    {
+      "titulo": "Ethereum’s Cryptography Warning, Bitcoin’s Upgrade Debate, and More – Weekly Recap",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/ethereums-cryptography-warning-bitcoins-upgrade-debate-and-more-weekly-recap/"
     },
     {
       "titulo": "An Exchange Has Filed for Bankruptcy. How Do You Protect Your Claim?",
@@ -49,27 +59,17 @@
       "titulo": "Dubai Licenses Bitget for Crypto Exchange and Retail Margin Trading",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/regulation-and-legal/dubai-licenses-bitget-for-crypto-exchange-and-retail-margin-trading/"
-    },
-    {
-      "titulo": "DOJ Targets $1M in Frozen Crypto After Man’s 401(k) Was Hit by Scam",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/doj-targets-1m-in-frozen-crypto-after-mans-401-k-was-hit-by-scam/"
-    },
-    {
-      "titulo": "Kalshi CEO Backs CFTC Rules as State Regulators Crack Down",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/kalshi-ceo-backs-cftc-rules-as-state-regulators-crack-down/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5280,
+    "input_tokens": 6197,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 547,
+    "output_tokens": 587,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
