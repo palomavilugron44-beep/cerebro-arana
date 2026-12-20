@@ -1,24 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 12 (miedo extremo) tras una semana de caídas, aunque hoy el mercado rebota (BTC +2.6% en 24 h, capitalización total -0.21%). No hay eventos macro de alto impacto en las próximas 24 h y no hay caídas bruscas en curso. Se recomienda cautela general por el miedo extremo y, en ETH, por el exploit del puente de Gala, que no es grave para la red Ethereum en sí.",
+  "resumen": "El índice Miedo/Codicia está en 13 (Extreme Fear) y ha caído durante los últimos 7 días, mientras BTC rebotó cerca de un 7% en 24 h hasta unos 47.000 USD tras una semana bajista. No hay eventos macro de alto impacto en las próximas 24 h ni caídas bruscas de la capitalización total (-0.8% en 24 h), pero el miedo extremo justifica operar con cautela. Ningún riesgo es grave e inminente, así que no se recomienda pausar.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear) con tendencia bajista durante la última semana: incertidumbre elevada.",
-    "Exploit del puente de Gala Games (~5.8M USD) con tokens acuñados sin autorización; riesgo de seguridad en un puente que opera sobre Ethereum.",
-    "Sin eventos macro USD de alto impacto en 24 h y la capitalización total apenas varía (-0.21%): no hay motivo para pausa.",
-    "Rebote de precios en 24 h (BTC +2.6%, SOL +3.8%, DOGE +3.9%) sin caída brusca del mercado en curso."
+    "Índice Miedo/Codicia en 13 (Extreme Fear) con tendencia descendente en los últimos 7 días (de 13 a 5-6 y ligero repunte a 6)",
+    "Rebote de BTC de +7.4% en 24 h tras una semana bajista; analistas dudan de que haya un suelo duradero",
+    "Capitalización total con -0.8% en 24 h, sin caída brusca que active pausa",
+    "Sin eventos macro USD de alto impacto en las próximas 24 h",
+    "Noticias sobre el hackeo de Hylo (auditoría fallida) son de un protocolo concreto, sin afectar a las monedas operadas; las noticias de cuántica y las previsiones bajistas son ruido de horizonte 2027"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-19T21:59:17+00:00",
-  "valido_hasta": "2026-12-20T00:59:17+00:00",
+  "generado": "2026-12-20T00:43:37+00:00",
+  "valido_hasta": "2026-12-20T03:43:37+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 12,
-    "cambio_mercado_24h": -0.21,
+    "miedo_codicia": 13,
+    "cambio_mercado_24h": -0.8,
     "noticias_analizadas": 11,
-    "articulos_leidos": 5,
+    "articulos_leidos": 6,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -29,11 +30,6 @@
     "eventos_usd_24h": 0
   },
   "titulares": [
-    {
-      "titulo": "Gala Hacker Mints 3.5B Tokens and Sends $4.6M to Tornado Cash",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/security/gala-games-bridge-exploit-3-5-billion-minted-tornado-cash/"
-    },
     {
       "titulo": "Bitcoin’s Weekend Price Rally Above $47K Masks Mounting Christmas Selling Pressure",
       "fuente": "Bitcoin.com",
@@ -55,20 +51,25 @@
       "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million"
     },
     {
-      "titulo": "SEC Kills 21-Year-Old Stock Rule, Opening Door for Tokenized Shares",
+      "titulo": "Kalshi CEO Backs CFTC Rules as State Regulators Crack Down",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/sec-repeals-rule-611-order-protection-tokenized-stocks/"
+      "link": "https://news.bitcoin.com/regulation-and-legal/kalshi-ceo-backs-cftc-rules-as-state-regulators-crack-down/"
+    },
+    {
+      "titulo": "Bitcoin’s 10 Biggest Headwinds and Tailwinds Heading Into 2027",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/bitcoins-10-biggest-headwinds-and-tailwinds-heading-into-2027/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5129,
+    "input_tokens": 5357,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 619,
+    "output_tokens": 571,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
