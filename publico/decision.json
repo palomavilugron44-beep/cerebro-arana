@@ -1,25 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 13, con tendencia a la baja en 7 días) y la capitalización total cae un 5.39% en 24 h, con BTC cerca de 46.8k y hundido casi un 50% en el año según las noticias. No hay eventos macro de alto impacto en las próximas 24 h ni riesgo grave o anómalo en una moneda concreta, pero el entorno de volatilidad y debilidad justifica operar con la mitad del tamaño. No se detecta un hackeo de exchange o red activo que requiera pausa ni alerta sobre posiciones.",
+  "resumen": "El mercado cripto está en miedo extremo (índice 13, con tendencia descendente en 7 días) y la capitalización total cae un 5.05% en 24 h, en un mercado bajista prolongado con BTC cerca de 46.6k USD. No hay eventos macro de alto impacto en las próximas 24 h ni hackeos o problemas de seguridad que afecten directamente a las monedas operadas, así que no se justifica pausar. Se recomienda cautela general por la volatilidad y el miedo extremo, sin medidas específicas por moneda.",
   "motivos": [
-    "Índice Miedo/Codicia en 13 (Extreme Fear) con serie descendente desde 13 hasta 5-6 en la última semana.",
-    "Capitalización total cripto -5.39% en 24 h, con noticias de caída del mercado y derivados apalancados sujetos a expiración de ~12.000 M$ en opciones el 25 de diciembre.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no se justifica pausa macro.",
-    "Las noticias sobre hackeos (Binance, Corea del Norte) son históricas y no describen un incidente activo ni anomalía en las monedas que opera el bot; no se detecta halt, depeg ni delist.",
-    "Sin señales de riesgo grave e inmediato que requieran revisar posiciones abiertas."
+    "Índice Miedo/Codicia en 13 (Extreme Fear), con lectura de 7 días cayendo desde 13 hasta 5-6: miedo extremo sostenido.",
+    "Capitalización total -5.05% en 24 h, sin llegar al umbral de -7% que justificaría pausa.",
+    "Mercado bajista: BTC cae cerca de 47% en el año según las noticias, con alta volatilidad y derivados con mucha exposición antes de vencimientos de Navidad.",
+    "Noticias de robos (Binance, Corea del Norte) y temas cuánticos son relevantes pero no constituyen un riesgo grave e inmediato para las monedas operadas.",
+    "No hay eventos macro de alto impacto en las próximas 24 h; no se detecta halt, depeg ni delist en las 10 monedas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-20T17:10:00+00:00",
-  "valido_hasta": "2026-12-20T20:10:00+00:00",
+  "generado": "2026-12-20T21:26:26+00:00",
+  "valido_hasta": "2026-12-21T00:26:26+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": -5.39,
-    "noticias_analizadas": 20,
-    "articulos_leidos": 8,
+    "cambio_mercado_24h": -5.05,
+    "noticias_analizadas": 15,
+    "articulos_leidos": 6,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -41,11 +41,6 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "BNB Price Is More Tied to Binance Flows Than at Any Point Since 2019",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/"
-    },
-    {
       "titulo": "Are Memecoins Dead? The Case for a Comeback After an 88% Crash",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/meme-coins/are-memecoins-dead/"
@@ -56,20 +51,25 @@
       "link": "https://news.bitcoin.com/finance/top-20-crypto-stocks-plunge-45-as-bitcoin-halves-in-2026/"
     },
     {
-      "titulo": "To Freeze or Not to Freeze? — Week in Review",
+      "titulo": "The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/opinion-and-analysis/to-freeze-or-not-to-freeze-week-in-review/"
+      "link": "https://news.bitcoin.com/featured/the-anatomy-of-bitcoins-2026-bear-market-and-the-road-to-2027/"
+    },
+    {
+      "titulo": "Bitcoin Derivatives Traders Face a $12 Billion Christmas Reckoning",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-derivatives-traders-face-a-12-billion-christmas-reckoning/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6834,
+    "input_tokens": 5806,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 611,
+    "output_tokens": 600,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
