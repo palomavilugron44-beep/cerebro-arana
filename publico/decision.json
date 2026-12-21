@@ -1,25 +1,30 @@
 {
   "modo": "cautela",
-  "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 14, con tendencia descendente en 7 días) y la capitalización total cae -6.33% en 24 h, cerca del umbral de pausa de -7%. No hay eventos macro de alto impacto en las próximas 24 h ni hackeos o acciones regulatorias graves confirmados para las monedas operadas, así que la pausa no está justificada. Se recomienda cautela general: la incertidumbre es elevada, pero las señales no llegan a riesgo grave.",
+  "monedas": {
+    "DOGEUSDT": {
+      "modo": "pausa",
+      "motivo": "Exploit en el puente de DOGE (acuñación de 2 septillones de DOGE falsos en Ethereum y BNB Chain, ~5 M$ perdidos): anomalía de seguridad grave en la moneda.",
+      "multiplicador_riesgo": 0.0
+    }
+  },
+  "resumen": "El índice Miedo/Codicia está en 14 (miedo extremo, con tendencia a la baja durante 7 días) y la capitalización total cae un 4.07% en 24 h, lo que justifica cautela global. No hay eventos macro de alto impacto en las próximas 24 h. DOGE tiene un riesgo concreto: un exploit en su puente con pérdidas de unos 5 M$, así que se pausan sus compras nuevas.",
   "motivos": [
-    "Índice Miedo/Codicia en 14 (Extreme Fear), con caída sostenida durante 7 días.",
-    "Capitalización total -6.33% en 24 h, cerca pero por debajo del umbral de -7% para pausa.",
-    "Noticias negativas relevantes (fuga de fondos en ETFs de XRP, rebaja de precio de BTC bajo 47.000 USD, posible riesgo de opciones con vencimiento el 25 de diciembre), pero sin incidente de seguridad confirmado ni acción regulatoria grave.",
-    "Sin eventos macro USD de alto impacto en las próximas 24 h.",
-    "Ninguna moneda muestra situación anómala (halt, depeg o delist) según los datos."
+    "Miedo extremo (14) con racha descendente de 7 días (de 14 a 5).",
+    "Capitalización total -4.07% en 24 h, con BTC por debajo de 47.000 USD y presión vendedora.",
+    "Exploit en el puente de DOGE: acuñación de DOGE sin respaldo en Ethereum y BNB Chain, unos 5 M$ perdidos.",
+    "Sin eventos macro de alto impacto en las próximas 24 h; resto de noticias sin riesgo grave concreto."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-21T01:05:34+00:00",
-  "valido_hasta": "2026-12-21T04:05:34+00:00",
+  "generado": "2026-12-21T07:09:14+00:00",
+  "valido_hasta": "2026-12-21T10:09:14+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 14,
-    "cambio_mercado_24h": -6.33,
+    "cambio_mercado_24h": -4.07,
     "noticias_analizadas": 15,
-    "articulos_leidos": 7,
+    "articulos_leidos": 4,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -31,14 +36,19 @@
   },
   "titulares": [
     {
-      "titulo": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months"
+      "titulo": "Here’s what happened in crypto today",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "titulo": "Polymarket Gives XRP Price Just 14% Odds of Hitting $2 Before 2028",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/crypto-news/polymarket-gives-xrp-price-just-14-odds-of-hitting-2-before-2028/"
+    },
+    {
+      "titulo": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge"
     },
     {
       "titulo": "Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach",
@@ -51,25 +61,20 @@
       "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
     },
     {
-      "titulo": "Are Memecoins Dead? The Case for a Comeback After an 88% Crash",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/meme-coins/are-memecoins-dead/"
-    },
-    {
-      "titulo": "Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/finance/top-20-crypto-stocks-plunge-45-as-bitcoin-halves-in-2026/"
+      "titulo": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6181,
+    "input_tokens": 5341,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 554,
+    "output_tokens": 561,
     "output_tokens_details": {
       "thinking_tokens": 0
     },

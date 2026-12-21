@@ -2,7 +2,9 @@
   "ultimo_resumen": "2026-12-20",
   "huella": {
     "modo": "cautela",
-    "monedas": {},
+    "monedas": {
+      "DOGEUSDT": "pausa"
+    },
     "alerta": ""
   }
 }
