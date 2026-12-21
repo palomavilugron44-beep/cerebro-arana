@@ -1,34 +1,29 @@
 {
   "modo": "cautela",
-  "monedas": {
-    "DOGEUSDT": {
-      "modo": "pausa",
-      "motivo": "Exploit en el puente de DOGE (acuñación de 2 septillones de DOGE falsos en Ethereum y BNB Chain, ~5 M$ perdidos): anomalía de seguridad grave en la moneda.",
-      "multiplicador_riesgo": 0.0
-    }
-  },
-  "resumen": "El índice Miedo/Codicia está en 14 (miedo extremo, con tendencia a la baja durante 7 días) y la capitalización total cae un 4.07% en 24 h, lo que justifica cautela global. No hay eventos macro de alto impacto en las próximas 24 h. DOGE tiene un riesgo concreto: un exploit en su puente con pérdidas de unos 5 M$, así que se pausan sus compras nuevas.",
+  "monedas": {},
+  "resumen": "El mercado está en miedo extremo (índice 14, tendencia a la baja en 7 días) con la capitalización total cayendo -4.25% en 24 h y salidas de ETFs de Bitcoin por unos 900 M$ semanales. No hay eventos macro de alto impacto en las próximas 24 h, pero la presión vendedora y la volatilidad justifican cautela global. Las monedas del bot no muestran una caída de las de -7% ni una anomalía propia; el problema de seguridad de TAC no está entre las monedas que opera el bot.",
   "motivos": [
-    "Miedo extremo (14) con racha descendente de 7 días (de 14 a 5).",
-    "Capitalización total -4.07% en 24 h, con BTC por debajo de 47.000 USD y presión vendedora.",
-    "Exploit en el puente de DOGE: acuñación de DOGE sin respaldo en Ethereum y BNB Chain, unos 5 M$ perdidos.",
-    "Sin eventos macro de alto impacto en las próximas 24 h; resto de noticias sin riesgo grave concreto."
+    "Miedo extremo (índice 14) con cinco lecturas consecutivas a la baja en la última semana.",
+    "Capitalización total -4.25% en 24 h y BTC por debajo de 46.000 USD con 270 M$ en liquidaciones.",
+    "Salidas de ETFs spot de BTC de unos 902 M$ en la última semana y apalancamiento elevado según Glassnode.",
+    "Todas las monedas de la lista del bot caen entre -2.8% y -6.4% en 24 h; LTC y ADA son las más golpeadas.",
+    "Sin eventos macro de alto impacto en 24 h; el hackeo de TAC y el exploit de Kai Finance afectan a activos fuera de la lista del bot."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-21T07:09:14+00:00",
-  "valido_hasta": "2026-12-21T10:09:14+00:00",
+  "generado": "2026-12-21T17:49:33+00:00",
+  "valido_hasta": "2026-12-21T20:49:33+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 14,
-    "cambio_mercado_24h": -4.07,
-    "noticias_analizadas": 15,
-    "articulos_leidos": 4,
+    "cambio_mercado_24h": -4.25,
+    "noticias_analizadas": 41,
+    "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
-      "Decrypt": 37,
+      "Decrypt": 35,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -36,45 +31,45 @@
   },
   "titulares": [
     {
-      "titulo": "Here’s what happened in crypto today",
+      "titulo": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Polymarket Gives XRP Price Just 14% Odds of Hitting $2 Before 2028",
+      "titulo": "Bears Keep Tugging Bitcoin’s Price Below $45K as Glassnode Flags Year-End Risks",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/crypto-news/polymarket-gives-xrp-price-just-14-odds-of-hitting-2-before-2028/"
+      "link": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
     },
     {
-      "titulo": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge"
-    },
-    {
-      "titulo": "Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-slips-2-in-a-week-as-50k-remains-out-of-reach/"
-    },
-    {
-      "titulo": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
-    },
-    {
-      "titulo": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "titulo": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Bitcoin ETFs Lose $902M as Ether Ends 11-Week Losing Streak",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-etfs-lose-902m-as-ether-ends-11-week-losing-streak/"
+    },
+    {
+      "titulo": "Kai Finance Halts Operations After $448,000 Exploit Hits Five Sui Vaults",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/security/kai-finance-halts-operations-after-448-000-exploit-hits-five-sui-vaults/"
+    },
+    {
+      "titulo": "ONDO Price Crashes as Battle Over Late Founder’s $1.1 Billion Estate Intensifies",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/ondo-price-crashes-battle-over-late-founders-1-1-billion-estate-intensifies/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5341,
+    "input_tokens": 9426,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 561,
+    "output_tokens": 634,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
