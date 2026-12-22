@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 14, tendencia a la baja en 7 días) con la capitalización total cayendo -4.25% en 24 h y salidas de ETFs de Bitcoin por unos 900 M$ semanales. No hay eventos macro de alto impacto en las próximas 24 h, pero la presión vendedora y la volatilidad justifican cautela global. Las monedas del bot no muestran una caída de las de -7% ni una anomalía propia; el problema de seguridad de TAC no está entre las monedas que opera el bot.",
+  "resumen": "El miedo extremo (índice 12, con tendencia descendente en 7 días) y una caída de la capitalización total del -3.94% en 24 h sitúan al mercado en un entorno de alta incertidumbre. BTC ha caído por debajo de 45.000 USD con 270 millones en liquidaciones y salidas de ETF cercanas a 1.000 millones semanales, y las tensiones con Irán elevan el riesgo macro. No hay un evento de alto impacto en las próximas 24 h ni un exploit que afecte a las monedas operadas, así que se recomienda cautela global y no pausa.",
   "motivos": [
-    "Miedo extremo (índice 14) con cinco lecturas consecutivas a la baja en la última semana.",
-    "Capitalización total -4.25% en 24 h y BTC por debajo de 46.000 USD con 270 M$ en liquidaciones.",
-    "Salidas de ETFs spot de BTC de unos 902 M$ en la última semana y apalancamiento elevado según Glassnode.",
-    "Todas las monedas de la lista del bot caen entre -2.8% y -6.4% en 24 h; LTC y ADA son las más golpeadas.",
-    "Sin eventos macro de alto impacto en 24 h; el hackeo de TAC y el exploit de Kai Finance afectan a activos fuera de la lista del bot."
+    "Índice Miedo/Codicia en 12 (miedo extremo) y en descenso durante 7 días.",
+    "Capitalización total -3.94% en 24 h, con liquidaciones de 270 M USD y BTC por debajo de 45.000 USD.",
+    "Salidas netas de ETF de BTC de 902 M USD la semana pasada y tensiones geopolíticas (bloqueo naval de Irán) que suben el petróleo.",
+    "El exploit de la red TAC y la caída de ONDO no afectan a las monedas que opera el bot; no justifican pausa.",
+    "No hay eventos macro de alto impacto en 24 h; el riesgo de pausa no se cumple."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-21T17:49:33+00:00",
-  "valido_hasta": "2026-12-21T20:49:33+00:00",
+  "generado": "2026-12-22T00:22:49+00:00",
+  "valido_hasta": "2026-12-22T03:22:49+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 14,
-    "cambio_mercado_24h": -4.25,
-    "noticias_analizadas": 41,
+    "miedo_codicia": 12,
+    "cambio_mercado_24h": -3.94,
+    "noticias_analizadas": 40,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -30,11 +30,6 @@
     "eventos_usd_24h": 0
   },
   "titulares": [
-    {
-      "titulo": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
     {
       "titulo": "Bears Keep Tugging Bitcoin’s Price Below $45K as Glassnode Flags Year-End Risks",
       "fuente": "Bitcoin.com",
@@ -51,9 +46,14 @@
       "link": "https://news.bitcoin.com/market-updates/bitcoin-etfs-lose-902m-as-ether-ends-11-week-losing-streak/"
     },
     {
-      "titulo": "Kai Finance Halts Operations After $448,000 Exploit Hits Five Sui Vaults",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/security/kai-finance-halts-operations-after-448-000-exploit-hits-five-sui-vaults/"
+      "titulo": "US Congress passes bill to ban prediction market bets on war, death",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban"
     },
     {
       "titulo": "ONDO Price Crashes as Battle Over Late Founder’s $1.1 Billion Estate Intensifies",
@@ -62,14 +62,14 @@
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9426,
+    "input_tokens": 9349,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 634,
+    "output_tokens": 568,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
