@@ -1,25 +1,23 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El miedo extremo (índice 12, en descenso durante 7 días) y una caída de la capitalización total del -3.54% en 24 h sitúan el mercado en un entorno de alta incertidumbre, aunque sin una caída brusca de -7% ni un evento grave concreto. No hay eventos macro de alto impacto en las próximas 24 h ni noticias de hackeo, halt o acción regulatoria fuerte contra las monedas operadas. Por ello se recomienda cautela global (mitad de tamaño en compras nuevas) y no pausa.",
+  "resumen": "El índice Miedo/Codicia está en 12 (Extreme Fear) y ha caído durante siete días, con la capitalización total -2.69% en 24 h y salidas netas de ETFs de bitcoin cercanas a 2.000 M$ en diciembre. Hay un dato macro de impacto alto (Core PCE y PIB final de EE. UU.) mañana a las 13:30 UTC, dentro de las próximas 24 h, lo que justifica cautela general. No hay hackeos, halts, depegs ni acciones regulatorias graves contra las monedas operadas, así que no procede pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear), con tendencia descendente en los últimos 7 días (de 12 a 6 y vuelta a 12).",
-    "Capitalización total cripto -3.54% en 24 h, por debajo del umbral de -7% que justificaría pausa.",
-    "Todas las monedas operadas caen entre -2.2% y -5.7% en 24 h; ninguna muestra situación anómala (halt, depeg, delist).",
-    "Reportes de salidas de fondos y de posiciones cortas récord en el ETF de BlackRock (IBIT), indicando posicionamiento defensivo.",
-    "Noticias de seguridad (brecha de datos de Casa, alerta de phishing) no afectan a los activos operados ni constituyen un riesgo grave para ellos.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h."
+    "Miedo extremo (índice 12) con tendencia descendente durante 7 días",
+    "Capitalización total -2.69% en 24 h y salidas netas de ETFs de BTC (~2.000 M$ en diciembre)",
+    "Core PCE y PIB final de EE. UU. el 23/12 a las 13:30 UTC, evento macro importante dentro de 24 h",
+    "Sin señales de riesgo grave e inmediato (hackeo, halt, depeg, delist o acción regulatoria fuerte) en las monedas operadas"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-22T07:28:53+00:00",
-  "valido_hasta": "2026-12-22T10:28:53+00:00",
+  "generado": "2026-12-22T15:45:40+00:00",
+  "valido_hasta": "2026-12-22T18:45:40+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -3.54,
-    "noticias_analizadas": 27,
+    "cambio_mercado_24h": -2.69,
+    "noticias_analizadas": 41,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -28,23 +26,13 @@
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
-    "eventos_usd_24h": 0
+    "eventos_usd_24h": 2
   },
   "titulares": [
     {
-      "titulo": "Anthony Scaramucci Predicts $80K BTC Price Snapback on Fed Pivot",
+      "titulo": "Bitcoin ETFs Lose $217M as December Outflows Approach $2B",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/price-predictions/skybridges-scaramucci-predicts-80k-btc-snapback-fed-pivot/"
-    },
-    {
-      "titulo": "US Congress passes bill to ban prediction market bets on war, death",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban"
+      "link": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-lose-217m-as-december-outflows-approach-2b/"
     },
     {
       "titulo": "Here’s what happened in crypto today",
@@ -52,25 +40,35 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
+      "titulo": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
       "titulo": "Despite Rate Hikes and 27% Recession Risk, Here’s Why Devere’s CEO Is Bullish on 2027",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/featured/despite-rate-hikes-and-27-recession-risk-heres-why-deveres-ceo-is-bullish-on-2027/"
     },
     {
-      "titulo": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "titulo": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7860,
+    "input_tokens": 9667,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 624,
+    "output_tokens": 519,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
