@@ -1,24 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El miedo extremo (índice 12, con tendencia descendente en 7 días) y una caída de la capitalización total del -3.94% en 24 h sitúan al mercado en un entorno de alta incertidumbre. BTC ha caído por debajo de 45.000 USD con 270 millones en liquidaciones y salidas de ETF cercanas a 1.000 millones semanales, y las tensiones con Irán elevan el riesgo macro. No hay un evento de alto impacto en las próximas 24 h ni un exploit que afecte a las monedas operadas, así que se recomienda cautela global y no pausa.",
+  "resumen": "El miedo extremo (índice 12, en descenso durante 7 días) y una caída de la capitalización total del -3.54% en 24 h sitúan el mercado en un entorno de alta incertidumbre, aunque sin una caída brusca de -7% ni un evento grave concreto. No hay eventos macro de alto impacto en las próximas 24 h ni noticias de hackeo, halt o acción regulatoria fuerte contra las monedas operadas. Por ello se recomienda cautela global (mitad de tamaño en compras nuevas) y no pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (miedo extremo) y en descenso durante 7 días.",
-    "Capitalización total -3.94% en 24 h, con liquidaciones de 270 M USD y BTC por debajo de 45.000 USD.",
-    "Salidas netas de ETF de BTC de 902 M USD la semana pasada y tensiones geopolíticas (bloqueo naval de Irán) que suben el petróleo.",
-    "El exploit de la red TAC y la caída de ONDO no afectan a las monedas que opera el bot; no justifican pausa.",
-    "No hay eventos macro de alto impacto en 24 h; el riesgo de pausa no se cumple."
+    "Índice Miedo/Codicia en 12 (Extreme Fear), con tendencia descendente en los últimos 7 días (de 12 a 6 y vuelta a 12).",
+    "Capitalización total cripto -3.54% en 24 h, por debajo del umbral de -7% que justificaría pausa.",
+    "Todas las monedas operadas caen entre -2.2% y -5.7% en 24 h; ninguna muestra situación anómala (halt, depeg, delist).",
+    "Reportes de salidas de fondos y de posiciones cortas récord en el ETF de BlackRock (IBIT), indicando posicionamiento defensivo.",
+    "Noticias de seguridad (brecha de datos de Casa, alerta de phishing) no afectan a los activos operados ni constituyen un riesgo grave para ellos.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-22T00:22:49+00:00",
-  "valido_hasta": "2026-12-22T03:22:49+00:00",
+  "generado": "2026-12-22T07:28:53+00:00",
+  "valido_hasta": "2026-12-22T10:28:53+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -3.94,
-    "noticias_analizadas": 40,
+    "cambio_mercado_24h": -3.54,
+    "noticias_analizadas": 27,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -31,19 +32,9 @@
   },
   "titulares": [
     {
-      "titulo": "Bears Keep Tugging Bitcoin’s Price Below $45K as Glassnode Flags Year-End Risks",
+      "titulo": "Anthony Scaramucci Predicts $80K BTC Price Snapback on Fed Pivot",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
-    },
-    {
-      "titulo": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Bitcoin ETFs Lose $902M as Ether Ends 11-Week Losing Streak",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-etfs-lose-902m-as-ether-ends-11-week-losing-streak/"
+      "link": "https://news.bitcoin.com/price-predictions/skybridges-scaramucci-predicts-80k-btc-snapback-fed-pivot/"
     },
     {
       "titulo": "US Congress passes bill to ban prediction market bets on war, death",
@@ -56,20 +47,30 @@
       "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban"
     },
     {
-      "titulo": "ONDO Price Crashes as Battle Over Late Founder’s $1.1 Billion Estate Intensifies",
+      "titulo": "Here’s what happened in crypto today",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Despite Rate Hikes and 27% Recession Risk, Here’s Why Devere’s CEO Is Bullish on 2027",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/ondo-price-crashes-battle-over-late-founders-1-1-billion-estate-intensifies/"
+      "link": "https://news.bitcoin.com/featured/despite-rate-hikes-and-27-recession-risk-heres-why-deveres-ceo-is-bullish-on-2027/"
+    },
+    {
+      "titulo": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9349,
+    "input_tokens": 7860,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 568,
+    "output_tokens": 624,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
