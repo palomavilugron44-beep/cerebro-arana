@@ -1,29 +1,30 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 10, en mínimos de la semana) con la capitalización total cayendo un -1.05% en 24 h y BTC rebotando desde ~49.600 hasta ~46.800 tras no superar 50.000. Hay un hackeo de 13,6 M$ en el exchange turco Paribu, con retiradas ya reanudadas y la empresa pagando las pérdidas, y no hay eventos macro de alto impacto en las próximas 24 h. Ante esta incertidumbre elevada, pero sin riesgo grave ni caída brusca del mercado, conviene cautela general (mitad de tamaño) y no pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 10, mínimo de 7 días) con la capitalización total cayendo -3,03% en 24 h, impulsado por inflación de EE. UU. por encima de lo previsto y expectativas de subida de tipos de la Fed en enero. No hay eventos macro de alto impacto en las próximas 24 h ni una caída de tipo liquidación masiva que justifique pausar. Se elige cautela general por la incertidumbre elevada, con cautela adicional en XRP (exploit en el ecosistema XRPL) y SOL (caída y apalancamiento abierto).",
   "motivos": [
-    "Índice Miedo/Codicia en 10 (Extreme Fear), con la serie de 7 días siempre por debajo de 15.",
-    "Capitalización total -1.05% en 24 h, sin caída brusca de -7% ni liquidaciones masivas.",
-    "Hackeo de 13,6 M$ en hot wallets de Paribu (exchange turco, no Binance); operaciones restablecidas y reembolso prometido, sin afectar a las monedas operadas.",
-    "BTC rechazado cerca de 50.000 y con expectativas de más subidas de tipos (inflación), lo que aumenta la incertidumbre.",
-    "Sin eventos macro USD de alto impacto en las próximas 24 h, por lo que no se justifica pausa."
+    "Índice Miedo/Codicia en 10 (Extreme Fear) con tendencia bajista en 7 días.",
+    "Capitalización total -3,03% en 24 h y BTC cerca de 47.000 USD tras un dato de inflación (PCE 3,8% anual) por encima de lo esperado.",
+    "Probabilidad de subida de tipos en enero estimada en 85% según el mercado; salidas de ETF de BTC de unos 2.000 M$ en diciembre.",
+    "Exploit de claves privadas en Evernode (XRP Ledger) con más de 2.000 cuentas afectadas; pérdidas de unos 38.000 USD, impacto limitado al ecosistema.",
+    "XRP cayó 19% en un mes con vendedores dominando en Binance; precio cerca de 0,75 USD.",
+    "SOL -3,83% en 24 h con unos 354.000 SOL más en posiciones abiertas de futuros."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-23T16:28:42+00:00",
-  "valido_hasta": "2026-12-23T19:28:42+00:00",
+  "generado": "2026-12-23T21:53:24+00:00",
+  "valido_hasta": "2026-12-24T00:53:24+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 10,
-    "cambio_mercado_24h": -1.05,
-    "noticias_analizadas": 36,
+    "cambio_mercado_24h": -3.03,
+    "noticias_analizadas": 37,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
-      "Decrypt": 36,
+      "Decrypt": 37,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -31,19 +32,24 @@
   },
   "titulares": [
     {
-      "titulo": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes",
+      "titulo": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/security/evernode-exploit-drains-over-2000-accounts-evr-token-plunges/"
+    },
+    {
+      "titulo": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
       "fuente": "CoinDesk",
       "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
     },
     {
-      "titulo": "Bitcoin Shorts Liquidated for $229 Million. Is $50,000 Next?",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-short-liquidations-50000/"
-    },
-    {
-      "titulo": "Tokenized Stocks Without Knowing It’s Crypto – Gabe Otte, CEO of Dinari",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/interview/tokenized-stocks-without-knowing-its-crypto-gabe-otte-ceo-of-dinari/"
+      "titulo": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors"
     },
     {
       "titulo": "Here’s what happened in crypto today",
@@ -51,25 +57,20 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "XRP ETF Down 82% From Its Peak, Plans 1-for-10 Reverse Split",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/finance/xrp-etf-xrpi-1-for-10-reverse-split-december-29/"
-    },
-    {
-      "titulo": "XRP Deposit Gap More Than Doubles on Binance. Is a Selloff Next?",
+      "titulo": "EU Crypto Sanctions Will Hit Exchanges Brussels Never Named",
       "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/altcoin-news/xrp-deposit-gap-binance/"
+      "link": "https://www.newsbtc.com/crypto-news/eu-crypto-sanctions-kyrgyzstan/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8952,
+    "input_tokens": 8990,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 610,
+    "output_tokens": 941,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
