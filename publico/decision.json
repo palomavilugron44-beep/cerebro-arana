@@ -1,74 +1,75 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 10 (miedo extremo) y lleva una semana en mínimos, aunque el mercado rebota (capitalización +2.44% en 24 h y BTC cerca de 47.000 USD tras subir desde ~45.440). Hay un dato macro de impacto alto hoy a las 13:30 UTC (Core PCE y PIB final de EE. UU.), dentro de las próximas 24 h, lo que justifica prudencia. No hay un hackeo, caída brusca ni anomalía que requiera pausa; las noticias de hackeos (Paribu, informe de Chainalysis) son relevantes pero no afectan directamente a las monedas operadas.",
+  "resumen": "El mercado está en miedo extremo (índice 10, en mínimos de la semana) con la capitalización total cayendo un -1.05% en 24 h y BTC rebotando desde ~49.600 hasta ~46.800 tras no superar 50.000. Hay un hackeo de 13,6 M$ en el exchange turco Paribu, con retiradas ya reanudadas y la empresa pagando las pérdidas, y no hay eventos macro de alto impacto en las próximas 24 h. Ante esta incertidumbre elevada, pero sin riesgo grave ni caída brusca del mercado, conviene cautela general (mitad de tamaño) y no pausa.",
   "motivos": [
-    "Miedo extremo (índice 10) con valores bajos durante los últimos 7 días.",
-    "Evento macro de impacto alto (Core PCE y PIB final de EE. UU.) a las 13:30 UTC, dentro de las próximas 24 h.",
-    "Volatilidad reciente elevada: BTC pasó de ~45.440 a 49.300 y volvió a ~47.000 en el mismo día.",
-    "Sin caída brusca del mercado, sin anomalía de moneda ni hackeo que afecte a las monedas operadas, por lo que no procede pausa."
+    "Índice Miedo/Codicia en 10 (Extreme Fear), con la serie de 7 días siempre por debajo de 15.",
+    "Capitalización total -1.05% en 24 h, sin caída brusca de -7% ni liquidaciones masivas.",
+    "Hackeo de 13,6 M$ en hot wallets de Paribu (exchange turco, no Binance); operaciones restablecidas y reembolso prometido, sin afectar a las monedas operadas.",
+    "BTC rechazado cerca de 50.000 y con expectativas de más subidas de tipos (inflación), lo que aumenta la incertidumbre.",
+    "Sin eventos macro USD de alto impacto en las próximas 24 h, por lo que no se justifica pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-23T08:41:50+00:00",
-  "valido_hasta": "2026-12-23T11:41:50+00:00",
+  "generado": "2026-12-23T16:28:42+00:00",
+  "valido_hasta": "2026-12-23T19:28:42+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 10,
-    "cambio_mercado_24h": 2.44,
-    "noticias_analizadas": 22,
-    "articulos_leidos": 6,
+    "cambio_mercado_24h": -1.05,
+    "noticias_analizadas": 36,
+    "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
-      "Decrypt": 35,
+      "Decrypt": 36,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
-    "eventos_usd_24h": 2
+    "eventos_usd_24h": 0
   },
   "titulares": [
+    {
+      "titulo": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
+    },
+    {
+      "titulo": "Bitcoin Shorts Liquidated for $229 Million. Is $50,000 Next?",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-short-liquidations-50000/"
+    },
+    {
+      "titulo": "Tokenized Stocks Without Knowing It’s Crypto – Gabe Otte, CEO of Dinari",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/interview/tokenized-stocks-without-knowing-its-crypto-gabe-otte-ceo-of-dinari/"
+    },
     {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Governments take services offline as AI hackers threaten Christmas",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "North Korea Tied to Nearly 9 in 10 Dollars Lost in Crypto Hacks",
+      "titulo": "XRP ETF Down 82% From Its Peak, Plans 1-for-10 Reverse Split",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/north-korea-tied-to-nearly-9-in-10-dollars-lost-in-crypto-hacks/"
+      "link": "https://news.bitcoin.com/finance/xrp-etf-xrpi-1-for-10-reverse-split-december-29/"
     },
     {
       "titulo": "XRP Deposit Gap More Than Doubles on Binance. Is a Selloff Next?",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/altcoin-news/xrp-deposit-gap-binance/"
-    },
-    {
-      "titulo": "Bitcoin Price Hits $49.6K, Then Fades as $50K Odds Slip Below 50%",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-hits-49-6k-then-fades-as-50k-odds-slip-below-50/"
-    },
-    {
-      "titulo": "Polymarket Traders See 84% Odds of a Quantum-Safe Bitcoin Upgrade by 2028",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/polymarket-traders-see-84-odds-quantum-safe-bitcoin-upgrade-2028/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6766,
+    "input_tokens": 8952,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 561,
+    "output_tokens": 610,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
