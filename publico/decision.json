@@ -1,25 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 10 (miedo extremo) y lleva una semana en mínimos, con salidas de ETFs de BTC cercanas a 2.000 M$ en diciembre y liquidaciones de unos 268 M$. Además, hay un dato macro de impacto alto (Core PCE y PIB final de EE. UU.) a las 13:30 UTC de hoy, dentro de las próximas 24 h, lo que justifica cautela. No hay riesgo grave ni inmediato: el incidente de Paribu afecta a un exchange turco pequeño y no a Binance, así que no se pausa.",
+  "resumen": "El índice Miedo/Codicia está en 10 (miedo extremo) y lleva una semana en mínimos, aunque el mercado rebota (capitalización +2.44% en 24 h y BTC cerca de 47.000 USD tras subir desde ~45.440). Hay un dato macro de impacto alto hoy a las 13:30 UTC (Core PCE y PIB final de EE. UU.), dentro de las próximas 24 h, lo que justifica prudencia. No hay un hackeo, caída brusca ni anomalía que requiera pausa; las noticias de hackeos (Paribu, informe de Chainalysis) son relevantes pero no afectan directamente a las monedas operadas.",
   "motivos": [
-    "Miedo extremo (índice 10) con tendencia de siete días a la baja desde 14.",
-    "Dato macro de impacto alto (Core PCE m/m y PIB final de EE. UU.) previsto para hoy 13:30 UTC, dentro de las próximas 24 h.",
-    "Salidas netas de ETFs de BTC cercanas a 2.000 M$ en diciembre y liquidaciones de unos 268 M$ en 24 h, con volatilidad elevada.",
-    "Incidente de seguridad en Paribu (exchange turco, hot wallets); no afecta a Binance ni a una red, por lo que no justifica pausa.",
-    "Ruido sin impacto directo: noticias sobre computación cuántica, Claude de Anthropic, Nomura, CoinDesk y similares no justifican frenar al bot."
+    "Miedo extremo (índice 10) con valores bajos durante los últimos 7 días.",
+    "Evento macro de impacto alto (Core PCE y PIB final de EE. UU.) a las 13:30 UTC, dentro de las próximas 24 h.",
+    "Volatilidad reciente elevada: BTC pasó de ~45.440 a 49.300 y volvió a ~47.000 en el mismo día.",
+    "Sin caída brusca del mercado, sin anomalía de moneda ni hackeo que afecte a las monedas operadas, por lo que no procede pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-23T02:06:21+00:00",
-  "valido_hasta": "2026-12-23T05:06:21+00:00",
+  "generado": "2026-12-23T08:41:50+00:00",
+  "valido_hasta": "2026-12-23T11:41:50+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 10,
-    "cambio_mercado_24h": 0.32,
-    "noticias_analizadas": 28,
-    "articulos_leidos": 8,
+    "cambio_mercado_24h": 2.44,
+    "noticias_analizadas": 22,
+    "articulos_leidos": 6,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -31,45 +30,45 @@
   },
   "titulares": [
     {
-      "titulo": "Bitcoin ETFs Lose $217M as December Outflows Approach $2B",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-lose-217m-as-december-outflows-approach-2b/"
-    },
-    {
-      "titulo": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Altcoin Selloff Warning After 204% Jump in Deposit Address Count",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/altcoin-news/altcoin-sell-off-exchange-deposit-addresses/"
-    },
-    {
-      "titulo": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting"
-    },
-    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K",
+      "titulo": "Governments take services offline as AI hackers threaten Christmas",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "North Korea Tied to Nearly 9 in 10 Dollars Lost in Crypto Hacks",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-struggles-below-46k-wintermute-warns-potential-drop-under-40k/"
+      "link": "https://news.bitcoin.com/featured/north-korea-tied-to-nearly-9-in-10-dollars-lost-in-crypto-hacks/"
+    },
+    {
+      "titulo": "XRP Deposit Gap More Than Doubles on Binance. Is a Selloff Next?",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/altcoin-news/xrp-deposit-gap-binance/"
+    },
+    {
+      "titulo": "Bitcoin Price Hits $49.6K, Then Fades as $50K Odds Slip Below 50%",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-hits-49-6k-then-fades-as-50k-odds-slip-below-50/"
+    },
+    {
+      "titulo": "Polymarket Traders See 84% Odds of a Quantum-Safe Bitcoin Upgrade by 2028",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/polymarket-traders-see-84-odds-quantum-safe-bitcoin-upgrade-2028/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8103,
+    "input_tokens": 6766,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 623,
+    "output_tokens": 561,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
