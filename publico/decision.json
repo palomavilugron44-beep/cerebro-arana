@@ -1,25 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 10, mínimo de 7 días) con la capitalización total cayendo -3,03% en 24 h, impulsado por inflación de EE. UU. por encima de lo previsto y expectativas de subida de tipos de la Fed en enero. No hay eventos macro de alto impacto en las próximas 24 h ni una caída de tipo liquidación masiva que justifique pausar. Se elige cautela general por la incertidumbre elevada, con cautela adicional en XRP (exploit en el ecosistema XRPL) y SOL (caída y apalancamiento abierto).",
+  "resumen": "El miedo extremo (índice 13, racha de 7 días por debajo de 15) y la caída de la capitalización total (-2.73% en 24 h) indican un mercado frágil, con BTC cerca de 47.000 USD tras presiones de inflación y expectativas de subida de tipos en enero. No hay una caída brusca de mercado ni un evento macro de alto impacto en las próximas 2-3 horas, y el dato de inflación ya se publicó, por lo que no se justifica pausa. Se recomienda cautela global y una cautela adicional en XRP por el exploit de Evernode, que afecta a activos de la XRP Ledger.",
   "motivos": [
-    "Índice Miedo/Codicia en 10 (Extreme Fear) con tendencia bajista en 7 días.",
-    "Capitalización total -3,03% en 24 h y BTC cerca de 47.000 USD tras un dato de inflación (PCE 3,8% anual) por encima de lo esperado.",
-    "Probabilidad de subida de tipos en enero estimada en 85% según el mercado; salidas de ETF de BTC de unos 2.000 M$ en diciembre.",
-    "Exploit de claves privadas en Evernode (XRP Ledger) con más de 2.000 cuentas afectadas; pérdidas de unos 38.000 USD, impacto limitado al ecosistema.",
-    "XRP cayó 19% en un mes con vendedores dominando en Binance; precio cerca de 0,75 USD.",
-    "SOL -3,83% en 24 h con unos 354.000 SOL más en posiciones abiertas de futuros."
+    "Índice Miedo/Codicia en 13 (Extreme Fear) y sostenido en niveles bajos durante 7 días.",
+    "Capitalización total -2.73% en 24 h y BTC cerca de 47.000 USD tras dato de inflación más alto de lo esperado; expectativas de subida de tipos en enero (incertidumbre elevada, no caída brusca).",
+    "Exploit de Evernode (ecosistema XRP Ledger) con pérdidas de unos 38.000 USD y red en cierre temporal; riesgo de seguridad relevante pero limitado al proyecto.",
+    "Sin eventos macro USD de alto impacto en las próximas 24 h; no se justifica pausa general.",
+    "Paribu (exchange turco) sufrió una brecha de 13,6 M USD en hot wallet; no afecta a Binance directamente."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-23T21:53:24+00:00",
-  "valido_hasta": "2026-12-24T00:53:24+00:00",
+  "generado": "2026-12-24T02:23:27+00:00",
+  "valido_hasta": "2026-12-24T05:23:27+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 10,
-    "cambio_mercado_24h": -3.03,
-    "noticias_analizadas": 37,
+    "miedo_codicia": 13,
+    "cambio_mercado_24h": -2.73,
+    "noticias_analizadas": 23,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -42,11 +41,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
-    },
-    {
       "titulo": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
       "fuente": "Decrypt",
       "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors"
@@ -60,17 +54,22 @@
       "titulo": "EU Crypto Sanctions Will Hit Exchanges Brussels Never Named",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/crypto-news/eu-crypto-sanctions-kyrgyzstan/"
+    },
+    {
+      "titulo": "China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/mining/china-moves-expand-bitcoin-mining-ban-hardware-manufacturers/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8990,
+    "input_tokens": 7183,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 941,
+    "output_tokens": 722,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
