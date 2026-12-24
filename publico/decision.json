@@ -1,24 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El miedo extremo (índice 13, racha de 7 días por debajo de 15) y la caída de la capitalización total (-2.73% en 24 h) indican un mercado frágil, con BTC cerca de 47.000 USD tras presiones de inflación y expectativas de subida de tipos en enero. No hay una caída brusca de mercado ni un evento macro de alto impacto en las próximas 2-3 horas, y el dato de inflación ya se publicó, por lo que no se justifica pausa. Se recomienda cautela global y una cautela adicional en XRP por el exploit de Evernode, que afecta a activos de la XRP Ledger.",
+  "resumen": "El índice Miedo/Codicia está en 13 (miedo extremo) y la capitalización total cae solo un -0.94% en 24 h, sin liquidaciones masivas ni evento macro de alto impacto en las próximas 24 h. Las noticias son mayormente de fondo (intentos de hackeo aislados ya recuperados, debates sobre computación cuántica, precios de BTC cerca de mínimos de casi tres años) y no hay una amenaza grave e inmediata a una red, exchange o moneda concreta. Se mantiene cautela por el miedo extremo y la tendencia bajista de fondo, sin pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 13 (Extreme Fear) y sostenido en niveles bajos durante 7 días.",
-    "Capitalización total -2.73% en 24 h y BTC cerca de 47.000 USD tras dato de inflación más alto de lo esperado; expectativas de subida de tipos en enero (incertidumbre elevada, no caída brusca).",
-    "Exploit de Evernode (ecosistema XRP Ledger) con pérdidas de unos 38.000 USD y red en cierre temporal; riesgo de seguridad relevante pero limitado al proyecto.",
-    "Sin eventos macro USD de alto impacto en las próximas 24 h; no se justifica pausa general.",
-    "Paribu (exchange turco) sufrió una brecha de 13,6 M USD en hot wallet; no afecta a Binance directamente."
+    "Índice Miedo/Codicia en 13 (miedo extremo) y sostenido entre 10 y 14 durante 7 días",
+    "BTC cerca de mínimos de casi tres años tras caída de ~46% en el año, con volatilidad elevada",
+    "Capitalización total solo -0.94% en 24 h: no hay caída brusca que justifique pausa",
+    "Sin eventos macro USD de alto impacto en las próximas 24 h",
+    "Noticias de hackeos son incidentes aislados (Evernode, Singapur/Tether recuperó fondos) sin afectar a las monedas operadas",
+    "Acuerdo de tregua comercial EE.UU.-China extendido, factor de sentimiento neutro-positivo"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-24T02:23:27+00:00",
-  "valido_hasta": "2026-12-24T05:23:27+00:00",
+  "generado": "2026-12-24T10:05:01+00:00",
+  "valido_hasta": "2026-12-24T13:05:01+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": -2.73,
-    "noticias_analizadas": 23,
+    "cambio_mercado_24h": -0.94,
+    "noticias_analizadas": 24,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -31,19 +32,14 @@
   },
   "titulares": [
     {
-      "titulo": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
+      "titulo": "The 24-Hour Clock: What to Do When Your Crypto Gets Hacked",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/security/evernode-exploit-drains-over-2000-accounts-evr-token-plunges/"
+      "link": "https://news.bitcoin.com/opinion-and-analysis/the-24-hour-clock-what-to-do-when-your-crypto-gets-hacked/"
     },
     {
-      "titulo": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors"
+      "titulo": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/bitcoin-worst-trading-days-2026-quantum-panic-fed-fears-market-meltdowns/"
     },
     {
       "titulo": "Here’s what happened in crypto today",
@@ -51,25 +47,30 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "EU Crypto Sanctions Will Hit Exchanges Brussels Never Named",
+      "titulo": "Pepe Price Loses $0.000004. Could a Short Squeeze Win It Back?",
       "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/crypto-news/eu-crypto-sanctions-kyrgyzstan/"
+      "link": "https://www.newsbtc.com/altcoin-news/pepe-price-whale-transfer-short-sellers/"
     },
     {
-      "titulo": "China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/mining/china-moves-expand-bitcoin-mining-ban-hardware-manufacturers/"
+      "titulo": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7183,
+    "input_tokens": 7256,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 722,
+    "output_tokens": 592,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
