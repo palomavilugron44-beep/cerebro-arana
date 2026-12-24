@@ -1,23 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 13 (miedo extremo) y lleva una semana en niveles similares, con BTC cerca de 49.800 USD tras una fuerte caída anual y un rebote de +6% en 24 h. No hay eventos macro de alto impacto en las próximas 24 h ni hackeos o acciones regulatorias graves contra las monedas operadas, pero el contexto de miedo extremo y volatilidad justifica reducir el tamaño de nuevas compras. Se recomienda cautela global, sin pausa ni alertas sobre posiciones.",
+  "resumen": "El índice Miedo/Codicia está en 13 (miedo extremo) y lleva una semana entre 10 y 14, con capitalización total estable (+0.73% en 24 h) tras un rebote desde mínimos del año. No hay eventos macro de alto impacto en las próximas 24 h, pero el entorno bajista y la volatilidad reciente justifican reducir el tamaño de las compras nuevas. No hay evidencia de una emergencia que obligue a pausar.",
   "motivos": [
-    "Índice Miedo/Codicia en 13 (Extreme Fear), con valores de 10-14 durante los últimos 7 días",
-    "Fuerte volatilidad: BTC cayó hasta 40.782 USD en diciembre y ahora rebota (+6% en 24 h) en un mercado con poca liquidez navideña",
-    "Flujos negativos en ETF de Bitcoin y opciones por 9.500 M USD que vencen el 25 de diciembre, lo que puede generar movimientos bruscos",
-    "Sin eventos macro de alto impacto en 24 h y sin hackeos ni riesgos regulatorios graves confirmados para las 10 monedas; no se justifica pausa"
+    "Miedo extremo sostenido (índice 13, rango semanal 10-14), lo que indica incertidumbre elevada.",
+    "Tendencia de fondo bajista: BTC cerca de 45% abajo en el año según las noticias, con salidas netas de ETFs de Bitcoin.",
+    "Rebote reciente de 3-5% en 24 h en varias monedas tras una caída prolongada, con volatilidad elevada y liquidez reducida por las fiestas.",
+    "Exploit de Butter Network (~3.2 M USD) afecta a un protocolo concreto, no a las monedas que opera el bot; no se considera riesgo grave para las posiciones.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h; las noticias regulatorias son generales y no graves para las 10 monedas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-24T17:11:39+00:00",
-  "valido_hasta": "2026-12-24T20:11:39+00:00",
+  "generado": "2026-12-24T22:43:40+00:00",
+  "valido_hasta": "2026-12-25T01:43:40+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": 1.86,
-    "noticias_analizadas": 29,
+    "cambio_mercado_24h": 0.73,
+    "noticias_analizadas": 24,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -30,14 +31,19 @@
   },
   "titulares": [
     {
+      "titulo": "Trump Blasts Fed as ‘Biggest Problem,’ Not China, Over Hikes",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/finance/trump-blasts-fed-as-biggest-problem-not-china-over-hikes/"
+    },
+    {
+      "titulo": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
       "titulo": "Bitcoin ETFs Lost $6.5 Billion in a Month. Who Buys in 2027?",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-2027-outlook/"
-    },
-    {
-      "titulo": "The 24-Hour Clock: What to Do When Your Crypto Gets Hacked",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/opinion-and-analysis/the-24-hour-clock-what-to-do-when-your-crypto-gets-hacked/"
     },
     {
       "titulo": "US Regulator Rethinks $1.3 Billion Stablecoin Buffer Ahead of GENIUS Act",
@@ -50,25 +56,20 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/bitcoin-worst-trading-days-2026-quantum-panic-fed-fears-market-meltdowns/"
-    },
-    {
-      "titulo": "Bitcoin vs Gold vs the S&P 500: Which Investment Won in 2026?",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/bitcoin-vs-gold-vs-sp-500-which-investment-won-2026/"
+      "titulo": "Binance Wipes Out $5.39 Million in XRP Shorts, Then Bulls Lose $0.80",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/news/ripple/xrp-short-liquidations-binance-80-cents/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8052,
+    "input_tokens": 7459,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 564,
+    "output_tokens": 570,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
