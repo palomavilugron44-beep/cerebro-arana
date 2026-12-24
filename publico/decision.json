@@ -1,25 +1,23 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 13 (miedo extremo) y la capitalización total cae solo un -0.94% en 24 h, sin liquidaciones masivas ni evento macro de alto impacto en las próximas 24 h. Las noticias son mayormente de fondo (intentos de hackeo aislados ya recuperados, debates sobre computación cuántica, precios de BTC cerca de mínimos de casi tres años) y no hay una amenaza grave e inmediata a una red, exchange o moneda concreta. Se mantiene cautela por el miedo extremo y la tendencia bajista de fondo, sin pausa.",
+  "resumen": "El índice Miedo/Codicia está en 13 (miedo extremo) y lleva una semana en niveles similares, con BTC cerca de 49.800 USD tras una fuerte caída anual y un rebote de +6% en 24 h. No hay eventos macro de alto impacto en las próximas 24 h ni hackeos o acciones regulatorias graves contra las monedas operadas, pero el contexto de miedo extremo y volatilidad justifica reducir el tamaño de nuevas compras. Se recomienda cautela global, sin pausa ni alertas sobre posiciones.",
   "motivos": [
-    "Índice Miedo/Codicia en 13 (miedo extremo) y sostenido entre 10 y 14 durante 7 días",
-    "BTC cerca de mínimos de casi tres años tras caída de ~46% en el año, con volatilidad elevada",
-    "Capitalización total solo -0.94% en 24 h: no hay caída brusca que justifique pausa",
-    "Sin eventos macro USD de alto impacto en las próximas 24 h",
-    "Noticias de hackeos son incidentes aislados (Evernode, Singapur/Tether recuperó fondos) sin afectar a las monedas operadas",
-    "Acuerdo de tregua comercial EE.UU.-China extendido, factor de sentimiento neutro-positivo"
+    "Índice Miedo/Codicia en 13 (Extreme Fear), con valores de 10-14 durante los últimos 7 días",
+    "Fuerte volatilidad: BTC cayó hasta 40.782 USD en diciembre y ahora rebota (+6% en 24 h) en un mercado con poca liquidez navideña",
+    "Flujos negativos en ETF de Bitcoin y opciones por 9.500 M USD que vencen el 25 de diciembre, lo que puede generar movimientos bruscos",
+    "Sin eventos macro de alto impacto en 24 h y sin hackeos ni riesgos regulatorios graves confirmados para las 10 monedas; no se justifica pausa"
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-24T10:05:01+00:00",
-  "valido_hasta": "2026-12-24T13:05:01+00:00",
+  "generado": "2026-12-24T17:11:39+00:00",
+  "valido_hasta": "2026-12-24T20:11:39+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": -0.94,
-    "noticias_analizadas": 24,
+    "cambio_mercado_24h": 1.86,
+    "noticias_analizadas": 29,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -32,14 +30,19 @@
   },
   "titulares": [
     {
+      "titulo": "Bitcoin ETFs Lost $6.5 Billion in a Month. Who Buys in 2027?",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-2027-outlook/"
+    },
+    {
       "titulo": "The 24-Hour Clock: What to Do When Your Crypto Gets Hacked",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/opinion-and-analysis/the-24-hour-clock-what-to-do-when-your-crypto-gets-hacked/"
     },
     {
-      "titulo": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/bitcoin-worst-trading-days-2026-quantum-panic-fed-fears-market-meltdowns/"
+      "titulo": "US Regulator Rethinks $1.3 Billion Stablecoin Buffer Ahead of GENIUS Act",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/news/genius-act-stablecoin-buffer-review/"
     },
     {
       "titulo": "Here’s what happened in crypto today",
@@ -47,30 +50,25 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Pepe Price Loses $0.000004. Could a Short Squeeze Win It Back?",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/altcoin-news/pepe-price-whale-transfer-short-sellers/"
+      "titulo": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/bitcoin-worst-trading-days-2026-quantum-panic-fed-fears-market-meltdowns/"
     },
     {
-      "titulo": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
+      "titulo": "Bitcoin vs Gold vs the S&P 500: Which Investment Won in 2026?",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/bitcoin-vs-gold-vs-sp-500-which-investment-won-2026/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7256,
+    "input_tokens": 8052,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 592,
+    "output_tokens": 564,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
