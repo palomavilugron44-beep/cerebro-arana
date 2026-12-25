@@ -1,29 +1,28 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 15, con lecturas bajas durante toda la última semana) y la capitalización total sube un 0,59% en 24 h, sin caídas bruscas. No hay eventos macro de alto impacto en las próximas 24 h, pero el contexto es de mercado bajista con incertidumbre elevada. Por ello se recomienda cautela general (mitad de tamaño en compras nuevas), sin pausa ni medidas específicas por moneda.",
+  "resumen": "El índice Miedo/Codicia está en 15 (Extreme Fear) y lleva una semana en la zona de miedo extremo, con la capitalización total plana en 24 h. Bitcoin acaba de superar los 50.000 USD, pero no se mantuvo por encima y hubo 375 millones en liquidaciones, así que la volatilidad es elevada. No hay eventos macro de alto impacto en 24 h ni hechos graves e inmediatos, por lo que se recomienda cautela general y no pausa.",
   "motivos": [
     "Índice Miedo/Codicia en 15 (Extreme Fear), con valores entre 10 y 15 durante los últimos 7 días.",
-    "Sentimiento bajista prolongado: BTC acumula -45% en 2026 según los datos de las noticias y los ETF de BTC registran salidas netas.",
-    "Hackeo de Butter Network por unos 3,2 millones de dólares (riesgo de protocolo concreto, sin afectar a las monedas operadas).",
-    "Sin eventos macro de alto impacto en las próximas 24 h; la capitalización total sube un 0,59% en 24 h, sin caída brusca.",
-    "Ninguna moneda de la lista presenta situación anómala (halt, depeg, delist) ni acción regulatoria grave identificada."
+    "Liquidaciones de 375 M USD en 24 h y ruptura de 50.000 USD revertida en minutos, señal de volatilidad elevada.",
+    "Flujos mixtos en ETFs de BTC (+281.7 M el 24 dic tras -293.9 M el lunes y martes) y noticias de seguridad sobre robos de 9.600 M USD en 2026, sin hechos graves ni inmediatos.",
+    "No hay eventos macro de alto impacto USD en las próximas 24 h y no hay halt, depeg ni hackeo concreto de una moneda de la lista."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-25T02:58:33+00:00",
-  "valido_hasta": "2026-12-25T05:58:33+00:00",
+  "generado": "2026-12-25T10:12:15+00:00",
+  "valido_hasta": "2026-12-25T13:12:15+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 15,
-    "cambio_mercado_24h": 0.59,
-    "noticias_analizadas": 17,
-    "articulos_leidos": 8,
+    "cambio_mercado_24h": 0.0,
+    "noticias_analizadas": 13,
+    "articulos_leidos": 6,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
-      "Decrypt": 37,
+      "Decrypt": 36,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -31,38 +30,38 @@
   },
   "titulares": [
     {
-      "titulo": "Trump Blasts Fed as ‘Biggest Problem,’ Not China, Over Hikes",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/finance/trump-blasts-fed-as-biggest-problem-not-china-over-hikes/"
-    },
-    {
-      "titulo": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "US Regulator Rethinks $1.3 Billion Stablecoin Buffer Ahead of GENIUS Act",
+      "titulo": "Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week",
       "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/news/genius-act-stablecoin-buffer-review/"
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-christmas-eve-inflows/"
     },
     {
-      "titulo": "Binance Wipes Out $5.39 Million in XRP Shorts, Then Bulls Lose $0.80",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/news/ripple/xrp-short-liquidations-binance-80-cents/"
-    },
-    {
-      "titulo": "Bitcoin vs Gold vs the S&P 500: Which Investment Won in 2026?",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/bitcoin-vs-gold-vs-sp-500-which-investment-won-2026/"
-    },
-    {
-      "titulo": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/crypto-liquidations-bitcoin-50000-christmas/"
+    },
+    {
+      "titulo": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "China moves to ban building, selling and even storing bitcoin mining machines",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines"
+    },
+    {
+      "titulo": "Bitcoin Price Breaks $50,000. Why $48,440 Is the Bigger Test",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-50000-min-band/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6583,
+    "input_tokens": 5745,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
