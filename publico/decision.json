@@ -1,24 +1,26 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 15 (Extreme Fear) y lleva una semana en la zona de miedo extremo, con la capitalización total plana en 24 h. Bitcoin acaba de superar los 50.000 USD, pero no se mantuvo por encima y hubo 375 millones en liquidaciones, así que la volatilidad es elevada. No hay eventos macro de alto impacto en 24 h ni hechos graves e inmediatos, por lo que se recomienda cautela general y no pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 15, con lecturas de 10 a 15 durante la última semana) y la capitalización total cae un 3.27% en 24 h, aunque sin liquidaciones masivas de pánico ni evento macro de alto impacto en las próximas 24 h. El hackeo de Coinbase (más de 80 M$) afecta a un exchange no operado por el bot y los fondos de clientes están, según la empresa, a salvo. Dado el miedo extremo y la alta incertidumbre, se recomienda cautela general, sin pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 15 (Extreme Fear), con valores entre 10 y 15 durante los últimos 7 días.",
-    "Liquidaciones de 375 M USD en 24 h y ruptura de 50.000 USD revertida en minutos, señal de volatilidad elevada.",
-    "Flujos mixtos en ETFs de BTC (+281.7 M el 24 dic tras -293.9 M el lunes y martes) y noticias de seguridad sobre robos de 9.600 M USD en 2026, sin hechos graves ni inmediatos.",
-    "No hay eventos macro de alto impacto USD en las próximas 24 h y no hay halt, depeg ni hackeo concreto de una moneda de la lista."
+    "Índice Miedo/Codicia en 15 (Extreme Fear), sostenido en niveles bajos durante 7 días.",
+    "Capitalización total -3.27% en 24 h con liquidaciones de 375 M$ en el último día.",
+    "Exploit de Coinbase (más de 80 M$) en Navidad: noticia negativa relevante pero no grave para el bot, según la empresa los fondos de clientes no se vieron afectados.",
+    "Glassnode advierte de riesgo de nuevos mínimos en los próximos tres meses, pero es un análisis, no un hecho que justifique pausa.",
+    "No hay eventos macro de alto impacto USD en las próximas 24 h.",
+    "Sin anomalías en monedas operadas (sin halt, depeg ni delist) ni problemas de seguridad en sus redes."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-25T10:12:15+00:00",
-  "valido_hasta": "2026-12-25T13:12:15+00:00",
+  "generado": "2026-12-25T17:37:23+00:00",
+  "valido_hasta": "2026-12-25T20:37:23+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 15,
-    "cambio_mercado_24h": 0.0,
-    "noticias_analizadas": 13,
-    "articulos_leidos": 6,
+    "cambio_mercado_24h": -3.27,
+    "noticias_analizadas": 26,
+    "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -30,9 +32,19 @@
   },
   "titulares": [
     {
-      "titulo": "Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-christmas-eve-inflows/"
+      "titulo": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
+    },
+    {
+      "titulo": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking"
     },
     {
       "titulo": "Here’s what happened in crypto today",
@@ -40,35 +52,25 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/crypto-liquidations-bitcoin-50000-christmas/"
-    },
-    {
-      "titulo": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "China moves to ban building, selling and even storing bitcoin mining machines",
+      "titulo": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
       "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines"
+      "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients"
     },
     {
-      "titulo": "Bitcoin Price Breaks $50,000. Why $48,440 Is the Bigger Test",
+      "titulo": "Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week",
       "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-50000-min-band/"
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-christmas-eve-inflows/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5745,
+    "input_tokens": 7684,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 556,
+    "output_tokens": 602,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
