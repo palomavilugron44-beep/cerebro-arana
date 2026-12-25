@@ -1,25 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 15, con lecturas de 10 a 15 durante la última semana) y la capitalización total cae un 3.27% en 24 h, aunque sin liquidaciones masivas de pánico ni evento macro de alto impacto en las próximas 24 h. El hackeo de Coinbase (más de 80 M$) afecta a un exchange no operado por el bot y los fondos de clientes están, según la empresa, a salvo. Dado el miedo extremo y la alta incertidumbre, se recomienda cautela general, sin pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 15, sostenido una semana) con la capitalización total casi plana (-0.76% en 24 h) y BTC cerca de 50K tras una fuerte caída. Hay un exploit en Coinbase de unos 84-85 M$ en USDC/cbBTC, que los medios describen como robo de fondos corporativos sin afectar a clientes, y un incidente de seguridad en el validador de Lido (Launchnodes) que afecta a ETH en staking. Estos riesgos son graves pero no sistémicos ni con caída brusca del mercado, así que se recomienda cautela general, sin pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 15 (Extreme Fear), sostenido en niveles bajos durante 7 días.",
-    "Capitalización total -3.27% en 24 h con liquidaciones de 375 M$ en el último día.",
-    "Exploit de Coinbase (más de 80 M$) en Navidad: noticia negativa relevante pero no grave para el bot, según la empresa los fondos de clientes no se vieron afectados.",
-    "Glassnode advierte de riesgo de nuevos mínimos en los próximos tres meses, pero es un análisis, no un hecho que justifique pausa.",
-    "No hay eventos macro de alto impacto USD en las próximas 24 h.",
-    "Sin anomalías en monedas operadas (sin halt, depeg ni delist) ni problemas de seguridad en sus redes."
+    "Miedo extremo sostenido (índice 15, rango de 7 días entre 10 y 15).",
+    "Exploit en Coinbase de ~84-85 M$, según reportes con fondos corporativos y no de clientes; riesgo de exchange relevante pero no confirmado como amenaza a usuarios de Binance.",
+    "Incidente de seguridad de Launchnodes en Lido con ~289 M$ en ETH afectados; posible presión sobre ETH.",
+    "Advertencias de Glassnode sobre posibles nuevos mínimos de BTC en los próximos tres meses.",
+    "Sin eventos macro de alto impacto en 24 h y mercado con caída moderada (-0.76%), por lo que no se justifica pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-25T17:37:23+00:00",
-  "valido_hasta": "2026-12-25T20:37:23+00:00",
+  "generado": "2026-12-25T22:43:45+00:00",
+  "valido_hasta": "2026-12-26T01:43:45+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 15,
-    "cambio_mercado_24h": -3.27,
-    "noticias_analizadas": 26,
+    "cambio_mercado_24h": -0.76,
+    "noticias_analizadas": 22,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -37,6 +36,16 @@
       "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
     },
     {
+      "titulo": "Coinbase Confirms Christmas Day Exploit After $84.6M Drain",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/"
+    },
+    {
+      "titulo": "News Story of the Year 2026: Quantum ‘War Mode’ and Record $6.3B Heist",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/news-story-of-the-year-2026-quantum-war-mode-record-6-3b-heist/"
+    },
+    {
       "titulo": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
@@ -50,27 +59,17 @@
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients"
-    },
-    {
-      "titulo": "Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-christmas-eve-inflows/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7684,
+    "input_tokens": 7048,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 602,
+    "output_tokens": 598,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
