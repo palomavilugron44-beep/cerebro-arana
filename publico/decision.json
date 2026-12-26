@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 15, sostenido una semana) con la capitalización total casi plana (-0.76% en 24 h) y BTC cerca de 50K tras una fuerte caída. Hay un exploit en Coinbase de unos 84-85 M$ en USDC/cbBTC, que los medios describen como robo de fondos corporativos sin afectar a clientes, y un incidente de seguridad en el validador de Lido (Launchnodes) que afecta a ETH en staking. Estos riesgos son graves pero no sistémicos ni con caída brusca del mercado, así que se recomienda cautela general, sin pausa.",
+  "resumen": "El miedo extremo (índice 15, con lecturas de 10 a 15 en la última semana) y la caída de la capitalización total del -2.62% en 24 h justifican cautela global, aunque sin señales de caída brusca. Hay noticias negativas relevantes pero no graves: un exploit de ~85 M$ en Coinbase (fondos de clientes declarados seguros) y una brecha en Launchnodes/Lido que afecta a ETH. No hay eventos macro de alto impacto en las próximas 24 h.",
   "motivos": [
-    "Miedo extremo sostenido (índice 15, rango de 7 días entre 10 y 15).",
-    "Exploit en Coinbase de ~84-85 M$, según reportes con fondos corporativos y no de clientes; riesgo de exchange relevante pero no confirmado como amenaza a usuarios de Binance.",
-    "Incidente de seguridad de Launchnodes en Lido con ~289 M$ en ETH afectados; posible presión sobre ETH.",
-    "Advertencias de Glassnode sobre posibles nuevos mínimos de BTC en los próximos tres meses.",
-    "Sin eventos macro de alto impacto en 24 h y mercado con caída moderada (-0.76%), por lo que no se justifica pausa."
+    "Índice Miedo/Codicia en 15 (Extreme Fear) de forma sostenida durante la última semana.",
+    "Capitalización total -2.62% en 24 h, sin llegar al umbral de -7% que justificaría pausa.",
+    "Exploit en Coinbase (~85 M$ en USDC/cbCBT) con fondos de clientes declarados seguros; noticia negativa relevante pero no grave para el mercado en general.",
+    "Brecha de seguridad en Launchnodes (operador de Lido) con ~289 M$ en stake de ETH afectado; se aplica cautela solo a ETHUSDT.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h; no hay motivo para pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-25T22:43:45+00:00",
-  "valido_hasta": "2026-12-26T01:43:45+00:00",
+  "generado": "2026-12-26T02:53:07+00:00",
+  "valido_hasta": "2026-12-26T05:53:07+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 15,
-    "cambio_mercado_24h": -0.76,
-    "noticias_analizadas": 22,
+    "cambio_mercado_24h": -2.62,
+    "noticias_analizadas": 14,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -31,9 +31,9 @@
   },
   "titulares": [
     {
-      "titulo": "The SEC is breaking down the barriers between Wall Street and crypto",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
+      "titulo": "Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/finance/four-hawkish-fed-chiefs-lose-votes-in-2027-fomc-shakeup/"
     },
     {
       "titulo": "Coinbase Confirms Christmas Day Exploit After $84.6M Drain",
@@ -56,20 +56,20 @@
       "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking"
     },
     {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "How Wall Street Embraced Tokenized Stocks in 2026—And What to Expect in 2027",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/how-wall-street-embraced-tokenized-stocks-2026-what-expect-2027/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7048,
+    "input_tokens": 6151,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 598,
+    "output_tokens": 656,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
