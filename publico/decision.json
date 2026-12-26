@@ -1,25 +1,26 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El miedo extremo (índice 15, con lecturas de 10 a 15 en la última semana) y la caída de la capitalización total del -2.62% en 24 h justifican cautela global, aunque sin señales de caída brusca. Hay noticias negativas relevantes pero no graves: un exploit de ~85 M$ en Coinbase (fondos de clientes declarados seguros) y una brecha en Launchnodes/Lido que afecta a ETH. No hay eventos macro de alto impacto en las próximas 24 h.",
+  "resumen": "El mercado muestra miedo extremo (índice 15, en esa zona desde hace una semana) y la capitalización total cae un 5.74% en 24 h, sin llegar al umbral de -7% que justificaría una pausa. No hay eventos macro de alto impacto en 24 h y las noticias son en su mayoría neutras o de largo plazo, aunque la salida de fondos de ETH ETF y el incidente de seguridad de Launchnodes en Lido son negativos relevantes pero no graves. Se elige cautela global por el miedo extremo, sin pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 15 (Extreme Fear) de forma sostenida durante la última semana.",
-    "Capitalización total -2.62% en 24 h, sin llegar al umbral de -7% que justificaría pausa.",
-    "Exploit en Coinbase (~85 M$ en USDC/cbCBT) con fondos de clientes declarados seguros; noticia negativa relevante pero no grave para el mercado en general.",
-    "Brecha de seguridad en Launchnodes (operador de Lido) con ~289 M$ en stake de ETH afectado; se aplica cautela solo a ETHUSDT.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h; no hay motivo para pausa."
+    "Índice Miedo/Codicia en 15 (Extreme Fear) y en niveles bajos durante 7 días: incertidumbre elevada.",
+    "Capitalización total -5.74% en 24 h, por debajo del umbral de -7% que exigiría pausa.",
+    "Sin eventos macro USD de alto impacto en las próximas 24 h.",
+    "Incidente de seguridad en Launchnodes (operador de validadores de Lido) con unos 289 M$ en stake afectado: negativo relevante, pero sin evidencia de riesgo directo para los precios spot del bot.",
+    "Salidas netas de unos 1.740 M$ en ETF de ETH en 2026: presión vendedora de fondo sobre ETH.",
+    "ADA (-4.54%) y AVAX (-5.18%) caen con más fuerza en 24 h; LINK se mantiene con caída moderada sin noticias propias, por lo que se aplica cautela solo a LINK como medida conservadora."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-26T02:53:07+00:00",
-  "valido_hasta": "2026-12-26T05:53:07+00:00",
+  "generado": "2026-12-26T09:42:24+00:00",
+  "valido_hasta": "2026-12-26T12:42:24+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 15,
-    "cambio_mercado_24h": -2.62,
-    "noticias_analizadas": 14,
-    "articulos_leidos": 8,
+    "cambio_mercado_24h": -5.74,
+    "noticias_analizadas": 6,
+    "articulos_leidos": 4,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -31,45 +32,45 @@
   },
   "titulares": [
     {
+      "titulo": "Ether ETFs in 2026: $1.74B Exodus, Record Withdrawals and Staking Pivot",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/ether-etfs-2026-1-74b-exodus-record-withdrawals-staking-pivot/"
+    },
+    {
       "titulo": "Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/finance/four-hawkish-fed-chiefs-lose-votes-in-2027-fomc-shakeup/"
     },
     {
-      "titulo": "Coinbase Confirms Christmas Day Exploit After $84.6M Drain",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/"
-    },
-    {
-      "titulo": "News Story of the Year 2026: Quantum ‘War Mode’ and Record $6.3B Heist",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/news-story-of-the-year-2026-quantum-war-mode-record-6-3b-heist/"
-    },
-    {
-      "titulo": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "It’s time to update the store-of-value definition in the age of AI and hacking",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking"
-    },
-    {
       "titulo": "How Wall Street Embraced Tokenized Stocks in 2026—And What to Expect in 2027",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/featured/how-wall-street-embraced-tokenized-stocks-2026-what-expect-2027/"
+    },
+    {
+      "titulo": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Strategy Hits 855K BTC After $14.7B Buying Spree, Yet Shares Carry Less Bitcoin",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/strategy-hits-855k-btc-after-14-7b-buying-spree-yet-shares-carry-less-bitcoin/"
+    },
+    {
+      "titulo": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6151,
+    "input_tokens": 4268,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 656,
+    "output_tokens": 702,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
