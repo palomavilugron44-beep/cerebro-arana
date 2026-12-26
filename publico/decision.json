@@ -1,26 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado muestra miedo extremo (índice 15, en esa zona desde hace una semana) y la capitalización total cae un 5.74% en 24 h, sin llegar al umbral de -7% que justificaría una pausa. No hay eventos macro de alto impacto en 24 h y las noticias son en su mayoría neutras o de largo plazo, aunque la salida de fondos de ETH ETF y el incidente de seguridad de Launchnodes en Lido son negativos relevantes pero no graves. Se elige cautela global por el miedo extremo, sin pausa.",
+  "resumen": "El índice Miedo/Codicia está en 15 (miedo extremo) y la capitalización total cae un -4.53% en 24 h, con el índice en miedo extremo desde hace una semana. No hay eventos macro de alto impacto en las próximas 24 h ni hackeos o acciones regulatorias graves confirmados en las noticias, aunque sí hay titulares negativos como la salida neta de ETFs de bitcoin en 2026. Por ello paso a cautela global por volatilidad y miedo extremo, y a cautela adicional en AVAX por su debilidad.",
   "motivos": [
-    "Índice Miedo/Codicia en 15 (Extreme Fear) y en niveles bajos durante 7 días: incertidumbre elevada.",
-    "Capitalización total -5.74% en 24 h, por debajo del umbral de -7% que exigiría pausa.",
-    "Sin eventos macro USD de alto impacto en las próximas 24 h.",
-    "Incidente de seguridad en Launchnodes (operador de validadores de Lido) con unos 289 M$ en stake afectado: negativo relevante, pero sin evidencia de riesgo directo para los precios spot del bot.",
-    "Salidas netas de unos 1.740 M$ en ETF de ETH en 2026: presión vendedora de fondo sobre ETH.",
-    "ADA (-4.54%) y AVAX (-5.18%) caen con más fuerza en 24 h; LINK se mantiene con caída moderada sin noticias propias, por lo que se aplica cautela solo a LINK como medida conservadora."
+    "Índice Miedo/Codicia en 15 (Extreme Fear), con valores entre 10 y 15 durante los últimos 7 días.",
+    "Capitalización total con -4.53% en 24 h, caída relevante pero por debajo del umbral de -7% para pausa.",
+    "Salidas netas de ETFs spot de bitcoin por 7.10 mil millones de dólares en 2026 hasta el 15 de diciembre (noticia negativa relevante, no grave).",
+    "AVAX con -3.11% en 24 h y -6.64% en 7 días, el peor comportamiento del grupo.",
+    "No hay eventos económicos de alto impacto en USD en las próximas 24 h ni riesgo de seguridad o regulatorio grave confirmado."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-26T09:42:24+00:00",
-  "valido_hasta": "2026-12-26T12:42:24+00:00",
+  "generado": "2026-12-26T16:13:36+00:00",
+  "valido_hasta": "2026-12-26T19:13:36+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 15,
-    "cambio_mercado_24h": -5.74,
-    "noticias_analizadas": 6,
-    "articulos_leidos": 4,
+    "cambio_mercado_24h": -4.53,
+    "noticias_analizadas": 8,
+    "articulos_leidos": 3,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -32,45 +31,45 @@
   },
   "titulares": [
     {
-      "titulo": "Ether ETFs in 2026: $1.74B Exodus, Record Withdrawals and Staking Pivot",
+      "titulo": "KOL of the Year 2026: The Crypto Personalities Whose Takes Shaped a Chaotic Year",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/ether-etfs-2026-1-74b-exodus-record-withdrawals-staking-pivot/"
+      "link": "https://news.bitcoin.com/featured/kol-of-the-year-2026-crypto-personalities-takes-shaped-chaotic-year/"
     },
     {
-      "titulo": "Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup",
+      "titulo": "Bitcoin ETFs in 2026: Record Outflows and the First Losing Year",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/finance/four-hawkish-fed-chiefs-lose-votes-in-2027-fomc-shakeup/"
+      "link": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-2026-record-outflows-first-losing-year/"
     },
     {
-      "titulo": "How Wall Street Embraced Tokenized Stocks in 2026—And What to Expect in 2027",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/how-wall-street-embraced-tokenized-stocks-2026-what-expect-2027/"
-    },
-    {
-      "titulo": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "titulo": "EU’s MiCA crypto register shows cracks 2 years after rollout",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Strategy Hits 855K BTC After $14.7B Buying Spree, Yet Shares Carry Less Bitcoin",
+      "titulo": "Mid Sized Bitcoin Whales Are Down Just 2%. BTC Misses a $50K Close by $93",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-paper-losses-50000/"
+    },
+    {
+      "titulo": "McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/strategy-hits-855k-btc-after-14-7b-buying-spree-yet-shares-carry-less-bitcoin/"
+      "link": "https://news.bitcoin.com/price-predictions/mcglone-warns-bitcoin-will-sink-below-10x-gold-in-2027/"
     },
     {
-      "titulo": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "titulo": "AI models built to catch bitcoin criminals look far better on paper than they are",
       "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
+      "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 4268,
+    "input_tokens": 4143,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 702,
+    "output_tokens": 655,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
