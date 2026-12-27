@@ -1,24 +1,23 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 16 (Extreme Fear) tras una semana de valores bajos, y la capitalización total cae un 1.79% en 24 h, sin una caída brusca que active pausa. No hay eventos macro de alto impacto en las próximas 24 h, y las noticias recientes (inflación de EE. UU. al 3.4%, riesgo de subidas de tipos en 2027) son negativas pero no graves. Dado el miedo extremo, se recomienda cautela global (compras a mitad de tamaño) sin pausar monedas concretas.",
+  "resumen": "El índice Miedo/Codicia está en 16 (miedo extremo) y la capitalización total cae un 3.07% en 24 h, con la mayoría de monedas en negativo. No hay eventos macro de alto impacto en las próximas 24 h ni riesgos de hackeo, regulatorios o anomalías de moneda, así que no justifica pausa. Se recomienda cautela general por el miedo extremo y la volatilidad, sin medidas específicas por moneda.",
   "motivos": [
-    "Índice Miedo/Codicia en 16 (Extreme Fear), con valores entre 10 y 16 en los últimos 7 días.",
-    "Capitalización total -1.79% en 24 h: caída moderada, no brusca (umbral de pausa: -7%).",
-    "Inflación de EE. UU. en 3.4% y riesgo de subidas de tipos en 2027: noticia negativa relevante pero no grave, y sin evento macro de alto impacto en 24 h.",
-    "Sin hackeos, problemas de seguridad de exchange, acciones regulatorias fuertes ni anomalías de moneda (halt, depeg, delist) en las noticias.",
-    "Precios de las 10 monedas con cambios 24 h entre -0.74% y +1.89%, sin señales de estrés individual."
+    "Índice Miedo/Codicia en 16 (Extreme Fear), con tendencia bajista desde 15-16 la semana previa a mínimos de 10 hace pocos días.",
+    "Capitalización total cripto -3.07% en 24 h; la mayoría de monedas del universo en negativo (ADA -3.1%, XRP -1.91%, DOGE -1.89%).",
+    "Noticias relevantes pero no graves: inflación de EE. UU. en 3.4% que revirtió el rally de BTC y riesgo de subidas de tipos de la Fed en 2027.",
+    "No hay eventos macro de alto impacto en las próximas 24 h, ni hackeos, acciones regulatorias o anomalías de moneda reportadas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-27T19:36:24+00:00",
-  "valido_hasta": "2026-12-27T22:36:24+00:00",
+  "generado": "2026-12-27T23:40:58+00:00",
+  "valido_hasta": "2026-12-28T02:40:58+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 16,
-    "cambio_mercado_24h": -1.79,
-    "noticias_analizadas": 21,
+    "cambio_mercado_24h": -3.07,
+    "noticias_analizadas": 22,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -41,11 +40,6 @@
       "link": "https://www.newsbtc.com/news/solana/solana-price-futures-long-short-ratio/"
     },
     {
-      "titulo": "BNB Price Is Back at $472. The Last Rejection Sent It Tumbling to $445",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/altcoin-news/bnb-price-chain-transactions-spot-volume/"
-    },
-    {
       "titulo": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap",
       "fuente": "Bitcoin.com",
       "link": "https://news.bitcoin.com/featured/bitcoins-rally-fades-as-us-inflation-hits-3-4-robinhood-sets-2027-quantum-defense-target-and-more-weekly-recap/"
@@ -59,17 +53,22 @@
       "titulo": "Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/news/ethereum/ethereum-price-bitcoin-eth-supply/"
+    },
+    {
+      "titulo": "Dogecoin Price Falls Below $0.05. 85% of Payments Moved Under 1 DOGE",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6895,
+    "input_tokens": 6983,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 595,
+    "output_tokens": 542,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
