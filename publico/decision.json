@@ -1,24 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 16 (Extreme Fear) y la capitalización total cayó -3.93% en 24 h, con dominancia de BTC del 55.46%. No hay eventos macro de alto impacto en las próximas 24 h ni noticias de hackeos, regulación grave o anomalías en las monedas operadas. El miedo extremo justifica cautela general (mitad de tamaño), sin pausa.",
+  "resumen": "El índice Miedo/Codicia está en 16 (Extreme Fear) tras una semana de valores bajos, y la capitalización total cae un 1.79% en 24 h, sin una caída brusca que active pausa. No hay eventos macro de alto impacto en las próximas 24 h, y las noticias recientes (inflación de EE. UU. al 3.4%, riesgo de subidas de tipos en 2027) son negativas pero no graves. Dado el miedo extremo, se recomienda cautela global (compras a mitad de tamaño) sin pausar monedas concretas.",
   "motivos": [
-    "Miedo extremo (índice 16) con tendencia de deterioro en los últimos 7 días (de 16 a un mínimo de 10 y de vuelta a 14).",
-    "Caída de la capitalización total de -3.93% en 24 h, por debajo del umbral de pausa (-7%).",
-    "Volumen spot bajo en Binance (BTC con spot muy por debajo de futuros; BNB y XRP con caídas fuertes de volumen), lo que sugiere menor convicción compradora.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h; no hay riesgos graves de seguridad, regulatorios o anomalías de precio en las monedas operadas."
+    "Índice Miedo/Codicia en 16 (Extreme Fear), con valores entre 10 y 16 en los últimos 7 días.",
+    "Capitalización total -1.79% en 24 h: caída moderada, no brusca (umbral de pausa: -7%).",
+    "Inflación de EE. UU. en 3.4% y riesgo de subidas de tipos en 2027: noticia negativa relevante pero no grave, y sin evento macro de alto impacto en 24 h.",
+    "Sin hackeos, problemas de seguridad de exchange, acciones regulatorias fuertes ni anomalías de moneda (halt, depeg, delist) en las noticias.",
+    "Precios de las 10 monedas con cambios 24 h entre -0.74% y +1.89%, sin señales de estrés individual."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-27T14:23:45+00:00",
-  "valido_hasta": "2026-12-27T17:23:45+00:00",
+  "generado": "2026-12-27T19:36:24+00:00",
+  "valido_hasta": "2026-12-27T22:36:24+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 16,
-    "cambio_mercado_24h": -3.93,
-    "noticias_analizadas": 10,
-    "articulos_leidos": 5,
+    "cambio_mercado_24h": -1.79,
+    "noticias_analizadas": 21,
+    "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -30,45 +31,45 @@
   },
   "titulares": [
     {
+      "titulo": "WSJ Flags New Inflation Threat as Corporate Price Hikes Stick",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/finance/wsj-flags-new-inflation-threat-as-corporate-price-hikes-stick/"
+    },
+    {
+      "titulo": "Solana Price Reclaims $60. Longs Still Take 70% of Liquidations",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/news/solana/solana-price-futures-long-short-ratio/"
+    },
+    {
       "titulo": "BNB Price Is Back at $472. The Last Rejection Sent It Tumbling to $445",
       "fuente": "NewsBTC",
       "link": "https://www.newsbtc.com/altcoin-news/bnb-price-chain-transactions-spot-volume/"
     },
     {
-      "titulo": "Dogecoin Price Falls Below $0.05. 85% of Payments Moved Under 1 DOGE",
+      "titulo": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/bitcoins-rally-fades-as-us-inflation-hits-3-4-robinhood-sets-2027-quantum-defense-target-and-more-weekly-recap/"
+    },
+    {
+      "titulo": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers"
+    },
+    {
+      "titulo": "Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99",
       "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/"
-    },
-    {
-      "titulo": "XRP Price Closes Above $0.80 Again on 72% Less Spot Volume",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/news/ripple/xrp-price-80-cents-spot-volume/"
-    },
-    {
-      "titulo": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Bitcoin Futures Outtrade Spot 11 to 1 on Binance, the Widest Gap in 14 Months",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-spot-volume-binance-futures/"
-    },
-    {
-      "titulo": "The West is building walls. Build your plan B first",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://www.newsbtc.com/news/ethereum/ethereum-price-bitcoin-eth-supply/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5008,
+    "input_tokens": 6895,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 511,
+    "output_tokens": 595,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
