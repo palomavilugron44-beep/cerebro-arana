@@ -1,24 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 16, con mínimos de 10 la semana pasada) y la capitalización total cae un 5.13% en 24 h, aunque sin liquidaciones masivas confirmadas en los datos. No hay eventos macro de alto impacto en 24 h. Se recomienda cautela general por volatilidad y sentimiento, sin pausa, porque no hay un riesgo concreto y grave de una moneda o del exchange.",
+  "resumen": "El índice Miedo/Codicia está en 16 (Extreme Fear) y la capitalización total cae un 2.32% en 24 h, con la tendencia de los últimos 7 días débil. No hay eventos macro de alto impacto en las próximas 24 h ni una caída brusca de mercado (-7% o peor) con liquidaciones. Dado el miedo extremo, se recomienda cautela general, sin pausa ni cambios por moneda.",
   "motivos": [
-    "Miedo extremo sostenido: índice 16 y mínimo de 10 en los últimos 7 días.",
-    "Caída de la capitalización total del -5.13% en 24 h, con volatilidad elevada.",
-    "Noticias negativas relevantes sobre Binance (brecha de seguridad previa al hackeo de 6.3 B$), pero no hay un incidente nuevo ni acción regulatoria grave en curso.",
-    "Sin eventos macro de alto impacto en las próximas 24 h, lo que no justifica pausa."
+    "Índice Miedo/Codicia en 16 (Extreme Fear), con tendencia bajista en la última semana (de 16 a un mínimo de 10 y de vuelta a 14).",
+    "Capitalización total -2.32% en 24 h, sin llegar al umbral de caída brusca (-7%).",
+    "Noticias sobre Binance (brecha de seguridad previa al hackeo de octubre) son relevantes pero no describen un incidente activo ni nuevo exploit, por lo que no justifican pausa.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h.",
+    "Precios de las 10 monedas sin anomalías (sin halt, depeg ni delist) y con variaciones 24 h moderadas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-27T00:32:58+00:00",
-  "valido_hasta": "2026-12-27T03:32:58+00:00",
+  "generado": "2026-12-27T07:00:30+00:00",
+  "valido_hasta": "2026-12-27T10:00:30+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 16,
-    "cambio_mercado_24h": -5.13,
-    "noticias_analizadas": 12,
-    "articulos_leidos": 4,
+    "cambio_mercado_24h": -2.32,
+    "noticias_analizadas": 4,
+    "articulos_leidos": 3,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -40,35 +41,25 @@
       "link": "https://news.bitcoin.com/security/wsj-uncovers-undisclosed-binance-breaches-before-6-3b-heist/"
     },
     {
-      "titulo": "KOL of the Year 2026: The Crypto Personalities Whose Takes Shaped a Chaotic Year",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/kol-of-the-year-2026-crypto-personalities-takes-shaped-chaotic-year/"
+      "titulo": "Bitcoin Futures Outtrade Spot 11 to 1 on Binance, the Widest Gap in 14 Months",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-spot-volume-binance-futures/"
     },
     {
-      "titulo": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
-    },
-    {
-      "titulo": "Deal of the Year 2026: Mastercard’s $1.8B BVNK Acquisition Takes the Crown",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/finance/deal-of-the-year-2026-mastercard-1-8b-bvnk-acquisition-takes-crown/"
+      "titulo": "Bitcoin Mining Difficulty Falls 5.94%. Who Can Afford to Switch Back On?",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 4811,
+    "input_tokens": 3706,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 466,
+    "output_tokens": 534,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
