@@ -1,25 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 13) con la capitalización total cayendo un 4.16% en 24 h y el BTC perdiendo terreno tras un rebote navideño. Hay una ola de hackeos navideños (al menos 13 proyectos, unos 8.5 M$ en pérdidas), incluido un exploit en Coinbase, aunque sin afectar a fondos de clientes según la propia empresa. No hay eventos macro de alto impacto en 24 h, así que no se justifica pausa, pero sí prudencia reforzada.",
+  "resumen": "El mercado está en miedo extremo (índice 13) con la capitalización total cayendo un 3.64% en 24 h y caídas de 3-6% en casi todas las monedas vigiladas, tras el ataque militar de EE. UU. a Cuba y el traspaso de 1.66 mil millones en BTC de Mt. Gox. No hay un evento macro de alto impacto en las próximas 24 h ni una amenaza de seguridad o anomalía que afecte a estas monedas concretas, así que la caída no alcanza el umbral de pausa. Se recomienda cautela general (mitad de tamaño en compras nuevas) mientras dure la volatilidad.",
   "motivos": [
-    "Índice Miedo/Codicia en 13 (Extreme Fear), con lecturas bajas sostenidas en la última semana.",
-    "Capitalización total -4.16% en 24 h y todas las monedas monitorizadas en negativo.",
-    "Ola de hackeos navideños con al menos 13 proyectos afectados y exploit en Coinbase (fondos corporativos; clientes no afectados según la empresa).",
-    "No hay eventos macro de alto impacto en 24 h, por lo que no procede pausa.",
-    "Ningún riesgo de halt, depeg o delist de las monedas operadas; el hackeo no afecta directamente a las 10 monedas del bot."
+    "Índice Miedo/Codicia en 13 (Extreme Fear), con valores de 10-16 en los últimos 7 días.",
+    "Capitalización total -3.64% en 24 h; BTC, ETH, XRP, LINK y LTC caen entre 3% y 6%.",
+    "Noticias negativas relevantes pero no graves: ataque de EE. UU. a Cuba, traspaso de BTC de Mt. Gox y presión sobre el BTC por debajo de 50K.",
+    "No hay eventos macro de alto impacto en las próximas 24 h, y no se detectan hackeos, halts, depegs ni acciones regulatorias graves contra las monedas operadas.",
+    "Incidentes de seguridad (Lido, GOPAX, Cashtab) afectan a plataformas o wallets concretas, no a las monedas operadas de forma directa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-28T05:57:40+00:00",
-  "valido_hasta": "2026-12-28T08:57:40+00:00",
+  "generado": "2026-12-28T16:16:21+00:00",
+  "valido_hasta": "2026-12-28T19:16:21+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 13,
-    "cambio_mercado_24h": -4.16,
-    "noticias_analizadas": 17,
-    "articulos_leidos": 4,
+    "cambio_mercado_24h": -3.64,
+    "noticias_analizadas": 35,
+    "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -31,9 +31,9 @@
   },
   "titulares": [
     {
-      "titulo": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Trump Blasts Fed as ‘Most Dangerous Enemy,’ Demands Rate Cuts",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/finance/trump-blasts-fed-as-most-dangerous-enemy-demands-rate-cuts/"
     },
     {
       "titulo": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
@@ -41,35 +41,35 @@
       "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch"
     },
     {
-      "titulo": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/strive-bitcoin-purchases/"
-    },
-    {
-      "titulo": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/bitcoins-rally-fades-as-us-inflation-hits-3-4-robinhood-sets-2027-quantum-defense-target-and-more-weekly-recap/"
-    },
-    {
-      "titulo": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem"
-    },
-    {
-      "titulo": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+      "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Surprise of the Year 2026: 5 of Bitcoin and Crypto’s Biggest Shocks",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/crypto-news/surprise-of-the-year-5-bitcoin-crypto-biggest-shocks-2026/"
+    },
+    {
+      "titulo": "Bitcoin’s ‘Low Risk’ Signal Is Back. Last Time, BTC Hit $87K Then Crashed to $41K",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-low-risk-signal/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5485,
+    "input_tokens": 8510,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 545,
+    "output_tokens": 647,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
