@@ -1,24 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 16 (miedo extremo) y la capitalización total cae un 3.07% en 24 h, con la mayoría de monedas en negativo. No hay eventos macro de alto impacto en las próximas 24 h ni riesgos de hackeo, regulatorios o anomalías de moneda, así que no justifica pausa. Se recomienda cautela general por el miedo extremo y la volatilidad, sin medidas específicas por moneda.",
+  "resumen": "El mercado está en miedo extremo (índice 13) con la capitalización total cayendo un 4.16% en 24 h y el BTC perdiendo terreno tras un rebote navideño. Hay una ola de hackeos navideños (al menos 13 proyectos, unos 8.5 M$ en pérdidas), incluido un exploit en Coinbase, aunque sin afectar a fondos de clientes según la propia empresa. No hay eventos macro de alto impacto en 24 h, así que no se justifica pausa, pero sí prudencia reforzada.",
   "motivos": [
-    "Índice Miedo/Codicia en 16 (Extreme Fear), con tendencia bajista desde 15-16 la semana previa a mínimos de 10 hace pocos días.",
-    "Capitalización total cripto -3.07% en 24 h; la mayoría de monedas del universo en negativo (ADA -3.1%, XRP -1.91%, DOGE -1.89%).",
-    "Noticias relevantes pero no graves: inflación de EE. UU. en 3.4% que revirtió el rally de BTC y riesgo de subidas de tipos de la Fed en 2027.",
-    "No hay eventos macro de alto impacto en las próximas 24 h, ni hackeos, acciones regulatorias o anomalías de moneda reportadas."
+    "Índice Miedo/Codicia en 13 (Extreme Fear), con lecturas bajas sostenidas en la última semana.",
+    "Capitalización total -4.16% en 24 h y todas las monedas monitorizadas en negativo.",
+    "Ola de hackeos navideños con al menos 13 proyectos afectados y exploit en Coinbase (fondos corporativos; clientes no afectados según la empresa).",
+    "No hay eventos macro de alto impacto en 24 h, por lo que no procede pausa.",
+    "Ningún riesgo de halt, depeg o delist de las monedas operadas; el hackeo no afecta directamente a las 10 monedas del bot."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-27T23:40:58+00:00",
-  "valido_hasta": "2026-12-28T02:40:58+00:00",
+  "generado": "2026-12-28T05:57:40+00:00",
+  "valido_hasta": "2026-12-28T08:57:40+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 16,
-    "cambio_mercado_24h": -3.07,
-    "noticias_analizadas": 22,
-    "articulos_leidos": 8,
+    "miedo_codicia": 13,
+    "cambio_mercado_24h": -4.16,
+    "noticias_analizadas": 17,
+    "articulos_leidos": 4,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -30,14 +31,19 @@
   },
   "titulares": [
     {
-      "titulo": "WSJ Flags New Inflation Threat as Corporate Price Hikes Stick",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/finance/wsj-flags-new-inflation-threat-as-corporate-price-hikes-stick/"
+      "titulo": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Solana Price Reclaims $60. Longs Still Take 70% of Liquidations",
+      "titulo": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch"
+    },
+    {
+      "titulo": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO",
       "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/news/solana/solana-price-futures-long-short-ratio/"
+      "link": "https://www.newsbtc.com/bitcoin-news/strive-bitcoin-purchases/"
     },
     {
       "titulo": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap",
@@ -45,30 +51,25 @@
       "link": "https://news.bitcoin.com/featured/bitcoins-rally-fades-as-us-inflation-hits-3-4-robinhood-sets-2027-quantum-defense-target-and-more-weekly-recap/"
     },
     {
-      "titulo": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers"
+      "titulo": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem"
     },
     {
-      "titulo": "Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/news/ethereum/ethereum-price-bitcoin-eth-supply/"
-    },
-    {
-      "titulo": "Dogecoin Price Falls Below $0.05. 85% of Payments Moved Under 1 DOGE",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/"
+      "titulo": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6983,
+    "input_tokens": 5485,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 542,
+    "output_tokens": 545,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
