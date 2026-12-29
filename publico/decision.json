@@ -1,29 +1,29 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 12 (Extreme Fear) y lleva una semana en niveles bajos, con la capitalización total cayendo -1.73% en 24 h tras la escalada geopolítica por los ataques de EE. UU. a Cuba y un dólar fuerte. No hay eventos macro de alto impacto USD en las próximas 24 h ni un hackeo o problema regulatorio grave contra las monedas que opera el bot. Dado el miedo extremo y la volatilidad, se recomienda cautela global (mitad de tamaño) sin pausa.",
+  "resumen": "El índice Miedo/Codicia está en 12 (miedo extremo) y lleva una semana en niveles bajos, con la capitalización total cayendo un 2% en 24 h. Los precios de las monedas principales suben o bajan poco en el día, sin caídas bruscas ni eventos macro de alto impacto en las próximas 24 h. El riesgo es de incertidumbre elevada, no de un riesgo grave e inmediato, así que se recomienda cautela general.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear), con valores de 10 a 16 durante los últimos 7 días.",
-    "Capitalización total -1.73% en 24 h; BTC cerca de 48.5K tras los ataques de EE. UU. a Cuba y un dólar cerca de máximos de 21 meses.",
-    "Incidentes de seguridad (exploit de Kelp DAO que afecta a Aave, fake tools de Bitget Wallet) son noticias negativas relevantes pero no afectan directamente a las monedas operadas ni son de riesgo grave inmediato.",
-    "No hay eventos económicos USD de alto impacto en las próximas 24 h, por lo que no se justifica pausa.",
-    "LTC muestra la caída más fuerte (-4.71% en 24 h), pero no alcanza un nivel anómalo que justifique un modo específico por moneda."
+    "Índice Miedo/Codicia en 12 (miedo extremo), con lecturas entre 10 y 16 durante los últimos 7 días.",
+    "Capitalización total -2.01% en 24 h, caída moderada sin llegar al umbral de -7% que justificaría pausa.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h.",
+    "Noticias de exploits (Aave/Kelp, Coinbase) y ciberataques son relevantes pero no afectan directamente a las monedas operadas ni son de riesgo grave inmediato.",
+    "LTC muestra debilidad (-2.78% en 24 h y -4.49% en 7 d), pero no es una situación anómala que justifique un modo más prudente solo para ella."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-29T00:57:16+00:00",
-  "valido_hasta": "2026-12-29T03:57:16+00:00",
+  "generado": "2026-12-29T08:05:48+00:00",
+  "valido_hasta": "2026-12-29T11:05:48+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -1.73,
-    "noticias_analizadas": 29,
+    "cambio_mercado_24h": -2.01,
+    "noticias_analizadas": 19,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
-      "Decrypt": 37,
+      "Decrypt": 36,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -31,19 +31,19 @@
   },
   "titulares": [
     {
-      "titulo": "Trump Blasts Fed as ‘Most Dangerous Enemy,’ Demands Rate Cuts",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/finance/trump-blasts-fed-as-most-dangerous-enemy-demands-rate-cuts/"
-    },
-    {
       "titulo": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Ethereum Price Is Back Within $50 of Where a $327 Crash Began",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/news/ethereum/ethereum-price-burn-1600/"
+    },
+    {
+      "titulo": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
     },
     {
       "titulo": "Here’s what happened in crypto today",
@@ -51,25 +51,25 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Country of the Year 2026: The Regions That Had the Biggest Impact on Crypto",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/country-of-the-year-2026-regions-biggest-impact-crypto/"
+      "titulo": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Zcash Bulls Want $900. Last Time This Signal Flashed, ZEC Crashed 29%",
+      "fuente": "NewsBTC",
+      "link": "https://www.newsbtc.com/altcoin-news/zcash-vote-50000-zec/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7948,
+    "input_tokens": 6825,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 634,
+    "output_tokens": 547,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
