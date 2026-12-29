@@ -1,24 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 12 (miedo extremo) y lleva una semana en niveles bajos, con la capitalización total cayendo un 2% en 24 h. Los precios de las monedas principales suben o bajan poco en el día, sin caídas bruscas ni eventos macro de alto impacto en las próximas 24 h. El riesgo es de incertidumbre elevada, no de un riesgo grave e inmediato, así que se recomienda cautela general.",
+  "resumen": "El índice Miedo/Codicia está en 12 (Extreme Fear) y la capitalización total cae un 3.1% en 24 h, con la dominancia de BTC en 54%. No hay eventos macro de alto impacto en las próximas 24 h ni noticias de hackeo o problema de seguridad que afecte directamente a las monedas operadas. Por la situación de miedo extremo y volatilidad, se recomienda cautela general, sin pausa ni medidas específicas por moneda.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (miedo extremo), con lecturas entre 10 y 16 durante los últimos 7 días.",
-    "Capitalización total -2.01% en 24 h, caída moderada sin llegar al umbral de -7% que justificaría pausa.",
+    "Índice Miedo/Codicia en 12 (Extreme Fear), con tendencia baja en los últimos 7 días.",
+    "Capitalización total -3.1% en 24 h, sin caída brusca que justifique pausa (umbral -7%).",
     "Sin eventos económicos USD de alto impacto en las próximas 24 h.",
-    "Noticias de exploits (Aave/Kelp, Coinbase) y ciberataques son relevantes pero no afectan directamente a las monedas operadas ni son de riesgo grave inmediato.",
-    "LTC muestra debilidad (-2.78% en 24 h y -4.49% en 7 d), pero no es una situación anómala que justifique un modo más prudente solo para ella."
+    "Noticias negativas relevantes pero no graves (regulación fiscal rusa, USDT con dominancia récord, salida de capital de BTC), sin hackeo ni riesgo de exchange activo que afecte a las monedas operadas.",
+    "Los hackeos mencionados (Binance 2026, Coinbase, Kelp) son hechos pasados y no constituyen una situación anómala en curso."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-29T08:05:48+00:00",
-  "valido_hasta": "2026-12-29T11:05:48+00:00",
+  "generado": "2026-12-29T16:28:17+00:00",
+  "valido_hasta": "2026-12-29T19:28:17+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -2.01,
-    "noticias_analizadas": 19,
+    "cambio_mercado_24h": -3.1,
+    "noticias_analizadas": 31,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -31,9 +31,9 @@
   },
   "titulares": [
     {
-      "titulo": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "titulo": "Ethereum Price Is Back Within $50 of Where a $327 Crash Began",
@@ -46,30 +46,30 @@
       "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
     },
     {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change"
     },
     {
-      "titulo": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "titulo": "Crypto’s biggest market winners and losers of 2026",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Zcash Bulls Want $900. Last Time This Signal Flashed, ZEC Crashed 29%",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/altcoin-news/zcash-vote-50000-zec/"
+      "titulo": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6825,
+    "input_tokens": 8041,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 547,
+    "output_tokens": 546,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
