@@ -1,75 +1,75 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El índice Miedo/Codicia está en 12 (Extreme Fear) y la capitalización total cae un 3.1% en 24 h, con la dominancia de BTC en 54%. No hay eventos macro de alto impacto en las próximas 24 h ni noticias de hackeo o problema de seguridad que afecte directamente a las monedas operadas. Por la situación de miedo extremo y volatilidad, se recomienda cautela general, sin pausa ni medidas específicas por moneda.",
+  "resumen": "El mercado está en miedo extremo (índice 12, sostenido una semana en niveles bajos) con la capitalización total cayendo un 3.66% en 24 h, lo que justifica cautela general. Hay un hackeo de Brasil Bitcoin (~6.7 M$), el robo de ~87 M$ a Coinbase y una orden judicial que frena los perpetuos sobre acciones, pero ninguno afecta directamente a las 10 monedas operadas ni es una caída de mercado de -7% o peor. El evento macro (minutas del FOMC) cae en 24 h, no en las próximas 2-3 horas, por lo que no se justifica pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear), con tendencia baja en los últimos 7 días.",
-    "Capitalización total -3.1% en 24 h, sin caída brusca que justifique pausa (umbral -7%).",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h.",
-    "Noticias negativas relevantes pero no graves (regulación fiscal rusa, USDT con dominancia récord, salida de capital de BTC), sin hackeo ni riesgo de exchange activo que afecte a las monedas operadas.",
-    "Los hackeos mencionados (Binance 2026, Coinbase, Kelp) son hechos pasados y no constituyen una situación anómala en curso."
+    "Índice Miedo/Codicia en 12 (Extreme Fear) y en niveles bajos durante 7 días: incertidumbre elevada.",
+    "Capitalización total -3.66% en 24 h, por debajo del umbral de pausa (-7%).",
+    "Hackeos (Brasil Bitcoin ~6.7 M$, Coinbase ~87 M$) y cierre de Save: negativos relevantes pero sin afectar directamente a las monedas operadas.",
+    "Minutas del FOMC previstas dentro de 24 h (no en las próximas 2-3 h): motivo de cautela, no de pausa.",
+    "Ninguna moneda muestra anomalía (halt, depeg, delist) ni caída extrema individual; no se aplican restricciones por moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-29T16:28:17+00:00",
-  "valido_hasta": "2026-12-29T19:28:17+00:00",
+  "generado": "2026-12-29T22:40:30+00:00",
+  "valido_hasta": "2026-12-30T01:40:30+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -3.1,
-    "noticias_analizadas": 31,
+    "cambio_mercado_24h": -3.66,
+    "noticias_analizadas": 43,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
-      "Decrypt": 36,
+      "Decrypt": 37,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
-    "eventos_usd_24h": 0
+    "eventos_usd_24h": 1
   },
   "titulares": [
+    {
+      "titulo": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase"
+    },
+    {
+      "titulo": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
     {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Ethereum Price Is Back Within $50 of Where a $327 Crash Began",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/news/ethereum/ethereum-price-burn-1600/"
-    },
-    {
-      "titulo": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
-    },
-    {
-      "titulo": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+      "titulo": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
       "fuente": "Decrypt",
-      "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change"
+      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
     },
     {
-      "titulo": "Crypto’s biggest market winners and losers of 2026",
+      "titulo": "Solana lender Save to shut down after exploit, citing AI security risks",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "titulo": "Argentina rules out crypto payments for citizenship amid economic recession",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8041,
+    "input_tokens": 9095,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 546,
+    "output_tokens": 619,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
