@@ -1,29 +1,29 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 13) con la capitalización total cayendo un 3.64% en 24 h y caídas de 3-6% en casi todas las monedas vigiladas, tras el ataque militar de EE. UU. a Cuba y el traspaso de 1.66 mil millones en BTC de Mt. Gox. No hay un evento macro de alto impacto en las próximas 24 h ni una amenaza de seguridad o anomalía que afecte a estas monedas concretas, así que la caída no alcanza el umbral de pausa. Se recomienda cautela general (mitad de tamaño en compras nuevas) mientras dure la volatilidad.",
+  "resumen": "El índice Miedo/Codicia está en 12 (Extreme Fear) y lleva una semana en niveles bajos, con la capitalización total cayendo -1.73% en 24 h tras la escalada geopolítica por los ataques de EE. UU. a Cuba y un dólar fuerte. No hay eventos macro de alto impacto USD en las próximas 24 h ni un hackeo o problema regulatorio grave contra las monedas que opera el bot. Dado el miedo extremo y la volatilidad, se recomienda cautela global (mitad de tamaño) sin pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 13 (Extreme Fear), con valores de 10-16 en los últimos 7 días.",
-    "Capitalización total -3.64% en 24 h; BTC, ETH, XRP, LINK y LTC caen entre 3% y 6%.",
-    "Noticias negativas relevantes pero no graves: ataque de EE. UU. a Cuba, traspaso de BTC de Mt. Gox y presión sobre el BTC por debajo de 50K.",
-    "No hay eventos macro de alto impacto en las próximas 24 h, y no se detectan hackeos, halts, depegs ni acciones regulatorias graves contra las monedas operadas.",
-    "Incidentes de seguridad (Lido, GOPAX, Cashtab) afectan a plataformas o wallets concretas, no a las monedas operadas de forma directa."
+    "Índice Miedo/Codicia en 12 (Extreme Fear), con valores de 10 a 16 durante los últimos 7 días.",
+    "Capitalización total -1.73% en 24 h; BTC cerca de 48.5K tras los ataques de EE. UU. a Cuba y un dólar cerca de máximos de 21 meses.",
+    "Incidentes de seguridad (exploit de Kelp DAO que afecta a Aave, fake tools de Bitget Wallet) son noticias negativas relevantes pero no afectan directamente a las monedas operadas ni son de riesgo grave inmediato.",
+    "No hay eventos económicos USD de alto impacto en las próximas 24 h, por lo que no se justifica pausa.",
+    "LTC muestra la caída más fuerte (-4.71% en 24 h), pero no alcanza un nivel anómalo que justifique un modo específico por moneda."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-28T16:16:21+00:00",
-  "valido_hasta": "2026-12-28T19:16:21+00:00",
+  "generado": "2026-12-29T00:57:16+00:00",
+  "valido_hasta": "2026-12-29T03:57:16+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 13,
-    "cambio_mercado_24h": -3.64,
-    "noticias_analizadas": 35,
+    "miedo_codicia": 12,
+    "cambio_mercado_24h": -1.73,
+    "noticias_analizadas": 29,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
-      "Decrypt": 36,
+      "Decrypt": 37,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -36,9 +36,14 @@
       "link": "https://news.bitcoin.com/finance/trump-blasts-fed-as-most-dangerous-enemy-demands-rate-cuts/"
     },
     {
-      "titulo": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch"
+      "titulo": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "titulo": "Here’s what happened in crypto today",
@@ -46,30 +51,25 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Surprise of the Year 2026: 5 of Bitcoin and Crypto’s Biggest Shocks",
+      "titulo": "Country of the Year 2026: The Regions That Had the Biggest Impact on Crypto",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/crypto-news/surprise-of-the-year-5-bitcoin-crypto-biggest-shocks-2026/"
+      "link": "https://news.bitcoin.com/featured/country-of-the-year-2026-regions-biggest-impact-crypto/"
     },
     {
-      "titulo": "Bitcoin’s ‘Low Risk’ Signal Is Back. Last Time, BTC Hit $87K Then Crashed to $41K",
-      "fuente": "NewsBTC",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-low-risk-signal/"
+      "titulo": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8510,
+    "input_tokens": 7948,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 647,
+    "output_tokens": 634,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
