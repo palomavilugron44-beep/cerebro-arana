@@ -1,29 +1,29 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 12, sostenido una semana en niveles bajos) con la capitalización total cayendo un 3.66% en 24 h, lo que justifica cautela general. Hay un hackeo de Brasil Bitcoin (~6.7 M$), el robo de ~87 M$ a Coinbase y una orden judicial que frena los perpetuos sobre acciones, pero ninguno afecta directamente a las 10 monedas operadas ni es una caída de mercado de -7% o peor. El evento macro (minutas del FOMC) cae en 24 h, no en las próximas 2-3 horas, por lo que no se justifica pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 10) con la capitalización total cayendo un 3.69% en 24 h, lo que justifica cautela. Hay un evento macro relevante (minutas del FOMC a las 19:00 UTC) dentro de las próximas 24 h, pero no es de impacto inmediato de 2-3 horas. Los incidentes (hackeo de Brasil Bitcoin, exploit de Coinbase, cierre de Save) son noticias negativas relevantes pero no afectan directamente a las 10 monedas operadas, por lo que no se justifica pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 12 (Extreme Fear) y en niveles bajos durante 7 días: incertidumbre elevada.",
-    "Capitalización total -3.66% en 24 h, por debajo del umbral de pausa (-7%).",
-    "Hackeos (Brasil Bitcoin ~6.7 M$, Coinbase ~87 M$) y cierre de Save: negativos relevantes pero sin afectar directamente a las monedas operadas.",
-    "Minutas del FOMC previstas dentro de 24 h (no en las próximas 2-3 h): motivo de cautela, no de pausa.",
-    "Ninguna moneda muestra anomalía (halt, depeg, delist) ni caída extrema individual; no se aplican restricciones por moneda."
+    "Índice Miedo/Codicia en 10 (Extreme Fear), con tendencia bajista en los últimos 7 días.",
+    "Capitalización total cripto -3.69% en 24 h; todas las monedas operadas están en negativo en 24 h.",
+    "Minutas del FOMC previstas a las 19:00 UTC dentro de las próximas 24 h (evento macro importante, no de impacto inmediato).",
+    "Noticias negativas relevantes pero no graves: hackeo de Brasil Bitcoin (~6.7M USD), exploit de Coinbase (estimado 87M USD), cierre de Save y de ETFs de 21Shares; ninguna afecta directamente a las monedas operadas.",
+    "Sin señales de riesgo grave e inmediato (halt, depeg, delist o caída de -7% del mercado) que justifiquen pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-29T22:40:30+00:00",
-  "valido_hasta": "2026-12-30T01:40:30+00:00",
+  "generado": "2026-12-30T03:26:15+00:00",
+  "valido_hasta": "2026-12-30T06:26:15+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 12,
-    "cambio_mercado_24h": -3.66,
-    "noticias_analizadas": 43,
+    "miedo_codicia": 10,
+    "cambio_mercado_24h": -3.69,
+    "noticias_analizadas": 32,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
-      "Decrypt": 37,
+      "Decrypt": 36,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -36,40 +36,40 @@
       "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase"
     },
     {
+      "titulo": "21Shares to shutter 9 US crypto ETFs in January",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Inside XRP ETFs’ 2026: $585M Inflows, Record Outflows and Blackrock’s Criteria",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/inside-xrp-etfs-2026-585m-inflows-record-outflows-blackrocks-criteria/"
+    },
+    {
       "titulo": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
+      "titulo": "Solana ETFs in 2026: From $1.91 Billion Peak to Year-End Slump",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/solana-etfs-2026-1-91-billion-peak-year-end-slump/"
+    },
+    {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
-    },
-    {
-      "titulo": "Solana lender Save to shut down after exploit, citing AI security risks",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Argentina rules out crypto payments for citizenship amid economic recession",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9095,
+    "input_tokens": 8293,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 619,
+    "output_tokens": 623,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
