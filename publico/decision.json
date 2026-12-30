@@ -1,30 +1,30 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El miedo extremo (índice 10) y la caída de capitalización total de -1.68% en 24 h, con un mercado bajista prolongado, justifican cautela general. Hay un evento macro de impacto (minutas del FOMC a las 19:00 UTC) dentro de las próximas 24 h, y noticias negativas relevantes como el exploit de Coinbase en Solana y el posible exploit de Bittensor (TAO, fuera de las monedas operadas). No se detecta caída brusca ni hecho grave y directo que justifique pausa.",
+  "resumen": "El mercado está en miedo extremo (índice 10) con la capitalización total cayendo un 2.2% en 24 h, y hay un evento macro de alto impacto (minutas del FOMC) en curso ahora mismo. Hay también noticias negativas relevantes pero no graves: un hackeo de 87.5 M$ a Coinbase vinculado a Solana, un exploit de Bittensor (TAO) de unos 39 M$ y un revés regulatorio para perps de acciones en EE. UU. No se observan caídas bruscas de mercado ni anomalías en las monedas operadas, por lo que se recomienda cautela general en lugar de pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 10 (Extreme Fear), con valores bajos durante los últimos 7 días.",
-    "Evento macro importante en las próximas 24 h: minutas del FOMC previstas a las 19:00 UTC.",
-    "Exploit de 87.5M USD en Coinbase vinculado a fallos de verificación de depósitos en la red Solana, motivo para cautela específica en SOLUSDT.",
-    "Capitalización total -1.68% en 24 h: caída moderada, no alcanza el umbral de -7% para pausa.",
-    "Suspected exploit en Bittensor (TAO) no es una moneda operada por el bot; no se aplica a las monedas de la lista.",
-    "Sin halt, depeg ni delist en las 10 monedas operadas; no hay riesgo grave e inmediato sobre posiciones."
+    "Índice Miedo/Codicia en 10 (Extreme Fear), con valores bajos desde hace una semana.",
+    "Capitalización total -2.2% en 24 h; no alcanza el umbral de -7% para pausa.",
+    "Minutas del FOMC de alto impacto publicadas a las 19:00 UTC, en la ventana inmediata.",
+    "Hackeo de 87.5 M$ a Coinbase por un bug en su software de depósitos de Solana (clientes no afectados según la empresa).",
+    "Exploit de unos 39 M$ en Bittensor (TAO), red detenida; no es una de las monedas operadas.",
+    "Bloqueo judicial de aprobaciones de perps de acciones del CFTC; impacto regulatorio no grave para las monedas operadas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-30T11:44:41+00:00",
-  "valido_hasta": "2026-12-30T14:44:41+00:00",
+  "generado": "2026-12-30T19:23:56+00:00",
+  "valido_hasta": "2026-12-30T22:23:56+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 10,
-    "cambio_mercado_24h": -1.68,
-    "noticias_analizadas": 26,
+    "cambio_mercado_24h": -2.2,
+    "noticias_analizadas": 38,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
-      "Decrypt": 36,
+      "Decrypt": 35,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
@@ -32,45 +32,45 @@
   },
   "titulares": [
     {
-      "titulo": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "titulo": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs"
+    },
+    {
+      "titulo": "Federal Judge Blocks CFTC Single-Stock Perpetuals Approvals",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/regulation-and-legal/federal-judge-blocks-cftc-single-stock-perpetuals-approvals/"
+    },
+    {
+      "titulo": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
+    },
+    {
+      "titulo": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
       "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup"
+      "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
     },
     {
-      "titulo": "Altcoin ETFs in 2026: How Zcash and Hyperliquid Emerged as Wall Street Winners",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/altcoins/altcoin-etfs-2026-how-zcash-hyperliquid-emerged-wall-street-winners/"
-    },
-    {
-      "titulo": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "titulo": "Bittensor co-founder pledges to repay users after $39M hack",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "titulo": "Bitcoin price tests $49K as markets brace for Fed minutes",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Solana ETFs in 2026: From $1.91 Billion Peak to Year-End Slump",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/solana-etfs-2026-1-91-billion-peak-year-end-slump/"
+      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 7797,
+    "input_tokens": 9100,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 686,
+    "output_tokens": 732,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
