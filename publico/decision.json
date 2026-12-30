@@ -1,24 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 10) con la capitalización total cayendo un 3.69% en 24 h, lo que justifica cautela. Hay un evento macro relevante (minutas del FOMC a las 19:00 UTC) dentro de las próximas 24 h, pero no es de impacto inmediato de 2-3 horas. Los incidentes (hackeo de Brasil Bitcoin, exploit de Coinbase, cierre de Save) son noticias negativas relevantes pero no afectan directamente a las 10 monedas operadas, por lo que no se justifica pausa.",
+  "resumen": "El miedo extremo (índice 10) y la caída de capitalización total de -1.68% en 24 h, con un mercado bajista prolongado, justifican cautela general. Hay un evento macro de impacto (minutas del FOMC a las 19:00 UTC) dentro de las próximas 24 h, y noticias negativas relevantes como el exploit de Coinbase en Solana y el posible exploit de Bittensor (TAO, fuera de las monedas operadas). No se detecta caída brusca ni hecho grave y directo que justifique pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 10 (Extreme Fear), con tendencia bajista en los últimos 7 días.",
-    "Capitalización total cripto -3.69% en 24 h; todas las monedas operadas están en negativo en 24 h.",
-    "Minutas del FOMC previstas a las 19:00 UTC dentro de las próximas 24 h (evento macro importante, no de impacto inmediato).",
-    "Noticias negativas relevantes pero no graves: hackeo de Brasil Bitcoin (~6.7M USD), exploit de Coinbase (estimado 87M USD), cierre de Save y de ETFs de 21Shares; ninguna afecta directamente a las monedas operadas.",
-    "Sin señales de riesgo grave e inmediato (halt, depeg, delist o caída de -7% del mercado) que justifiquen pausa."
+    "Índice Miedo/Codicia en 10 (Extreme Fear), con valores bajos durante los últimos 7 días.",
+    "Evento macro importante en las próximas 24 h: minutas del FOMC previstas a las 19:00 UTC.",
+    "Exploit de 87.5M USD en Coinbase vinculado a fallos de verificación de depósitos en la red Solana, motivo para cautela específica en SOLUSDT.",
+    "Capitalización total -1.68% en 24 h: caída moderada, no alcanza el umbral de -7% para pausa.",
+    "Suspected exploit en Bittensor (TAO) no es una moneda operada por el bot; no se aplica a las monedas de la lista.",
+    "Sin halt, depeg ni delist en las 10 monedas operadas; no hay riesgo grave e inmediato sobre posiciones."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-30T03:26:15+00:00",
-  "valido_hasta": "2026-12-30T06:26:15+00:00",
+  "generado": "2026-12-30T11:44:41+00:00",
+  "valido_hasta": "2026-12-30T14:44:41+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 10,
-    "cambio_mercado_24h": -3.69,
-    "noticias_analizadas": 32,
+    "cambio_mercado_24h": -1.68,
+    "noticias_analizadas": 26,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
@@ -31,45 +32,45 @@
   },
   "titulares": [
     {
-      "titulo": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase"
+      "titulo": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup"
     },
     {
-      "titulo": "21Shares to shutter 9 US crypto ETFs in January",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Inside XRP ETFs’ 2026: $585M Inflows, Record Outflows and Blackrock’s Criteria",
+      "titulo": "Altcoin ETFs in 2026: How Zcash and Hyperliquid Emerged as Wall Street Winners",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/inside-xrp-etfs-2026-585m-inflows-record-outflows-blackrocks-criteria/"
+      "link": "https://news.bitcoin.com/altcoins/altcoin-etfs-2026-how-zcash-hyperliquid-emerged-wall-street-winners/"
     },
     {
-      "titulo": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+      "titulo": "Coinbase confirms $87.5M loss from Christmas Day exploit",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Solana ETFs in 2026: From $1.91 Billion Peak to Year-End Slump",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/solana-etfs-2026-1-91-billion-peak-year-end-slump/"
+      "titulo": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
       "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Solana ETFs in 2026: From $1.91 Billion Peak to Year-End Slump",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/solana-etfs-2026-1-91-billion-peak-year-end-slump/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8293,
+    "input_tokens": 7797,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 623,
+    "output_tokens": 686,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
