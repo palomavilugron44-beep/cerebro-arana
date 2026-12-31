@@ -1,26 +1,25 @@
 {
-  "modo": "cautela",
+  "modo": "normal",
   "monedas": {},
-  "resumen": "El miedo extremo (índice 19, con lecturas bajas durante toda la semana) y la capitalización total subiendo solo un 1,34% en 24 h sugieren un mercado frágil, aunque no hay una caída brusca. Las noticias relevantes son un tono hawkish de la Fed (las actas anticipan más subidas de tipos) y el hackeo de 87,5 M$ a Coinbase, que según el comunicado no afectó a fondos de clientes. Ante incertidumbre elevada, pero sin riesgo grave e inmediato, recomiendo cautela global sin restricciones adicionales por moneda.",
+  "resumen": "El mercado muestra miedo extremo (índice 19) pero la capitalización total sube un 0.62% en 24 h y BTC rebota cerca de 51.000 USD tras liquidaciones de shorts. Las noticias relevantes son un tono Fed hawkish (actas de diciembre), que no es un evento macro de alto impacto dentro de las próximas 24 h, y noticias sobre computación cuántica (NSA/CISA) que son informativas, sin hackeo ni problema de seguridad activo en una red. No hay caídas bruscas, halts, depegs ni acciones regulatorias graves, por lo que se mantiene el modo normal, dejando que el stop de la estrategia gestione el riesgo.",
   "motivos": [
-    "Índice Miedo/Codicia en 19 (Extreme Fear) y en mínimos recientes durante la última semana.",
-    "Actas de la Fed con tono hawkish: casi todos los miembros anticipan más subidas de tipos, lo que pesa sobre activos de riesgo.",
-    "Hackeo de 87,5 M$ a Coinbase vía bug en su software de depósitos de Solana; Coinbase indica que no se afectaron fondos ni cuentas de clientes, riesgo no sistémico para las monedas operadas.",
-    "Hackeo de Bittensor (TAO, ~39 M$), fuera de las monedas que opera el bot; sin impacto directo en la lista.",
-    "Sin eventos macro de alto impacto en las próximas 24 h, por lo que no se justifica pausa.",
-    "Los precios no muestran caída brusca: capitalización total +1,34% en 24 h y BTC +5,85%."
+    "Capitalización total +0.62% en 24 h: no hay caída brusca del mercado.",
+    "Sin eventos macro de alto impacto USD en las próximas 24 h (las actas de la Fed ya se publicaron).",
+    "Las advertencias de la NSA sobre criptografía cuántica son de largo plazo y no describen un exploit activo en ninguna red.",
+    "Sin anomalías en las monedas operadas (halts, depegs, delistings) ni acciones regulatorias graves.",
+    "El miedo extremo (19) justificaría cautela, pero la estrategia ya incluye stop a 3 ATR y no se debe frenar al bot por ruido."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-31T00:59:02+00:00",
-  "valido_hasta": "2026-12-31T03:59:02+00:00",
+  "generado": "2026-12-31T07:51:46+00:00",
+  "valido_hasta": "2026-12-31T10:51:46+00:00",
   "origen": "claude:claude-haiku-5-5",
-  "multiplicador_riesgo": 0.5,
+  "multiplicador_riesgo": 1.0,
   "datos": {
     "miedo_codicia": 19,
-    "cambio_mercado_24h": 1.34,
-    "noticias_analizadas": 33,
-    "articulos_leidos": 8,
+    "cambio_mercado_24h": 0.62,
+    "noticias_analizadas": 16,
+    "articulos_leidos": 6,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -37,40 +36,40 @@
       "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+      "titulo": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Here’s what happened in crypto today",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
       "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+      "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
     },
     {
-      "titulo": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+      "titulo": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
       "fuente": "Decrypt",
-      "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs"
-    },
-    {
-      "titulo": "Federal Judge Blocks CFTC Single-Stock Perpetuals Approvals",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/federal-judge-blocks-cftc-single-stock-perpetuals-approvals/"
-    },
-    {
-      "titulo": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
-    },
-    {
-      "titulo": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
+      "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 8385,
+    "input_tokens": 5829,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 658,
+    "output_tokens": 595,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
