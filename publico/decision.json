@@ -1,24 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 19) con la capitalización total cayendo un -1.91% en 24 h y un titular de caída por bonos y tensiones geopolíticas (aranceles al cobre, posibles ataques a Irán). No hay eventos macro de alto impacto en las próximas 24 h ni una caída de -7% que justifique pausa. Por ello se recomienda cautela global (mitad de tamaño en compras nuevas) mientras el sentimiento se mantiene deprimido.",
+  "resumen": "El mercado está en miedo extremo (índice 19, sin mejora en la última semana) con la capitalización total cayendo 1.6% en 24 h, impulsada por un día de caída en bonos y noticias de aranceles y posibles ataques contra Irán. Hay además inquietud por el hackeo de Bittensor (39 M$) y por una advertencia no verificada sobre protocolos de privacidad, pero no hay caída brusca de -7%, ni evento macro de alto impacto en 2-3 h, ni anomalía en las monedas operadas. Por ello se recomienda cautela general, sin pausa.",
   "motivos": [
-    "Índice Miedo/Codicia en 19 (Extreme Fear) y en miedo extremo o cercano desde hace una semana.",
-    "Capitalización total -1.91% en 24 h con titular de venta en bonos que afecta a bitcoin, en un contexto de tensión geopolítica.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h; la caída no alcanza el umbral de -7% para pausa.",
-    "Las noticias de hackeos (Bittensor, Binance en octubre) y el debate sobre criptografía cuántica/IA son relevantes pero no implican un riesgo inmediato concreto para las monedas operadas."
+    "Índice Miedo/Codicia en 19 (Extreme Fear) y sostenido en miedo durante 7 días.",
+    "Capitalización total -1.6% en 24 h, con noticias de caída de bonos y riesgo geopolítico (aranceles al cobre, posibles ataques a Irán).",
+    "Hackeo de Bittensor (~39 M$) y advertencia no verificada sobre protocolos de privacidad: riesgos relevantes pero no graves ni dirigidos a las monedas operadas.",
+    "No hay caída brusca de -7% ni dato macro de alto impacto en las próximas 2-3 h; sin eventos USD de alto impacto en 24 h.",
+    "Ninguna moneda de la lista muestra anomalía (halt, depeg, delist) según los datos."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-31T16:16:18+00:00",
-  "valido_hasta": "2026-12-31T19:16:18+00:00",
+  "generado": "2026-12-31T22:36:43+00:00",
+  "valido_hasta": "2027-01-01T01:36:43+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 19,
-    "cambio_mercado_24h": -1.91,
+    "cambio_mercado_24h": -1.6,
     "noticias_analizadas": 18,
-    "articulos_leidos": 6,
+    "articulos_leidos": 7,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -50,25 +51,25 @@
       "link": "https://news.bitcoin.com/regulation-and-legal/10-biggest-us-crypto-regulatory-advances-2026/"
     },
     {
+      "titulo": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
       "titulo": "How AI and Quantum Fears Crashed Bitcoin in 2026",
       "fuente": "Decrypt",
       "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
-    },
-    {
-      "titulo": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6036,
+    "input_tokens": 6219,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 529,
+    "output_tokens": 606,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
