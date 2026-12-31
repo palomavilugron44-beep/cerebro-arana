@@ -1,36 +1,46 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 10) con la capitalización total cayendo un 2.2% en 24 h, y hay un evento macro de alto impacto (minutas del FOMC) en curso ahora mismo. Hay también noticias negativas relevantes pero no graves: un hackeo de 87.5 M$ a Coinbase vinculado a Solana, un exploit de Bittensor (TAO) de unos 39 M$ y un revés regulatorio para perps de acciones en EE. UU. No se observan caídas bruscas de mercado ni anomalías en las monedas operadas, por lo que se recomienda cautela general en lugar de pausa.",
+  "resumen": "El miedo extremo (índice 19, con lecturas bajas durante toda la semana) y la capitalización total subiendo solo un 1,34% en 24 h sugieren un mercado frágil, aunque no hay una caída brusca. Las noticias relevantes son un tono hawkish de la Fed (las actas anticipan más subidas de tipos) y el hackeo de 87,5 M$ a Coinbase, que según el comunicado no afectó a fondos de clientes. Ante incertidumbre elevada, pero sin riesgo grave e inmediato, recomiendo cautela global sin restricciones adicionales por moneda.",
   "motivos": [
-    "Índice Miedo/Codicia en 10 (Extreme Fear), con valores bajos desde hace una semana.",
-    "Capitalización total -2.2% en 24 h; no alcanza el umbral de -7% para pausa.",
-    "Minutas del FOMC de alto impacto publicadas a las 19:00 UTC, en la ventana inmediata.",
-    "Hackeo de 87.5 M$ a Coinbase por un bug en su software de depósitos de Solana (clientes no afectados según la empresa).",
-    "Exploit de unos 39 M$ en Bittensor (TAO), red detenida; no es una de las monedas operadas.",
-    "Bloqueo judicial de aprobaciones de perps de acciones del CFTC; impacto regulatorio no grave para las monedas operadas."
+    "Índice Miedo/Codicia en 19 (Extreme Fear) y en mínimos recientes durante la última semana.",
+    "Actas de la Fed con tono hawkish: casi todos los miembros anticipan más subidas de tipos, lo que pesa sobre activos de riesgo.",
+    "Hackeo de 87,5 M$ a Coinbase vía bug en su software de depósitos de Solana; Coinbase indica que no se afectaron fondos ni cuentas de clientes, riesgo no sistémico para las monedas operadas.",
+    "Hackeo de Bittensor (TAO, ~39 M$), fuera de las monedas que opera el bot; sin impacto directo en la lista.",
+    "Sin eventos macro de alto impacto en las próximas 24 h, por lo que no se justifica pausa.",
+    "Los precios no muestran caída brusca: capitalización total +1,34% en 24 h y BTC +5,85%."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-30T19:23:56+00:00",
-  "valido_hasta": "2026-12-30T22:23:56+00:00",
+  "generado": "2026-12-31T00:59:02+00:00",
+  "valido_hasta": "2026-12-31T03:59:02+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
-    "miedo_codicia": 10,
-    "cambio_mercado_24h": -2.2,
-    "noticias_analizadas": 38,
+    "miedo_codicia": 19,
+    "cambio_mercado_24h": 1.34,
+    "noticias_analizadas": 33,
     "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
-      "Decrypt": 35,
+      "Decrypt": 33,
       "Bitcoin.com": 10,
       "NewsBTC": 10
     },
-    "eventos_usd_24h": 1
+    "eventos_usd_24h": 0
   },
   "titulares": [
+    {
+      "titulo": "Fed officials float larger rate hikes as inflation progress stalls",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+    },
     {
       "titulo": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
       "fuente": "Decrypt",
@@ -50,27 +60,17 @@
       "titulo": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
       "fuente": "CoinDesk",
       "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
-    },
-    {
-      "titulo": "Bittensor co-founder pledges to repay users after $39M hack",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Bitcoin price tests $49K as markets brace for Fed minutes",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 9100,
+    "input_tokens": 8385,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 732,
+    "output_tokens": 658,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
