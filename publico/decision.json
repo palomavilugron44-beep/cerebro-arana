@@ -1,24 +1,23 @@
 {
-  "modo": "normal",
+  "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado muestra miedo extremo (índice 19) pero la capitalización total sube un 0.62% en 24 h y BTC rebota cerca de 51.000 USD tras liquidaciones de shorts. Las noticias relevantes son un tono Fed hawkish (actas de diciembre), que no es un evento macro de alto impacto dentro de las próximas 24 h, y noticias sobre computación cuántica (NSA/CISA) que son informativas, sin hackeo ni problema de seguridad activo en una red. No hay caídas bruscas, halts, depegs ni acciones regulatorias graves, por lo que se mantiene el modo normal, dejando que el stop de la estrategia gestione el riesgo.",
+  "resumen": "El mercado está en miedo extremo (índice 19) con la capitalización total cayendo un -1.91% en 24 h y un titular de caída por bonos y tensiones geopolíticas (aranceles al cobre, posibles ataques a Irán). No hay eventos macro de alto impacto en las próximas 24 h ni una caída de -7% que justifique pausa. Por ello se recomienda cautela global (mitad de tamaño en compras nuevas) mientras el sentimiento se mantiene deprimido.",
   "motivos": [
-    "Capitalización total +0.62% en 24 h: no hay caída brusca del mercado.",
-    "Sin eventos macro de alto impacto USD en las próximas 24 h (las actas de la Fed ya se publicaron).",
-    "Las advertencias de la NSA sobre criptografía cuántica son de largo plazo y no describen un exploit activo en ninguna red.",
-    "Sin anomalías en las monedas operadas (halts, depegs, delistings) ni acciones regulatorias graves.",
-    "El miedo extremo (19) justificaría cautela, pero la estrategia ya incluye stop a 3 ATR y no se debe frenar al bot por ruido."
+    "Índice Miedo/Codicia en 19 (Extreme Fear) y en miedo extremo o cercano desde hace una semana.",
+    "Capitalización total -1.91% en 24 h con titular de venta en bonos que afecta a bitcoin, en un contexto de tensión geopolítica.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h; la caída no alcanza el umbral de -7% para pausa.",
+    "Las noticias de hackeos (Bittensor, Binance en octubre) y el debate sobre criptografía cuántica/IA son relevantes pero no implican un riesgo inmediato concreto para las monedas operadas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-31T07:51:46+00:00",
-  "valido_hasta": "2026-12-31T10:51:46+00:00",
+  "generado": "2026-12-31T16:16:18+00:00",
+  "valido_hasta": "2026-12-31T19:16:18+00:00",
   "origen": "claude:claude-haiku-5-5",
-  "multiplicador_riesgo": 1.0,
+  "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 19,
-    "cambio_mercado_24h": 0.62,
-    "noticias_analizadas": 16,
+    "cambio_mercado_24h": -1.91,
+    "noticias_analizadas": 18,
     "articulos_leidos": 6,
     "fuentes": {
       "CoinDesk": 15,
@@ -31,14 +30,9 @@
   },
   "titulares": [
     {
-      "titulo": "Fed officials float larger rate hikes as inflation progress stalls",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
     },
     {
       "titulo": "Here’s what happened in crypto today",
@@ -46,30 +40,35 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
-    },
-    {
-      "titulo": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "titulo": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+      "titulo": "The 10 Biggest US Crypto Regulatory Advances of 2026",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/regulation-and-legal/10-biggest-us-crypto-regulatory-advances-2026/"
+    },
+    {
+      "titulo": "How AI and Quantum Fears Crashed Bitcoin in 2026",
       "fuente": "Decrypt",
-      "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals"
+      "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
+    },
+    {
+      "titulo": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 5829,
+    "input_tokens": 6036,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 595,
+    "output_tokens": 529,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
