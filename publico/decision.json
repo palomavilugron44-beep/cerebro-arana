@@ -1,25 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado cripto cae un 5.36% en 24 h con miedo extremo (índice 19) y el índice lleva una semana en zona de miedo, con BTC cerca de 49.000 USD tras un fin de año con caídas en bonos y bolsas. No hay eventos macro de alto impacto en las próximas 24 h ni una amenaza grave confirmada sobre una moneda concreta. Por ello se recomienda cautela general (mitad de tamaño en compras nuevas) y no una pausa completa.",
+  "resumen": "El mercado cripto cae con fuerza (capitalización total -6.34% en 24 h) y el índice Miedo/Codicia está en 19 (Extreme Fear), con BTC por debajo de 50.000 USD. No hay eventos macro de alto impacto en las próximas 24 h. Se elige cautela general por miedo extremo y volatilidad, sin llegar a pausa porque el hackeo de Relay es un protocolo puente concreto que no afecta a las monedas operadas.",
   "motivos": [
-    "Índice Miedo/Codicia en 19 (Extreme Fear) y en zona de miedo durante 7 días, lo que justifica cautela.",
-    "Capitalización total -5.36% en 24 h, caída relevante pero por debajo del umbral de -7% para pausa.",
-    "Noticias negativas relevantes (tensiones arancelarias, posibles ataques a Irán, caída de bonos) pero no graves para una moneda concreta.",
-    "Advertencia de Justin Drake sobre protocolos de privacidad (Tornado Cash, RAILGUN) no verificada y a nivel personal; no afecta a las monedas operadas, por lo que no justifica pausa.",
+    "Capitalización total cripto -6.34% en 24 h, con caída generalizada de las diez monedas operadas.",
+    "Índice Miedo/Codicia en 19 (Extreme Fear), con valores de 10 a 19 durante la última semana.",
+    "BTC por debajo de 50.000 USD tras cerrar 2026 con -43.6% anual y -17.2% en diciembre.",
+    "Exploit sospechoso de ~10.9 M USD en el protocolo cross-chain Relay; sin impacto confirmado en fondos de usuarios ni en las monedas operadas, por lo que no justifica pausa.",
     "Sin eventos económicos USD de alto impacto en las próximas 24 h."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2027-01-01T03:43:18+00:00",
-  "valido_hasta": "2027-01-01T06:43:18+00:00",
+  "generado": "2027-01-01T12:32:26+00:00",
+  "valido_hasta": "2027-01-01T15:32:26+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 19,
-    "cambio_mercado_24h": -5.36,
-    "noticias_analizadas": 11,
-    "articulos_leidos": 4,
+    "cambio_mercado_24h": -6.34,
+    "noticias_analizadas": 3,
+    "articulos_leidos": 1,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -31,45 +31,30 @@
   },
   "titulares": [
     {
-      "titulo": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-      "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
-    },
-    {
-      "titulo": "Ripple’s Big Year: Bank Charter, Robinhood Deal and a $3B Stablecoin",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/ripples-big-year-bank-charter-robinhood-deal-3b-stablecoin/"
-    },
-    {
-      "titulo": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "titulo": "Relay halts services as 2027 kicks off with suspected $11M exploit",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
+      "titulo": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitmine in 2026: 6.1M ETH, a $6.3 Billion Loss and a Staking Pivot",
+      "titulo": "Stablecoins Face Their Biggest Real-World Test in 2027, Industry Leaders Say",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/bitmine-2026-6-1m-eth-6-31b-loss-staking-pivot/"
-    },
-    {
-      "titulo": "Sen. Blumenthal Probes Polymarket Over Cuba Strike Bets",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/sen-blumenthal-probes-polymarket-over-cuba-strike-bets/"
+      "link": "https://news.bitcoin.com/featured/stablecoins-face-biggest-real-world-test-2027-industry-leaders-say/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 4647,
+    "input_tokens": 3023,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 562,
+    "output_tokens": 534,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
