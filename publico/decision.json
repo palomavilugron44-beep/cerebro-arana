@@ -1,25 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 19, sin mejora en la última semana) con la capitalización total cayendo 1.6% en 24 h, impulsada por un día de caída en bonos y noticias de aranceles y posibles ataques contra Irán. Hay además inquietud por el hackeo de Bittensor (39 M$) y por una advertencia no verificada sobre protocolos de privacidad, pero no hay caída brusca de -7%, ni evento macro de alto impacto en 2-3 h, ni anomalía en las monedas operadas. Por ello se recomienda cautela general, sin pausa.",
+  "resumen": "El mercado cripto cae un 5.36% en 24 h con miedo extremo (índice 19) y el índice lleva una semana en zona de miedo, con BTC cerca de 49.000 USD tras un fin de año con caídas en bonos y bolsas. No hay eventos macro de alto impacto en las próximas 24 h ni una amenaza grave confirmada sobre una moneda concreta. Por ello se recomienda cautela general (mitad de tamaño en compras nuevas) y no una pausa completa.",
   "motivos": [
-    "Índice Miedo/Codicia en 19 (Extreme Fear) y sostenido en miedo durante 7 días.",
-    "Capitalización total -1.6% en 24 h, con noticias de caída de bonos y riesgo geopolítico (aranceles al cobre, posibles ataques a Irán).",
-    "Hackeo de Bittensor (~39 M$) y advertencia no verificada sobre protocolos de privacidad: riesgos relevantes pero no graves ni dirigidos a las monedas operadas.",
-    "No hay caída brusca de -7% ni dato macro de alto impacto en las próximas 2-3 h; sin eventos USD de alto impacto en 24 h.",
-    "Ninguna moneda de la lista muestra anomalía (halt, depeg, delist) según los datos."
+    "Índice Miedo/Codicia en 19 (Extreme Fear) y en zona de miedo durante 7 días, lo que justifica cautela.",
+    "Capitalización total -5.36% en 24 h, caída relevante pero por debajo del umbral de -7% para pausa.",
+    "Noticias negativas relevantes (tensiones arancelarias, posibles ataques a Irán, caída de bonos) pero no graves para una moneda concreta.",
+    "Advertencia de Justin Drake sobre protocolos de privacidad (Tornado Cash, RAILGUN) no verificada y a nivel personal; no afecta a las monedas operadas, por lo que no justifica pausa.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2026-12-31T22:36:43+00:00",
-  "valido_hasta": "2027-01-01T01:36:43+00:00",
+  "generado": "2027-01-01T03:43:18+00:00",
+  "valido_hasta": "2027-01-01T06:43:18+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 19,
-    "cambio_mercado_24h": -1.6,
-    "noticias_analizadas": 18,
-    "articulos_leidos": 7,
+    "cambio_mercado_24h": -5.36,
+    "noticias_analizadas": 11,
+    "articulos_leidos": 4,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -36,19 +36,9 @@
       "link": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
     },
     {
-      "titulo": "Here’s what happened in crypto today",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "titulo": "The 10 Biggest US Crypto Regulatory Advances of 2026",
+      "titulo": "Ripple’s Big Year: Bank Charter, Robinhood Deal and a $3B Stablecoin",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/10-biggest-us-crypto-regulatory-advances-2026/"
+      "link": "https://news.bitcoin.com/featured/ripples-big-year-bank-charter-robinhood-deal-3b-stablecoin/"
     },
     {
       "titulo": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
@@ -59,17 +49,27 @@
       "titulo": "How AI and Quantum Fears Crashed Bitcoin in 2026",
       "fuente": "Decrypt",
       "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
+    },
+    {
+      "titulo": "Bitmine in 2026: 6.1M ETH, a $6.3 Billion Loss and a Staking Pivot",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/bitmine-2026-6-1m-eth-6-31b-loss-staking-pivot/"
+    },
+    {
+      "titulo": "Sen. Blumenthal Probes Polymarket Over Cuba Strike Bets",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/regulation-and-legal/sen-blumenthal-probes-polymarket-over-cuba-strike-bets/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 6219,
+    "input_tokens": 4647,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 606,
+    "output_tokens": 562,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
