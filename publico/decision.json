@@ -1,25 +1,26 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado cripto cae con fuerza (capitalización total -6.34% en 24 h) y el índice Miedo/Codicia está en 19 (Extreme Fear), con BTC por debajo de 50.000 USD. No hay eventos macro de alto impacto en las próximas 24 h. Se elige cautela general por miedo extremo y volatilidad, sin llegar a pausa porque el hackeo de Relay es un protocolo puente concreto que no afecta a las monedas operadas.",
+  "resumen": "El mercado está en miedo extremo (índice 19, mínimos de la semana) tras un 2026 muy negativo: BTC cerró el año con -43.6% y la capitalización total cae -2.83% en 24 h. No hay eventos macro de alto impacto en las próximas 24 h y las noticias son mayoritariamente de contexto, sin una caída brusca de -7% ni una crisis sistémica en curso. Se elige cautela general por la incertidumbre elevada, sin pausa ni riesgo grave que lo justifique.",
   "motivos": [
-    "Capitalización total cripto -6.34% en 24 h, con caída generalizada de las diez monedas operadas.",
-    "Índice Miedo/Codicia en 19 (Extreme Fear), con valores de 10 a 19 durante la última semana.",
-    "BTC por debajo de 50.000 USD tras cerrar 2026 con -43.6% anual y -17.2% en diciembre.",
-    "Exploit sospechoso de ~10.9 M USD en el protocolo cross-chain Relay; sin impacto confirmado en fondos de usuarios ni en las monedas operadas, por lo que no justifica pausa.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h."
+    "Índice Miedo/Codicia en 19 (Extreme Fear), con lecturas de 10-19 en la última semana: incertidumbre elevada.",
+    "Capitalización total -2.83% en 24 h, lejos del umbral de -7% que justificaría pausa.",
+    "Flujos negativos en ETFs de Bitcoin: 7.3 mil millones de dólares de salidas netas en 2026.",
+    "Exploit de aproximadamente 10.9 millones de dólares en el protocolo cross-chain Relay, que afirma que no hay fondos de usuarios en riesgo; impacto limitado y no sobre las monedas operadas.",
+    "Sin eventos económicos USD de alto impacto en las próximas 24 h, por lo que no hay motivo para pausa macro.",
+    "Ninguna moneda muestra una situación anómala (halt, depeg o delist) en los datos recibidos."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2027-01-01T12:32:26+00:00",
-  "valido_hasta": "2027-01-01T15:32:26+00:00",
+  "generado": "2027-01-01T20:47:30+00:00",
+  "valido_hasta": "2027-01-01T23:47:30+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 19,
-    "cambio_mercado_24h": -6.34,
-    "noticias_analizadas": 3,
-    "articulos_leidos": 1,
+    "cambio_mercado_24h": -2.83,
+    "noticias_analizadas": 14,
+    "articulos_leidos": 6,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -31,30 +32,45 @@
   },
   "titulares": [
     {
+      "titulo": "Robert Kiyosaki Told Followers to Buy the Dip—Then Dumped All His Crypto in 2026",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/robert-kiyosaki-told-followers-buy-dip-dumped-his-crypto-2026/"
+    },
+    {
+      "titulo": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Here’s what happened in crypto today",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
       "titulo": "Relay halts services as 2027 kicks off with suspected $11M exploit",
       "fuente": "Cointelegraph",
       "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "titulo": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback"
     },
     {
-      "titulo": "Stablecoins Face Their Biggest Real-World Test in 2027, Industry Leaders Say",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/stablecoins-face-biggest-real-world-test-2027-industry-leaders-say/"
+      "titulo": "Where crypto’s biggest predictions went wrong in 2026",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 3023,
+    "input_tokens": 5654,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 534,
+    "output_tokens": 615,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
