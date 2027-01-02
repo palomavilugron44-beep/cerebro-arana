@@ -1,24 +1,25 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado cripto cae con fuerza (capitalización total -8.36% en 24 h) y el índice Miedo/Codicia está en 12 (miedo extremo), tras los nuevos ataques de EE. UU. e Israel a Irán y unas liquidaciones de unos 465 M$ en BTC. No hay eventos macro de alto impacto en las próximas 24 h ni hay señales de problemas de seguridad, exchanges o monedas en situación anómala. Por la volatilidad y el miedo extremo, se recomienda cautela general (mitad del tamaño) y no pausa.",
+  "resumen": "El mercado cripto cae entre 2% y 8% en 24 h (BTC -4.6%, ETH -6.5%) tras nuevos ataques de EE. UU. e Israel a Irán, con liquidaciones apalancadas y el miedo/codicia en 12 (miedo extremo). No hay eventos macro de alto impacto USD en 24 h, ni una caída de capitalización total de -7% ni un problema de seguridad o regulatorio grave contra una moneda concreta, así que no justifica pausa. Se recomienda cautela general por volatilidad y miedo extremo.",
   "motivos": [
-    "Capitalización total -8.36% en 24 h, con noticias de liquidaciones (~465 M$) ligadas a ataques militares a Irán.",
-    "Índice Miedo/Codicia en 12 (Extreme Fear), con valores bajos durante toda la última semana.",
-    "Todas las monedas de la lista caen entre -3.5% y -6% en 24 h, sin una moneda en situación anómala.",
-    "Sin eventos macro USD de alto impacto en las próximas 24 h, por lo que no se justifica pausa."
+    "Miedo/codicia en 12 (Extreme Fear), con valores de la última semana entre 10 y 19.",
+    "Caídas de 24 h entre -2.3% y -8.1% en las 10 monedas, por ataques a Irán y liquidaciones apalancadas.",
+    "Riesgo geopolítico de fin de semana con previsión de lunes risk-off, pero sin evento macro USD de alto impacto en 24 h.",
+    "Incidentes de seguridad (exploit de Relay de ~$11M, pérdidas de hackeos de diciembre de $206M) sin afectar directamente a las monedas operadas; no justifican pausa.",
+    "Noticias regulatorias (Kalshi, regulación EE. UU. 2027) no son graves ni específicas de estas monedas."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2027-01-02T08:59:07+00:00",
-  "valido_hasta": "2027-01-02T11:59:07+00:00",
+  "generado": "2027-01-02T16:08:04+00:00",
+  "valido_hasta": "2027-01-02T19:08:04+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -8.36,
-    "noticias_analizadas": 6,
-    "articulos_leidos": 2,
+    "cambio_mercado_24h": null,
+    "noticias_analizadas": 13,
+    "articulos_leidos": 8,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -30,45 +31,45 @@
   },
   "titulares": [
     {
-      "titulo": "Bitcoin Sinks to $46.5K as US and Israel Strike Iran",
+      "titulo": "The Great Bitcoin ATM Retreat of 2026: How 12,327 Machines Disappeared",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+      "link": "https://news.bitcoin.com/featured/great-bitcoin-atm-retreat-2026-how-12327-machines-disappeared/"
     },
     {
-      "titulo": "The CLARITY Act Failed in 2026—What It Means and What Comes Next",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/regulation-and-legal/clarity-act-failure-2026-what-means-whats-next/"
-    },
-    {
-      "titulo": "Researcher Links Satoshi’s First Bitcoin to 5-GPU Nvidia Rig",
-      "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/researcher-links-satoshis-first-bitcoin-to-5-gpu-nvidia-rig/"
-    },
-    {
-      "titulo": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "titulo": "Iran’s largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes",
       "fuente": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
+      "link": "https://www.coindesk.com/business/2027/01/02/iran-s-largest-crypto-exchange-freezes-withdrawals-just-as-users-may-need-them-most"
     },
     {
-      "titulo": "Ripple Accelerates XRP Quantum Defense as US Deadline Moves Up 8 Years",
+      "titulo": "Bitcoin Price Slides 5% as Iran Strikes Rattle Global Risk Sentiment",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/ripple-accelerates-xrp-quantum-defense-as-us-deadline-moves-up-8-years/"
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-price-slides-5-as-iran-strikes-rattle-global-risk-sentiment/"
     },
     {
-      "titulo": "China proposes AI law requiring companies to keep systems under control",
+      "titulo": "Here’s what happened in crypto today",
       "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "titulo": "Post-Quantum Crypto 101: What Every Holder Should Know Heading Into 2027",
+      "fuente": "Decrypt",
+      "link": "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027"
+    },
+    {
+      "titulo": "Tim Draper Renews $250K Bitcoin Call, Cites Hyperinflation",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/tim-draper-renews-250k-bitcoin-call-cites-hyperinflation/"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 3647,
+    "input_tokens": 5958,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 511,
+    "output_tokens": 595,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
