@@ -1,25 +1,24 @@
 {
   "modo": "cautela",
   "monedas": {},
-  "resumen": "El mercado está en miedo extremo (índice 12) tras una caída de la capitalización total del -5.59% en 24 h, con BTC a -4.12% y la mayoría de altcoins entre -2% y -5%. No hay eventos macro de alto impacto en las próximas 24 h ni un exploit o acción regulatoria concreta y grave en las noticias, que son en su mayoría retrospectivas sobre 2026. Dado el miedo extremo y la volatilidad, se recomienda cautela general (mitad de tamaño) sin pausar el bot.",
+  "resumen": "El mercado cripto cae con fuerza (capitalización total -8.36% en 24 h) y el índice Miedo/Codicia está en 12 (miedo extremo), tras los nuevos ataques de EE. UU. e Israel a Irán y unas liquidaciones de unos 465 M$ en BTC. No hay eventos macro de alto impacto en las próximas 24 h ni hay señales de problemas de seguridad, exchanges o monedas en situación anómala. Por la volatilidad y el miedo extremo, se recomienda cautela general (mitad del tamaño) y no pausa.",
   "motivos": [
+    "Capitalización total -8.36% en 24 h, con noticias de liquidaciones (~465 M$) ligadas a ataques militares a Irán.",
     "Índice Miedo/Codicia en 12 (Extreme Fear), con valores bajos durante toda la última semana.",
-    "Capitalización total -5.59% en 24 h; BTC -4.12% y altcoins entre -2% y -4.9% en 24 h.",
-    "Sin eventos económicos USD de alto impacto en las próximas 24 h.",
-    "Noticias recientes son en su mayoría análisis retrospectivos de 2026; no se identifica hackeo, delist ni acción regulatoria grave nueva.",
-    "La caída de 24 h (-5.59%) no alcanza el umbral de -7% que justificaría pausa."
+    "Todas las monedas de la lista caen entre -3.5% y -6% en 24 h, sin una moneda en situación anómala.",
+    "Sin eventos macro USD de alto impacto en las próximas 24 h, por lo que no se justifica pausa."
   ],
   "alerta_posiciones": "",
   "version": 1,
-  "generado": "2027-01-02T01:55:09+00:00",
-  "valido_hasta": "2027-01-02T04:55:09+00:00",
+  "generado": "2027-01-02T08:59:07+00:00",
+  "valido_hasta": "2027-01-02T11:59:07+00:00",
   "origen": "claude:claude-haiku-5-5",
   "multiplicador_riesgo": 0.5,
   "datos": {
     "miedo_codicia": 12,
-    "cambio_mercado_24h": -5.59,
-    "noticias_analizadas": 11,
-    "articulos_leidos": 4,
+    "cambio_mercado_24h": -8.36,
+    "noticias_analizadas": 6,
+    "articulos_leidos": 2,
     "fuentes": {
       "CoinDesk": 15,
       "Cointelegraph": 30,
@@ -31,9 +30,9 @@
   },
   "titulares": [
     {
-      "titulo": "Robert Kiyosaki Told Followers to Buy the Dip—Then Dumped All His Crypto in 2026",
+      "titulo": "Bitcoin Sinks to $46.5K as US and Israel Strike Iran",
       "fuente": "Bitcoin.com",
-      "link": "https://news.bitcoin.com/featured/robert-kiyosaki-told-followers-buy-dip-dumped-his-crypto-2026/"
+      "link": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
     },
     {
       "titulo": "The CLARITY Act Failed in 2026—What It Means and What Comes Next",
@@ -41,14 +40,14 @@
       "link": "https://news.bitcoin.com/regulation-and-legal/clarity-act-failure-2026-what-means-whats-next/"
     },
     {
-      "titulo": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback"
+      "titulo": "Researcher Links Satoshi’s First Bitcoin to 5-GPU Nvidia Rig",
+      "fuente": "Bitcoin.com",
+      "link": "https://news.bitcoin.com/featured/researcher-links-satoshis-first-bitcoin-to-5-gpu-nvidia-rig/"
     },
     {
-      "titulo": "Where crypto’s biggest predictions went wrong in 2026",
-      "fuente": "Cointelegraph",
-      "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "titulo": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "fuente": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
     },
     {
       "titulo": "Ripple Accelerates XRP Quantum Defense as US Deadline Moves Up 8 Years",
@@ -56,20 +55,20 @@
       "link": "https://news.bitcoin.com/featured/ripple-accelerates-xrp-quantum-defense-as-us-deadline-moves-up-8-years/"
     },
     {
-      "titulo": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
-      "fuente": "Decrypt",
-      "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026"
+      "titulo": "China proposes AI law requiring companies to keep systems under control",
+      "fuente": "Cointelegraph",
+      "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ],
   "uso_tokens": {
-    "input_tokens": 4752,
+    "input_tokens": 3647,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0,
     "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
       "ephemeral_1h_input_tokens": 0
     },
-    "output_tokens": 535,
+    "output_tokens": 511,
     "output_tokens_details": {
       "thinking_tokens": 0
     },
